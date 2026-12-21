@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>기술 해설 | 요모조모 (3쪽)</title>
+<meta name="description" content="기술 분야 뉴스 해설">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:site_name" content="요모조모">
+<meta property="og:title" content="기술 해설 | 요모조모 (3쪽)">
+<meta property="og:description" content="기술 분야 뉴스 해설">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yomojomo.kr/technology/page/3/">
+<meta property="og:image" content="https://yomojomo.kr/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="기술 해설 | 요모조모 (3쪽)">
+<meta name="twitter:description" content="기술 분야 뉴스 해설">
+<meta name="twitter:image" content="https://yomojomo.kr/og-default.jpg">
+<link rel="canonical" href="https://yomojomo.kr/technology/page/3/">
+
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="요모조모" href="https://yomojomo.kr/rss.xml">
+<meta name="naver-site-verification" content="a7f985461a40c8fa5ad31ad3ad4d30b965d0a402">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SEPS0W390M"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+// 관리실 열쇠가 든 브라우저(=운영자 본인)는 세지 않는다. 고치느라 오래 머문 시간이 숫자를 부풀린다.
+if (!(function () { try { return localStorage.getItem('yomo-gh'); } catch (e) { return null; } })()) {
+  gtag('config', 'G-SEPS0W390M', { anonymize_ip: true });
+}
+// 글 끝 배너를 누르면 따로 센다. 관리실 「배너 누름」이 이걸 읽는다.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a.bnr-item');
+  if (a) gtag('event', 'banner_click', { link_url: a.href, banner_slot: (a.parentNode.className || '').replace('bnr ', ''), transport_type: 'beacon' });
+});
+</script>
+
+<style>/* 글이 짧아 스크롤바가 없는 쪽(저장한 글 등)에서 화면이 옆으로 밀리지 않게, 스크롤바 자리를 늘 비워 둔다. */
+html{scrollbar-gutter:stable}
+</style>
+<style>/* 2026-09-30 이름 손질: 지표 띠 왼쪽 「오늘 시장」 이름표, 광고 배너 이름표, 저장한 글 안내 */
+.mkwrap{display:flex;align-items:center;gap:18px}
+.mkwrap .mkrow{flex:1;min-width:0}
+.mktag{flex:none;font-size:11.5px;font-weight:800;letter-spacing:.02em;color:#0f1319;background:#fff;padding:4px 8px;border-radius:5px;line-height:1}
+@media (max-width:760px){.mkband .wrap.mkwrap{position:relative;display:block}.mkwrap::before{content:'';position:absolute;left:0;top:0;bottom:0;width:96px;z-index:1;background:#0f1319;box-shadow:8px 0 10px -2px #0f1319}.mktag{position:absolute;left:16px;top:50%;transform:translateY(-50%);z-index:2}.mkwrap .mkrow{padding-left:108px}}
+.bnr-ad{display:block;margin:0 0 -6px;color:var(--muted);font-size:11.5px;font-weight:700;letter-spacing:.02em}
+.svhere{display:inline-block;margin-top:6px;font-size:.88em;color:var(--muted)}
+/* 2026-10-02 우리 것 안내 카드(절세BIZ)에 표식을 달아 광고 사이에서도 눈에 들어오게 */
+.bnr-house{display:flex;align-items:center;gap:18px}
+.bnr-house .bc-body{display:block;min-width:0;flex:1}
+.bc-mark{flex:none;width:64px;height:64px;border-radius:14px;background:#1f3a5f;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;letter-spacing:-.02em}
+.bc-mark b{font-size:19px;font-weight:800}
+.bc-mark i{font-style:normal;font-size:15px;font-weight:800;color:#ffcc33;margin-top:3px}
+.bnr-house.bnr-icon{border-left:4px solid #1f3a5f}
+.bnr-house.bnr-band{background:#1f3a5f;border-color:#1f3a5f;color:#fff;padding:22px 24px}
+.bnr-house.bnr-band .bc-mark{width:80px;height:80px;background:#fff;color:#1f3a5f;border-radius:16px}
+.bnr-house.bnr-band .bc-mark i{color:#c58a00}
+.bnr-house.bnr-band .bc-label{background:rgba(255,255,255,.14);color:#dbe4f0}
+.bnr-house.bnr-band .bc-title{color:#fff;font-size:19px}
+.bnr-house.bnr-band .bc-desc{color:#c9d4e3}
+.bnr-house.bnr-band .bc-go{display:inline-block;margin-top:10px;background:#ffcc33;color:#1f2a3b;border:0;border-radius:999px;padding:7px 14px;font-weight:800}
+.bnr-house.bnr-band:hover{background:#17304f}
+/* 'tint' — 흰 카드와 남색 띠의 중간. 옅은 남색 바탕에 남색 글자, 테두리 단추. 광고를 덮지 않으면서 묻히지도 않게. */
+.bnr-house.bnr-tint{background:#e9eff8;border-color:#c8d5e8;border-left:4px solid #1f3a5f;padding:20px 22px}
+.bnr-house.bnr-tint .bc-label{background:#d7e2f2;color:#1f3a5f}
+.bnr-house.bnr-tint .bc-title{color:#1f3a5f;font-size:18px}
+.bnr-house.bnr-tint .bc-desc{color:#3d4a5c}
+.bnr-house.bnr-tint .bc-go{display:inline-block;margin-top:10px;background:#fff;color:#1f3a5f;border:1.5px solid #1f3a5f;border-radius:999px;padding:6px 14px;font-weight:800}
+.bnr-house.bnr-tint:hover{background:#dfe8f5;border-color:#1f3a5f}
+.bnr-house.bnr-tint:hover .bc-go{background:#1f3a5f;color:#fff}
+/* 휴대폰: 광고보다 커지지 않게 한 줄짜리로 줄인다 (설명·이름표 빼고 표식 작게, 단추는 오른쪽 글자로) */
+@media (max-width:640px){
+  .bnr-house.bnr-tint{align-items:center;gap:12px;padding:12px 14px}
+  .bnr-house.bnr-tint .bc-mark{width:44px;height:44px;border-radius:10px}
+  .bnr-house.bnr-tint .bc-mark b{font-size:14px}.bnr-house.bnr-tint .bc-mark i{font-size:11px;margin-top:2px}
+  .bnr-house.bnr-tint .bc-label,.bnr-house.bnr-tint .bc-desc{display:none}
+  .bnr-house.bnr-tint .bc-body{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .bnr-house.bnr-tint .bc-title{font-size:15px;margin:0}
+  .bnr-house.bnr-tint .bc-go{margin:0;padding:5px 10px;font-size:12.5px;white-space:nowrap;flex:none}
+}
+/* 바닥글 「읽기 전에」 — 줄을 손으로 끊지 않고 양끝 맞춤. 줄 끝이 글 칸(기사 카드) 오른쪽 선에 붙는다. (2026-10-02)
+   네이버 블로그(로고 칸 아래 알약): 저장소 images/naver-logotype.svg(네이버 공식 브랜드 리소스, 손대지 않은 원본)가 있으면
+   「NAVER 블로그」로, 없으면 「네이버 블로그 ↗」 글자로. 네이버 가이드: 모양·색·비율을 바꾸지 않는다. */
+@media (min-width:1001px){.fnote.fj{text-align:justify;text-justify:inter-character}}
+.fnav{display:inline-flex;align-items:center;gap:7px;margin-top:16px;height:34px;padding:0 14px;border:1px solid rgba(255,255,255,.16);border-radius:999px;color:#c9d1db;font-size:13.5px;line-height:1;white-space:nowrap;text-decoration:none}
+.fnav > span{display:block;line-height:1}
+/* 넓은 화면: 로고 칸을 글 폭만큼만 잡고, 알약을 그 폭(=한 줄 소개 폭)으로 펴서 안의 글을 가운데에.
+   좁은 화면: 칸이 좁아 소개가 줄바꿈되므로 알약은 제 크기로, 화살표는 뺀다. */
+@media (min-width:1001px){
+  .site-foot .fcol.brand{width:max-content;max-width:100%}
+  .fcol.brand .fnav{display:flex;justify-content:center;width:100%;box-sizing:border-box}
+}
+.fnav:hover{border-color:rgba(255,255,255,.5);color:#fff}
+.fnv{display:block;width:57px;height:11px}
+.fnav-go{color:#8d97a3;font-size:13px}
+@media (max-width:640px){.fnav{height:32px;padding:0 12px;gap:6px;font-size:13px}.fnav > .fnav-go{display:none}}
+@media (max-width:640px){.bnr-house{gap:14px;align-items:flex-start}.bc-mark{width:52px;height:52px;border-radius:12px}.bc-mark b{font-size:16px}.bc-mark i{font-size:12.5px}.bnr-house.bnr-band .bc-mark{width:60px;height:60px}}
+</style>
+<style>/* 머리 메뉴에 「이어 읽기」가 하나 늘어서, 좁은 화면에서만 칸 사이를 조금 줄인다.
+   넓은 화면은 그대로다. 줄 수와 머리 높이는 늘기 전과 같게 맞췄다. */
+@media (min-width:761px) and (max-width:1180px){.nav a.nv-side{padding-left:10px;padding-right:10px}.nav a.nv-side + a.nv-side{margin-left:2px}}
+@media (min-width:761px) and (max-width:1080px){.nav a.nv-side{padding-left:7px;padding-right:7px;margin-left:12px}.nav a.nv-side + a.nv-side{margin-left:0}}
+/* 같이 읽기 고유색: 연두(사이트 대표색). 편집 노트 띠는 대신 노랑 막대를 쓴다(2026-09-29 맞바꿈). */
+:root{--pk:#8ed600;--pk-bg:#f3f8e8;--pk-chip:#edf6dc;--pk-line:#dcebc3;--pk-ink:#2f5500;--pk-on:#111418}
+.enote:not(.cnote){border-left-color:#ffcc1a}
+/* 밑바탕 고유색: 모래. (같이 읽기가 연두를 가져가면서 회청에서 바꿨다. 2026-09-29)
+   카드 모양은 style.css 에 있어서 여기서 덮어쓴다. */
+.card.basic{background:#f6f0e4;border-color:#e6d9c0}
+.card.basic .thumb{background:#ece0c8}
+.card.basic .p{color:#6b5a44}
+/* 휴대폰: 첫 줄 홈·담아둔 글·같이 읽기·밑바탕·용어 사전, 둘째 줄 분야 여섯.
+   첫 줄은 알약 모양. 같이 읽기는 연두, 밑바탕은 회청 바탕으로 홈 두 칸의 색과 맞춘다.
+   분야는 글자와 밑줄을 그 분야 색으로 칠한다. */
+@media (max-width:760px){
+  /* 윗줄 알약은 양 끝을 아랫줄 분야 탭 양 끝에 맞춘다(홈 왼쪽 = 경제 왼쪽, 용어 사전 오른쪽 = 환경 오른쪽). */
+  .nav{justify-content:space-between;column-gap:4px;row-gap:8px;padding-bottom:0}
+  .nav .nv-home{order:0}
+  .nav .nv-side{order:3}
+  .nav a.nv-saved{order:1}
+  .nav .nv-cats{order:5}
+  .nav a.nv-home,.nav a.nv-side{padding:6px 10px;border-radius:99px;background:#f1f3f6;border:0;font-size:14px;font-weight:700;color:var(--ink-2)}
+  .nav a.nv-picks{background:var(--pk-chip);color:var(--pk-ink)}
+  .nav a.nv-basics{background:#efe3c9;color:#5c4424}
+  .nav a.nv-home.on,.nav a.nv-side.on{background:var(--ink);color:#fff}
+  /* 분야는 폴더 탭. 회색 칸 머리에 분야 색 선, 들어와 있는 분야만 그 색으로 꽉 채운다.
+     탭 아래는 바로 지표 띠라서 서랍 손잡이처럼 붙는다. */
+  .nav .nv-cats{gap:0 3px;margin-top:4px;justify-content:space-between}
+  .nav .nv-cats > a.nv{flex:1 1 0;text-align:center;padding:8px 0 6px;border:0;border-radius:9px 9px 0 0;
+    background:#f4f6f9;color:var(--ink-2);font-weight:700;font-size:14px;box-shadow:inset 0 3px 0 var(--tone)}
+  .nav .nv-cats > a.nv::before,.nav .nv-cats > a.nv::after{display:none}
+  .nav .nv-cats > a.nv.on{background:var(--tone);color:#fff;box-shadow:none}
+}
+@media (max-width:413px){
+  .nav{column-gap:4px}
+  .nav a.nv-home,.nav a.nv-side{padding:6px 8px;font-size:13.5px}
+}
+@media (max-width:359px){
+  .nav a.nv-home,.nav a.nv-side{padding:5px 6px;font-size:12.5px}
+}
+@media (max-width:339px){
+  .nav{column-gap:3px}
+  .nav a.nv-home,.nav a.nv-side{padding:5px 5px;font-size:12px;letter-spacing:-.02em}
+}
+</style>
+<script>(function(){try{
+  var q = location.search.indexOf('edit=1') >= 0;
+  if (q) localStorage.setItem('yomo-edit','1');
+  if (!q && localStorage.getItem('yomo-edit') !== '1') return;
+  var s = document.createElement('script');
+  s.src = '../../../assets/edit.js'; s.defer = true;
+  document.head.appendChild(s);
+}catch(e){}})();</script>
+</head>
+<body><div class="topfix"><header class="site-head"><div class="wrap">
+  <div class="head-row">
+    <a href="../../../" class="logo"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M16 3 28.5 10.2 16 17.4 3.5 10.2Z" fill="currentColor"/>
+  <path d="M3.5 10.2 16 17.4V29L3.5 21.8Z" fill="currentColor" opacity=".38"/>
+  <path d="M28.5 10.2 16 17.4V29l12.5-7.2Z" fill="var(--accent)"/>
+</svg><span class="name">요모조모</span><span class="dot">.</span></a>
+    <span class="hd-date hd-when">2026년 12월 21일 월요일</span>
+    <div class="head-sub">오늘 뉴스, 요모조모 따져봅니다</div>
+    <form class="search" action="../../../search/" method="get" role="search">
+      <button class="sgo" type="submit" aria-label="찾기">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13.5 13.5 L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <input type="search" name="q" placeholder="해설 찾기" aria-label="해설 찾기">
+    </form>
+  </div>
+  <nav class="nav"><a href="../../../" class="nv nv-home">홈</a><a href="../../../picks/" class="nv nv-side nv-picks">이어 읽기</a><a href="../../../basics/" class="nv nv-side nv-basics">밑바탕</a><a href="../../../words/" class="nv nv-side">용어 사전</a><a href="../../../saved/" class="nv nv-side nv-saved">저장한 글<b class="svcount" data-saved-count hidden></b></a><span class="nv-cats"><a href="../../../economy/" class="nv c-economy">경제</a><a href="../../../society/" class="nv c-society">사회</a><a href="../../../living/" class="nv c-living">생활</a><a href="../../../policy/" class="nv c-policy">정책</a><a href="../../../technology/" class="nv c-technology on">기술</a><a href="../../../environment/" class="nv c-environment">환경</a></span>
+    <span class="nav-right"><span class="hd-date">2026년 12월 21일 월요일</span></span>
+  </nav>
+</div><div class="head-line"></div></header><a class="mkband" href="../../../market/"><div class="wrap mkwrap"><span class="mktag">오늘 시장</span><div class="mkrow"><span class="mkset"><span class="mk flat" data-k="usdkrw"><b>원/달러</b><i>1,345.1원</i><u>· 0.00%</u></span><span class="mk flat" data-k="kospi"><b>코스피</b><i>5,150.48</i><u>· 0.00%</u></span><span class="mk flat" data-k="wti"><b>유가</b><i>80.69달러</i><u>· 0.00%</u></span><span class="mk flat" data-k="gold"><b>금</b><i>3,677.9달러</i><u>· 0.00%</u></span></span><span class="mkset mkdup" aria-hidden="true"><span class="mk flat" data-k="usdkrw"><b>원/달러</b><i>1,345.1원</i><u>· 0.00%</u></span><span class="mk flat" data-k="kospi"><b>코스피</b><i>5,150.48</i><u>· 0.00%</u></span><span class="mk flat" data-k="wti"><b>유가</b><i>80.69달러</i><u>· 0.00%</u></span><span class="mk flat" data-k="gold"><b>금</b><i>3,677.9달러</i><u>· 0.00%</u></span></span><span class="mkat">2026-12-20 18:32 기준 · 흐름 보기 ↗</span></div></div></a></div><main>
+  
+  <div class="wrap">
+    
+    
+    <div class="tagline"><span class="lead-label">오늘의 머리 해설</span></div>
+    <div class="carousel c-hero" data-auto="7000">
+  <div class="viewport"><div class="track"><div class="slide"><a class="hero c-technology" href="../../../article/health-helper-chatbot-kdca-20261031/">
+  <img src="../../../images/lib/0626.jpg" alt="공장 통로에서 남성이 스마트폰을 확인하는 모습">
+  <span class="shade"></span>
+  <span class="inner">
+    <span class="chips hchips"><span class="badge">기술 뉴스의 요모조모</span></span>
+    <span class="h1">AI 건강도우미 챗봇, 국가 건강조사 500만 건으로 위험도 보기</span>
+    <span class="p">질병관리청과 과기정통부가 10월 28일부터 24시간 쓰는 AI 건강도우미 챗봇을 열었어요. 키·몸무게와 생활습관을 적으면 비슷한 또래와 견준 만성질환 위험도를 신호등과 그래프로 보여줘요.</span>
+    <span class="meta-row light"><span class="date">2026. 10. 31</span></span>
+    <span class="more">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="hero c-technology" href="../../../article/privacy-consent-notice-refuse-20261030/">
+  <img src="../../../images/lib/0140.jpg" alt="작업장에서 남성이 도면을 살펴보는 모습">
+  <span class="shade"></span>
+  <span class="inner">
+    <span class="chips hchips"><span class="badge">기술 뉴스의 요모조모</span></span>
+    <span class="h1">개인정보 동의제도 개편 논의, 사전 동의에서 고지 후 거부로?</span>
+    <span class="p">앱을 깔 때마다 누르던 동의 버튼 대신 알림만 받는 날이 올까요. 정부는 11월 1일 국민 200명과 개인정보 동의제도를 토론하고, 정책 방향을 연내 내놓겠다고 해요.</span>
+    <span class="meta-row light"><span class="date">2026. 10. 30</span></span>
+    <span class="more">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="hero c-technology" href="../../../article/local-admin-common-system-cloud-20261029/">
+  <img src="../../../images/lib/0222.jpg" alt="정비소에서 남성이 차량 하부를 점검하는 모습">
+  <span class="shade"></span>
+  <span class="inner">
+    <span class="chips hchips"><span class="badge">기술 뉴스의 요모조모</span></span>
+    <span class="h1">차세대 지방행정 공통시스템, 243개 지방정부를 16개 클라우드로</span>
+    <span class="p">정부가 10월 28일 연석회의에서 243개 지방정부에 흩어진 행정시스템을 16개 시·도 단위 클라우드로 묶는 계획을 다뤘어요. 올해 말 발주해 2028년부터 2029년 말까지 차례로 문을 열어요.</span>
+    <span class="meta-row light"><span class="date">2026. 10. 29</span></span>
+    <span class="more">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="hero c-technology" href="../../../article/digital-mid-range-forecast-20261028/">
+  <img src="../../../images/lib/0571.jpg" alt="물류창고에서 여성이 태블릿을 확인하는 모습">
+  <span class="shade"></span>
+  <span class="inner">
+    <span class="chips hchips"><span class="badge">기술 뉴스의 요모조모</span></span>
+    <span class="h1">디지털 중기예보 11월 시행, 4~10일 뒤 날씨가 5km 격자로</span>
+    <span class="p">다음 주 목요일 날씨를 보면 시·도 단위로 비가 오는지 안 오는지만 나왔어요. 11월부터는 4~10일 뒤 예보가 5km 격자와 3~6시간 간격으로 바뀌고, 비도 확률 4단계로 알려줘요.</span>
+    <span class="meta-row light"><span class="date">2026. 10. 28</span></span>
+    <span class="more">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="hero c-technology" href="../../../article/local-tax-refund-private-app-20261027/">
+  <img src="../../../images/lib/0626.jpg" alt="공장 통로에서 남성이 스마트폰을 확인하는 모습">
+  <span class="shade"></span>
+  <span class="inner">
+    <span class="chips hchips"><span class="badge">기술 뉴스의 요모조모</span></span>
+    <span class="h1">지방세 환급금 조회, 12월부터 민간 앱에서 청구까지 한 번에</span>
+    <span class="p">행정안전부가 10월 22일 지방정부·금융결제원·민간 기업과 지방세 환급금 서비스 업무협약을 맺었어요. 2026년 12월 개통이 예정돼 있어요.</span>
+    <span class="meta-row light"><span class="date">2026. 10. 27</span></span>
+    <span class="more">본문 읽기 ↗</span>
+  </span>
+</a></div></div></div>
+  <button class="cnav prev" aria-label="이전">‹</button>
+  <button class="cnav next" aria-label="다음">›</button>
+  <div class="dots"><button class="dot on" data-i="0" aria-label="1번째"></button><button class="dot" data-i="1" aria-label="2번째"></button><button class="dot" data-i="2" aria-label="3번째"></button><button class="dot" data-i="3" aria-label="4번째"></button><button class="dot" data-i="4" aria-label="5번째"></button></div>
+</div>
+    
+  </div>
+  
+  <div class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title">기술 해설</h2>
+      </div>
+      <style>
+.mmore{display:none}
+@media (max-width:760px){
+  html.mfold .card.mh{display:none}
+  html.mfold .mmore{display:flex;justify-content:center;align-items:center;gap:6px;width:100%;margin:18px 0 6px;padding:14px 16px;
+    border:1px solid var(--line);border-radius:12px;background:#fff;font:inherit;font-size:15px;font-weight:800;color:var(--ink);cursor:pointer}
+  html.mfold .mmore:active{background:var(--soft)}
+}
+</style><script>document.documentElement.classList.add('mfold');</script>
+      <div class="grid"><a class="card c-technology" href="../../../article/health-helper-chatbot-kdca-20261031/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0626.jpg" alt="공장 통로에서 남성이 스마트폰을 확인하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">AI 건강도우미 챗봇, 국가 건강조사 500만 건으로 위험도 보기</span>
+    <span class="p">질병관리청과 과기정통부가 10월 28일부터 24시간 쓰는 AI 건강도우미 챗봇을 열었어요. 키·몸무게와 생활습관을 적으면 비슷한 또래와 견준 만성질환 위험도를 신호등과 그래프로 보여줘요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 31</span></span>
+  </span>
+</a><a class="card c-technology" href="../../../article/privacy-consent-notice-refuse-20261030/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0140.jpg" alt="작업장에서 남성이 도면을 살펴보는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">개인정보 동의제도 개편 논의, 사전 동의에서 고지 후 거부로?</span>
+    <span class="p">앱을 깔 때마다 누르던 동의 버튼 대신 알림만 받는 날이 올까요. 정부는 11월 1일 국민 200명과 개인정보 동의제도를 토론하고, 정책 방향을 연내 내놓겠다고 해요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 30</span></span>
+  </span>
+</a><a class="card c-technology" href="../../../article/local-admin-common-system-cloud-20261029/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0222.jpg" alt="정비소에서 남성이 차량 하부를 점검하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">차세대 지방행정 공통시스템, 243개 지방정부를 16개 클라우드로</span>
+    <span class="p">정부가 10월 28일 연석회의에서 243개 지방정부에 흩어진 행정시스템을 16개 시·도 단위 클라우드로 묶는 계획을 다뤘어요. 올해 말 발주해 2028년부터 2029년 말까지 차례로 문을 열어요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 29</span></span>
+  </span>
+</a><a class="card c-technology" href="../../../article/digital-mid-range-forecast-20261028/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0571.jpg" alt="물류창고에서 여성이 태블릿을 확인하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">디지털 중기예보 11월 시행, 4~10일 뒤 날씨가 5km 격자로</span>
+    <span class="p">다음 주 목요일 날씨를 보면 시·도 단위로 비가 오는지 안 오는지만 나왔어요. 11월부터는 4~10일 뒤 예보가 5km 격자와 3~6시간 간격으로 바뀌고, 비도 확률 4단계로 알려줘요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 28</span></span>
+  </span>
+</a><a class="card c-technology" href="../../../article/local-tax-refund-private-app-20261027/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0626.jpg" alt="공장 통로에서 남성이 스마트폰을 확인하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">지방세 환급금 조회, 12월부터 민간 앱에서 청구까지 한 번에</span>
+    <span class="p">행정안전부가 10월 22일 지방정부·금융결제원·민간 기업과 지방세 환급금 서비스 업무협약을 맺었어요. 2026년 12월 개통이 예정돼 있어요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 27</span></span>
+  </span>
+</a><a class="card c-technology" href="../../../article/ai-datacenter-power-assessment-cap-20261026/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0535.jpg" alt="테이블에서 노트북을 보며 이야기하는 남녀"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">AI 데이터센터 특별법 시행령, 전력 평가 면제 50MW냐 100MW냐</span>
+    <span class="p">정부가 10월 23일 AI 데이터센터 생태계 지원 방안을 내놨지만, 전력계통영향평가를 면제하는 규모의 상한은 정하지 못했어요. 기후에너지환경부는 50MW, 과학기술정보통신부는 100MW를 놓고 있어요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 26</span></span>
+  </span>
+</a></div>
+      <div class="carousel c-feat" data-auto="7000">
+  <div class="viewport"><div class="track"><div class="slide"><a class="feature c-technology" href="../../../article/ai-training-data-aihub-mandate-20261020/">
+  <span class="fimg"><img loading="lazy" src="../../../images/lib/0130.jpg" alt="전자제품 매장에서 남녀가 상품을 살펴보는 모습"></span>
+  <span class="ftext">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">AI허브 학습용데이터 연계 의무화, AI기본법 개정안이 바꾸는 것</span>
+    <span class="p">10월 13일 국무회의가 AI기본법과 데이터산업법 개정안을 통과시켰어요. 정부사업으로 만든 AI 학습용 데이터를 'AI허브'에 내놓게 하는 내용이에요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 20</span></span>
+    <span class="more dark">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="feature c-technology" href="../../../article/cheollian-6-environment-satellite-20261019/">
+  <span class="fimg"><img loading="lazy" src="../../../images/lib/0389.jpg" alt="실험실에서 시약을 살펴보는 두 여성"></span>
+  <span class="ftext">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">천리안위성 6호 예타 통과, 미세먼지·적조 보는 위성 2033년 발사</span>
+    <span class="p">미세먼지 예보와 적조 속보에 쓰이는 위성의 다음 세대 사업이 8월 25일 예비타당성조사를 통과했어요. 총사업비 7700억원을 들여 내년부터 7년간 개발하고, 2033년 발사가 목표예요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 19</span></span>
+    <span class="more dark">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="feature c-technology" href="../../../article/external-survey-tool-privacy-20261018/">
+  <span class="fimg"><img loading="lazy" src="../../../images/lib/0602.jpg" alt="노트북 화면에 그래프가 떠 있는 책상 위 서류들"></span>
+  <span class="ftext">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">외부 설문도구 개인정보 기준, 구글폼·네이버폼 쓰는 공공기관은</span>
+    <span class="p">개인정보보호위원회가 10월 16일 보도참고 자료를 내고 구글폼, 네이버폼 같은 외부 설문도구를 쓸 때 지킬 개인정보 처리 기준을 다시 안내하겠다고 밝혔어요. 공공기관용 준수사항은 사례 중심으로 보완해 알릴 계획이에요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 18</span></span>
+    <span class="more dark">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="feature c-technology" href="../../../article/police-ai-fake-detection-plan-20261017/">
+  <span class="fimg"><img loading="lazy" src="../../../images/police-ai-fake-detection-plan-20261017-hero.jpg" alt="어두운 조명 아래 모니터 여러 대가 놓인 한국 경찰 분석실의 뒷모습"></span>
+  <span class="ftext">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">경찰 AI 조작물 탐지·분석체계, 분석관 전국 배치로 달라지는 것</span>
+    <span class="p">경찰이 10월 16일 AI로 만든 가짜 영상과 음성을 가려내는 탐지·분석체계를 고도화하겠다고 밝혔어요. 시스템 개발과 함께 AI 전문분석관을 전국 시도경찰청에 두는 계획이에요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 17</span></span>
+    <span class="more dark">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="feature c-technology" href="../../../article/ai-tempi-smart-greenhouse-20261016/">
+  <span class="fimg"><img loading="lazy" src="../../../images/ai-tempi-smart-greenhouse-20261016-hero.jpg" alt="해 질 무렵 한국 농촌 들판에 늘어선 비닐하우스와 온실"></span>
+  <span class="ftext">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">AI 스마트온실 온도 관리 AI-TEMPI, 토마토 수확 전문가의 98%</span>
+    <span class="p">농촌진흥청이 10월 16일 중소형 스마트온실의 환기와 난방을 AI가 맡는 'AI-TEMPI' 기술을 알렸어요. 자체 시험 온실에서 토마토 수확량이 재배 전문가가 관리한 온실의 98% 수준이었어요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 16</span></span>
+    <span class="more dark">본문 읽기 ↗</span>
+  </span>
+</a></div></div></div>
+  <button class="cnav prev" aria-label="이전">‹</button>
+  <button class="cnav next" aria-label="다음">›</button>
+  <div class="dots"><button class="dot on" data-i="0" aria-label="1번째"></button><button class="dot" data-i="1" aria-label="2번째"></button><button class="dot" data-i="2" aria-label="3번째"></button><button class="dot" data-i="3" aria-label="4번째"></button><button class="dot" data-i="4" aria-label="5번째"></button></div>
+</div>
+      <div class="grid"><a class="card c-technology" href="../../../article/space-innovation-product-designation-20261025/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0685.jpg" alt="의류 공장에서 근로자들이 작업하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">우주항공 혁신제품 지정제도, 11월 20일까지 신청하면 3년 수의계약</span>
+    <span class="p">우주항공청이 10월 23일 우주항공분야 혁신제품 지정제도를 본격 운영한다고 밝혔어요. 연구개발로 만든 우주 기술 제품이 공공기관에 수의계약으로 팔릴 길이 열리고, 신청은 11월 20일까지예요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 25</span></span>
+  </span>
+</a><a class="card c-technology" href="../../../article/semiconductor-megaproject-time-regulation-20261024/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0378.jpg" alt="사무실에서 노트북으로 작업하는 남성과 동료들"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">반도체 메가프로젝트 규제합리화, 산단 조성 10년을 5년으로</span>
+    <span class="p">산업통상부가 10월 23일 반도체 투자·연구·지원에 드는 시간을 줄이는 규제 개선안을 내놨어요. 산업단지를 만드는 데 10년 넘게 걸리던 것을 5년 안으로 줄이겠다는 목표가 담겼어요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 24</span></span>
+  </span>
+</a><a class="card c-technology" href="../../../article/seed-implementation-strategy-20261023/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0640.jpg" alt="사무실에서 여성들이 프로젝트 보드를 보는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">7대 SEED 프로젝트 이행전략, 연내 분야별로 수립 착수</span>
+    <span class="p">과기정통부가 10월 22일 대통령실과 관계부처가 모인 회의를 열고 7대 SEED 프로젝트의 분야별 핵심 미션과 성과목표를 구체화하기 시작했어요. 분야별 이행전략은 연내에 나와요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 23</span></span>
+  </span>
+</a><a class="card c-technology" href="../../../article/incheon-subway-5g-wifi-20261022/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0294.jpg" alt="휴대폰 수리점에서 남성이 메모하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">지하철 5G 와이파이, 인천 1·2호선 속도 2.6~3.4배로</span>
+    <span class="p">과학기술정보통신부가 10월 21일 인천지하철 2호선에서 5G 와이파이 체험 행사를 열었어요. 인천 1·2호선은 이동통신 3사가 모두 5G 와이파이를 깐 첫 노선이고, 평균 다운링크 속도가 83.2Mbps에서 215~285Mbps로 올랐어요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 22</span></span>
+  </span>
+</a><a class="card mh c-technology" href="../../../article/infosec-disclosure-all-listed-20261021/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0704.jpg" alt="사무실에서 남성이 모니터를 보며 일하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">정보보호 공시 의무, 2027년 전체 상장사로 확대, 매출 기준 폐지</span>
+    <span class="p">내가 투자한 회사나 다니는 회사가 보안에 돈과 사람을 얼마나 쓰는지 공개 자료로 확인할 수 있는 범위가 내년부터 넓어져요. 정보보호 공시 의무가 매출 3000억원 이상 상장사에서 코스피·코스닥 전체 상장사로 확대돼요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 21</span></span>
+  </span>
+</a><a class="card mh c-technology" href="../../../article/ai-training-data-aihub-mandate-20261020/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0130.jpg" alt="전자제품 매장에서 남녀가 상품을 살펴보는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">AI허브 학습용데이터 연계 의무화, AI기본법 개정안이 바꾸는 것</span>
+    <span class="p">10월 13일 국무회의가 AI기본법과 데이터산업법 개정안을 통과시켰어요. 정부사업으로 만든 AI 학습용 데이터를 'AI허브'에 내놓게 하는 내용이에요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 20</span></span>
+  </span>
+</a><a class="card mh c-technology" href="../../../article/cheollian-6-environment-satellite-20261019/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0389.jpg" alt="실험실에서 시약을 살펴보는 두 여성"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">천리안위성 6호 예타 통과, 미세먼지·적조 보는 위성 2033년 발사</span>
+    <span class="p">미세먼지 예보와 적조 속보에 쓰이는 위성의 다음 세대 사업이 8월 25일 예비타당성조사를 통과했어요. 총사업비 7700억원을 들여 내년부터 7년간 개발하고, 2033년 발사가 목표예요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 19</span></span>
+  </span>
+</a><a class="card mh c-technology" href="../../../article/external-survey-tool-privacy-20261018/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0602.jpg" alt="노트북 화면에 그래프가 떠 있는 책상 위 서류들"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">외부 설문도구 개인정보 기준, 구글폼·네이버폼 쓰는 공공기관은</span>
+    <span class="p">개인정보보호위원회가 10월 16일 보도참고 자료를 내고 구글폼, 네이버폼 같은 외부 설문도구를 쓸 때 지킬 개인정보 처리 기준을 다시 안내하겠다고 밝혔어요. 공공기관용 준수사항은 사례 중심으로 보완해 알릴 계획이에요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 18</span></span>
+  </span>
+</a><a class="card mh c-technology" href="../../../article/police-ai-fake-detection-plan-20261017/">
+  <span class="thumb"><img loading="lazy" src="../../../images/police-ai-fake-detection-plan-20261017-hero.jpg" alt="어두운 조명 아래 모니터 여러 대가 놓인 한국 경찰 분석실의 뒷모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">경찰 AI 조작물 탐지·분석체계, 분석관 전국 배치로 달라지는 것</span>
+    <span class="p">경찰이 10월 16일 AI로 만든 가짜 영상과 음성을 가려내는 탐지·분석체계를 고도화하겠다고 밝혔어요. 시스템 개발과 함께 AI 전문분석관을 전국 시도경찰청에 두는 계획이에요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 17</span></span>
+  </span>
+</a><a class="card mh c-technology" href="../../../article/ai-tempi-smart-greenhouse-20261016/">
+  <span class="thumb"><img loading="lazy" src="../../../images/ai-tempi-smart-greenhouse-20261016-hero.jpg" alt="해 질 무렵 한국 농촌 들판에 늘어선 비닐하우스와 온실"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">AI 스마트온실 온도 관리 AI-TEMPI, 토마토 수확 전문가의 98%</span>
+    <span class="p">농촌진흥청이 10월 16일 중소형 스마트온실의 환기와 난방을 AI가 맡는 'AI-TEMPI' 기술을 알렸어요. 자체 시험 온실에서 토마토 수확량이 재배 전문가가 관리한 온실의 98% 수준이었어요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 16</span></span>
+  </span>
+</a><a class="card mh c-technology" href="../../../article/space-insurance-defense-mutual-aid-20261016/">
+  <span class="thumb"><img loading="lazy" src="../../../images/space-insurance-defense-mutual-aid-20261016-hero.jpg" alt="새벽 하늘로 발사되는 로켓의 연기가 보이는 한국 발사장 전경"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">우주보험 방산공제조합 가입, 우주기업의 보증 부담은 어떻게 달라지나</span>
+    <span class="p">우주항공청이 10월 15일 우주기업도 방위산업공제조합에 가입할 수 있다고 설명회를 열었어요. 10월 8일 시행된 방위산업 발전 및 지원에 관한 법률 개정에 따른 거예요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 16</span></span>
+  </span>
+</a><a class="card mh c-technology" href="../../../article/neonsat-first-image-14h-20261015/">
+  <span class="thumb"><img loading="lazy" src="../../../images/neonsat-first-image-14h-20261015-hero.jpg" alt="밤하늘로 오르는 로켓 발사를 멀리서 바라보는 한국 해안 풍경"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">초소형군집위성 첫 영상, 발사 14시간 29분 만에 받았다</span>
+    <span class="p">우주항공청이 10월 15일 누리호 5차로 올린 초소형군집위성 2~6호가 발사 약 14시간 29분 만에 첫 영상을 보냈다고 알렸어요. 지난 8일 교신 성공 다음 단계가 하나 넘어간 거예요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 15</span></span>
+  </span>
+</a><a class="card mh c-technology" href="../../../article/custom-cosmetics-ai-technician-20261015/">
+  <span class="thumb"><img loading="lazy" src="../../../images/custom-cosmetics-ai-technician-20261015-hero.jpg" alt="환한 한국 화장품 매장 안 스킨케어 진열대와 계산대 앞 손님의 뒷모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">맞춤형화장품 조제관리사, 한 명이 여러 매장을 AI로 맡는다는데</span>
+    <span class="p">정부가 10월 14일 K-뷰티 육성 방안을 내놨어요. 피부 데이터뱅크로 AI 진단을 키우고, 맞춤형화장품 매장마다 한 명씩 두는 조제관리사 기준도 손보겠다는 내용이에요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 15</span></span>
+  </span>
+</a><a class="card mh c-technology" href="../../../article/publicity-right-digital-replica-20261014/">
+  <span class="thumb"><img loading="lazy" src="../../../images/publicity-right-digital-replica-20261014-hero.jpg" alt="가을 저녁 한국 도시의 지하철역 계단을 내려가는 사람들의 뒷모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">퍼블리시티권 침해 형사처벌 추진, AI로 흉내 낸 얼굴·목소리는</span>
+    <span class="p">지식재산처가 10월 14일 국정감사 후속 조치로 인격표지권(퍼블리시티권) 침해에 형사처벌을 신설하고 AI 모사물을 규율 대상에 명시하겠다고 밝혔어요. 형량과 시기는 아직 나오지 않았어요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 14</span></span>
+  </span>
+</a><a class="card mh c-technology" href="../../../article/mobile-id-bank-apps-live-20261014/">
+  <span class="thumb"><img loading="lazy" src="../../../images/mobile-id-bank-apps-live-20261014-hero.jpg" alt="스마트폰으로 은행 앱을 보는 사람의 옆모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">모바일 신분증 은행 앱 4곳, 10월 14일부터 발급받는 방법</span>
+    <span class="p">은행 앱을 열면 모바일 신분증 발급 메뉴가 생기는 날이 10월 14일이에요. 행정안전부가 지난 9월 27일 글에서 '10월부터'라고 알렸던 일의 날짜를 확정해, IBK기업은행과 신한·우리·하나은행 앱에서 시작해요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 14</span></span>
+  </span>
+</a><a class="card mh c-technology" href="../../../article/physical-ai-tech-week-7000-20261013/">
+  <span class="thumb"><img loading="lazy" src="../../../images/physical-ai-tech-week-7000-20261013-hero.jpg" alt="한국 제조 공장 안에서 로봇 팔이 부품을 옮기는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">피지컬 AI 테크 위크 개막, 2027년 실증 7000억원은 어디에 쓰나</span>
+    <span class="p">과기정통부가 10월 13~14일 코엑스에서 피지컬 AI 테크 위크를 열어요. 첫날 2027년 범부처 피지컬 AI 사업을 설명하는데, 보도에 나온 2027년 실증 예산은 7000억원이에요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 13</span></span>
+  </span>
+</a><a class="card mh c-technology" href="../../../article/waste-helper-app-gajyeoga-20261012/">
+  <span class="thumb"><img loading="lazy" src="../../../images/waste-helper-app-gajyeoga-20261012-hero.jpg" alt="한국 아파트 단지의 분리배출 구역과 재활용 수거함"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">폐기물 도우미 앱 '가져가', 은평구에서 13일부터 써보는 AI 분리배출</span>
+    <span class="p">기후에너지환경부와 과기정통부가 AI 폐기물 처리 도우미 앱 '가져가'의 실증을 10월 13일 서울 은평구에서 시작해요. 사진을 찍으면 폐기물 종류를 알아보고, 배출 방법과 대형폐기물 수수료 결제까지 한 앱에서 처리해요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 12</span></span>
+  </span>
+</a><a class="card mh c-technology" href="../../../article/tokenization-imf-gfsr-20261012/">
+  <span class="thumb"><img loading="lazy" src="../../../images/tokenization-imf-gfsr-20261012-hero.jpg" alt="해 뜨기 전 한국 도심 금융가의 고층 건물 불빛"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">기술</span></span>
+    <span class="h3">금융자산 토큰화, IMF 보고서가 짚은 효율과 취약성은 무엇일까</span>
+    <span class="p">한국은행과 IMF가 10월 8일 금융자산 토큰화를 다룬 보고서 발표 행사를 열었어요. 거래는 빨라지고 비용은 줄지만, 위기에는 충격이 한꺼번에 번질 수 있다는 경고가 담겼어요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 12</span></span>
+  </span>
+</a></div>
+      <button type="button" class="mmore" onclick="document.documentElement.classList.remove('mfold')">기술 해설 14편 더 보기 <span aria-hidden="true">↓</span></button>
+      <nav class="pager"><a href="../../../technology/page/2/" class="pv">← 이전</a><a href="../../../technology/">1</a><a href="../../../technology/page/2/">2</a><span class="on">3</span><a href="../../../technology/page/4/">4</a><a href="../../../technology/page/5/">5</a><a href="../../../technology/page/4/" class="pv">다음 →</a></nav>
+    </div>
+  </div>
+  
+</main><script>
+(function(){
+  document.querySelectorAll('.carousel').forEach(function(c){
+    var track=c.querySelector('.track'), slides=c.querySelectorAll('.slide'),
+        dots=c.querySelectorAll('.dot'), i=0, n=slides.length, timer=null;
+    function go(k){
+      i=(k+n)%n;
+      track.style.transform='translateX('+(-i*100)+'%)';
+      dots.forEach(function(d,j){ d.classList.toggle('on', j===i); });
+    }
+    c.querySelector('.prev').addEventListener('click',function(e){e.preventDefault();go(i-1);rest();});
+    c.querySelector('.next').addEventListener('click',function(e){e.preventDefault();go(i+1);rest();});
+    dots.forEach(function(d){ d.addEventListener('click',function(e){e.preventDefault();go(+d.dataset.i);rest();}); });
+    function start(){ var ms=+c.dataset.auto||0; if(ms) timer=setInterval(function(){go(i+1);},ms); }
+    function rest(){ clearInterval(timer); start(); }
+    c.addEventListener('mouseenter',function(){clearInterval(timer);});
+    c.addEventListener('mouseleave',start);
+    var x0=null;
+    c.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+    c.addEventListener('touchend',function(e){
+      if(x0===null)return; var dx=e.changedTouches[0].clientX-x0;
+      if(Math.abs(dx)>40){ go(dx<0?i+1:i-1); rest(); } x0=null;
+    },{passive:true});
+    start();
+  });
+})();
+</script><script>
+(function(){
+  var KEY = 'yomojomo.saved';
+  function read(){
+    try { var v = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(v) ? v : []; }
+    catch(e){ return []; }
+  }
+  function write(list){
+    try { localStorage.setItem(KEY, JSON.stringify(list.slice(0, 500))); return true; }
+    catch(e){ return false; }
+  }
+  var ON  = "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M6 3.6h12v16.8l-6-4.2-6 4.2z\"/></svg>";
+  var OFF = "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 3.6h12v16.8l-6-4.2-6 4.2z\"/></svg>";
+
+  function paintCount(){
+    var n = read().length;
+    var els = document.querySelectorAll('[data-saved-count]');
+    Array.prototype.forEach.call(els, function(el){
+      el.textContent = n ? String(n) : '';
+      el.hidden = !n;
+    });
+  }
+  function paintBtn(btn){
+    var on = read().indexOf(btn.getAttribute('data-slug')) >= 0;
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.classList.toggle('on', on);
+    var sp = btn.querySelector('span');
+    if (sp) sp.textContent = on ? '저장됨' : '나중에 읽기';
+    var svg = btn.querySelector('svg');
+    if (svg) svg.outerHTML = on ? ON : OFF;
+  }
+
+  var btns = document.querySelectorAll('[data-act="save"]');
+  Array.prototype.forEach.call(btns, function(btn){
+    paintBtn(btn);
+    btn.addEventListener('click', function(){
+      var slug = btn.getAttribute('data-slug');
+      var list = read(), i = list.indexOf(slug);
+      if (i >= 0) list.splice(i, 1); else list.unshift(slug);
+      if (!write(list)) { alert('이 브라우저에서는 저장이 막혀 있어요.'); return; }
+      Array.prototype.forEach.call(document.querySelectorAll('[data-act="save"][data-slug="' + slug + '"]'), paintBtn);
+      paintCount();
+    });
+  });
+  paintCount();
+
+  // 담아둔 글 목록 화면
+  var box = document.getElementById('savedlist');
+  if (box && window.YOMO_ALL) {
+    var draw = function(){
+      var keep = read();
+      var by = {}; window.YOMO_ALL.forEach(function(a){ by[a.s] = a; });
+      var rows = keep.map(function(sl){ return by[sl]; }).filter(Boolean);
+      document.getElementById('savedempty').hidden = rows.length > 0;
+      document.getElementById('savedtools').hidden = rows.length === 0;
+      box.innerHTML = rows.map(function(a){
+        return '<li class="svi"><a href="../article/' + a.s + '/">'
+          + '<span class="svcat">' + a.c + '</span>'
+          + '<span class="svt">' + a.t + '</span>'
+          + '<span class="svd">' + (a.d || '밑바탕') + '</span></a>'
+          + '<button class="svx" type="button" data-drop="' + a.s + '" aria-label="목록에서 빼기">빼기</button></li>';
+      }).join('');
+    };
+    box.addEventListener('click', function(e){
+      var el = e.target.closest ? e.target.closest('[data-drop]') : null;
+      if (!el) return;
+      var list = read(), i = list.indexOf(el.getAttribute('data-drop'));
+      if (i >= 0) { list.splice(i, 1); write(list); draw(); paintCount(); }
+    });
+    var clr = document.getElementById('savedclear');
+    if (clr) clr.addEventListener('click', function(){
+      if (!confirm('저장한 글을 모두 지울까요?')) return;
+      write([]); draw(); paintCount();
+    });
+    draw();
+  }
+})();
+</script><script>
+(function(){
+  var list = document.querySelectorAll('.hd-date');
+  if (!list.length) return;
+  var n = new Date(Date.now() + 9 * 3600 * 1000);
+  var d = ['일','월','화','수','목','금','토'];
+  var s = n.getUTCFullYear() + '년 ' + (n.getUTCMonth() + 1) + '월 '
+    + n.getUTCDate() + '일 ' + d[n.getUTCDay()] + '요일';
+  // 날짜 칸이 둘이다. 넓은 화면은 메뉴 오른쪽, 좁은 화면은 로고 오른쪽. 둘 다 고친다.
+  Array.prototype.forEach.call(list, function(e){ e.textContent = s; });
+})();
+</script><button class="gotop" type="button" aria-label="맨 위로">
+  <svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16V5M5 10l5-5 5 5"/></svg>
+</button><script>
+(function(){
+  var b = document.querySelector('.gotop');
+  if (!b) return;
+  var tick = function(){
+    if (window.pageYOffset > 600) b.classList.add('on'); else b.classList.remove('on');
+  };
+  window.addEventListener('scroll', tick, { passive: true });
+  tick();
+  b.addEventListener('click', function(){
+    try { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+    catch (e) { window.scrollTo(0, 0); }   // 옛 브라우저
+  });
+})();
+</script><footer class="site-foot"><div class="wrap">
+  <div class="foot-top">
+    <div class="fcol brand">
+      <div class="flogo"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M16 3 28.5 10.2 16 17.4 3.5 10.2Z" fill="currentColor"/>
+  <path d="M3.5 10.2 16 17.4V29L3.5 21.8Z" fill="currentColor" opacity=".38"/>
+  <path d="M28.5 10.2 16 17.4V29l12.5-7.2Z" fill="var(--accent)"/>
+</svg><span class="name">요모조모</span><span class="dot">.</span></div>
+      <p class="fsub">오늘 뉴스, 요모조모 따져봅니다</p>
+      <p class="fsub2">시사 해설 · 밑바탕부터 차근차근</p>
+      <a class="fnav" href="https://www.youtube.com/@yomojomo_news" target="_blank" rel="noopener"><span>유튜브 1분 쇼츠</span><span class="fnav-go">↗</span></a>
+    </div>
+    <div class="fcol">
+      <h4>안내</h4>
+      <ul>
+        <li><a href="../../../about/">요모조모 소개</a></li>
+        <li><a href="../../../notes/">편집 노트</a></li>
+        <li><a href="../../../corrections/">정정 기록</a></li>
+        <li><a href="../../../terms/">이용약관</a></li>
+        <li><a href="../../../privacy/">개인정보 처리방침</a></li>
+        <li><a href="../../../sitemap.xml">사이트맵</a></li>
+      </ul>
+    </div>
+    <div class="fcol wide">
+      <h4>읽기 전에</h4>
+      <p class="fnote fj">요모조모는 언론사가 아닙니다. 글과 사진은 인공지능이 만들며, 날짜와 수치는 작성 시점의 것입니다. 중요한 판단 전에는 원 출처를 함께 확인해 주세요.</p>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 요모조모. 이해를 위한 한 걸음.</span>
+    <span class="fmail">문의 yomojomo.news@gmail.com</span>
+  </div>
+</div></footer>
+</body></html>

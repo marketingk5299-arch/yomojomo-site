@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>밑바탕 | 요모조모</title>
+<meta name="description" content="뉴스를 읽기 전에 알아두면 좋은 것들을 모았습니다.">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:site_name" content="요모조모">
+<meta property="og:title" content="밑바탕 | 요모조모">
+<meta property="og:description" content="뉴스를 읽기 전에 알아두면 좋은 것들을 모았습니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yomojomo.kr/basics/page/10/">
+<meta property="og:image" content="https://yomojomo.kr/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="밑바탕 | 요모조모">
+<meta name="twitter:description" content="뉴스를 읽기 전에 알아두면 좋은 것들을 모았습니다.">
+<meta name="twitter:image" content="https://yomojomo.kr/og-default.jpg">
+<link rel="canonical" href="https://yomojomo.kr/basics/page/10/">
+
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="요모조모" href="https://yomojomo.kr/rss.xml">
+<meta name="naver-site-verification" content="a7f985461a40c8fa5ad31ad3ad4d30b965d0a402">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SEPS0W390M"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+// 관리실 열쇠가 든 브라우저(=운영자 본인)는 세지 않는다. 고치느라 오래 머문 시간이 숫자를 부풀린다.
+if (!(function () { try { return localStorage.getItem('yomo-gh'); } catch (e) { return null; } })()) {
+  gtag('config', 'G-SEPS0W390M', { anonymize_ip: true });
+}
+// 글 끝 배너를 누르면 따로 센다. 관리실 「배너 누름」이 이걸 읽는다.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a.bnr-item');
+  if (a) gtag('event', 'banner_click', { link_url: a.href, banner_slot: (a.parentNode.className || '').replace('bnr ', ''), transport_type: 'beacon' });
+});
+</script>
+
+<style>/* 글이 짧아 스크롤바가 없는 쪽(저장한 글 등)에서 화면이 옆으로 밀리지 않게, 스크롤바 자리를 늘 비워 둔다. */
+html{scrollbar-gutter:stable}
+</style>
+<style>/* 2026-09-30 이름 손질: 지표 띠 왼쪽 「오늘 시장」 이름표, 광고 배너 이름표, 저장한 글 안내 */
+.mkwrap{display:flex;align-items:center;gap:18px}
+.mkwrap .mkrow{flex:1;min-width:0}
+.mktag{flex:none;font-size:11.5px;font-weight:800;letter-spacing:.02em;color:#0f1319;background:#fff;padding:4px 8px;border-radius:5px;line-height:1}
+@media (max-width:760px){.mkband .wrap.mkwrap{position:relative;display:block}.mkwrap::before{content:'';position:absolute;left:0;top:0;bottom:0;width:96px;z-index:1;background:#0f1319;box-shadow:8px 0 10px -2px #0f1319}.mktag{position:absolute;left:16px;top:50%;transform:translateY(-50%);z-index:2}.mkwrap .mkrow{padding-left:108px}}
+.bnr-ad{display:block;margin:0 0 -6px;color:var(--muted);font-size:11.5px;font-weight:700;letter-spacing:.02em}
+.svhere{display:inline-block;margin-top:6px;font-size:.88em;color:var(--muted)}
+/* 2026-10-02 우리 것 안내 카드(절세BIZ)에 표식을 달아 광고 사이에서도 눈에 들어오게 */
+.bnr-house{display:flex;align-items:center;gap:18px}
+.bnr-house .bc-body{display:block;min-width:0;flex:1}
+.bc-mark{flex:none;width:64px;height:64px;border-radius:14px;background:#1f3a5f;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;letter-spacing:-.02em}
+.bc-mark b{font-size:19px;font-weight:800}
+.bc-mark i{font-style:normal;font-size:15px;font-weight:800;color:#ffcc33;margin-top:3px}
+.bnr-house.bnr-icon{border-left:4px solid #1f3a5f}
+.bnr-house.bnr-band{background:#1f3a5f;border-color:#1f3a5f;color:#fff;padding:22px 24px}
+.bnr-house.bnr-band .bc-mark{width:80px;height:80px;background:#fff;color:#1f3a5f;border-radius:16px}
+.bnr-house.bnr-band .bc-mark i{color:#c58a00}
+.bnr-house.bnr-band .bc-label{background:rgba(255,255,255,.14);color:#dbe4f0}
+.bnr-house.bnr-band .bc-title{color:#fff;font-size:19px}
+.bnr-house.bnr-band .bc-desc{color:#c9d4e3}
+.bnr-house.bnr-band .bc-go{display:inline-block;margin-top:10px;background:#ffcc33;color:#1f2a3b;border:0;border-radius:999px;padding:7px 14px;font-weight:800}
+.bnr-house.bnr-band:hover{background:#17304f}
+/* 'tint' — 흰 카드와 남색 띠의 중간. 옅은 남색 바탕에 남색 글자, 테두리 단추. 광고를 덮지 않으면서 묻히지도 않게. */
+.bnr-house.bnr-tint{background:#e9eff8;border-color:#c8d5e8;border-left:4px solid #1f3a5f;padding:20px 22px}
+.bnr-house.bnr-tint .bc-label{background:#d7e2f2;color:#1f3a5f}
+.bnr-house.bnr-tint .bc-title{color:#1f3a5f;font-size:18px}
+.bnr-house.bnr-tint .bc-desc{color:#3d4a5c}
+.bnr-house.bnr-tint .bc-go{display:inline-block;margin-top:10px;background:#fff;color:#1f3a5f;border:1.5px solid #1f3a5f;border-radius:999px;padding:6px 14px;font-weight:800}
+.bnr-house.bnr-tint:hover{background:#dfe8f5;border-color:#1f3a5f}
+.bnr-house.bnr-tint:hover .bc-go{background:#1f3a5f;color:#fff}
+/* 휴대폰: 광고보다 커지지 않게 한 줄짜리로 줄인다 (설명·이름표 빼고 표식 작게, 단추는 오른쪽 글자로) */
+@media (max-width:640px){
+  .bnr-house.bnr-tint{align-items:center;gap:12px;padding:12px 14px}
+  .bnr-house.bnr-tint .bc-mark{width:44px;height:44px;border-radius:10px}
+  .bnr-house.bnr-tint .bc-mark b{font-size:14px}.bnr-house.bnr-tint .bc-mark i{font-size:11px;margin-top:2px}
+  .bnr-house.bnr-tint .bc-label,.bnr-house.bnr-tint .bc-desc{display:none}
+  .bnr-house.bnr-tint .bc-body{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .bnr-house.bnr-tint .bc-title{font-size:15px;margin:0}
+  .bnr-house.bnr-tint .bc-go{margin:0;padding:5px 10px;font-size:12.5px;white-space:nowrap;flex:none}
+}
+/* 바닥글 「읽기 전에」 — 줄을 손으로 끊지 않고 양끝 맞춤. 줄 끝이 글 칸(기사 카드) 오른쪽 선에 붙는다. (2026-10-02)
+   네이버 블로그(로고 칸 아래 알약): 저장소 images/naver-logotype.svg(네이버 공식 브랜드 리소스, 손대지 않은 원본)가 있으면
+   「NAVER 블로그」로, 없으면 「네이버 블로그 ↗」 글자로. 네이버 가이드: 모양·색·비율을 바꾸지 않는다. */
+@media (min-width:1001px){.fnote.fj{text-align:justify;text-justify:inter-character}}
+.fnav{display:inline-flex;align-items:center;gap:7px;margin-top:16px;height:34px;padding:0 14px;border:1px solid rgba(255,255,255,.16);border-radius:999px;color:#c9d1db;font-size:13.5px;line-height:1;white-space:nowrap;text-decoration:none}
+.fnav > span{display:block;line-height:1}
+/* 넓은 화면: 로고 칸을 글 폭만큼만 잡고, 알약을 그 폭(=한 줄 소개 폭)으로 펴서 안의 글을 가운데에.
+   좁은 화면: 칸이 좁아 소개가 줄바꿈되므로 알약은 제 크기로, 화살표는 뺀다. */
+@media (min-width:1001px){
+  .site-foot .fcol.brand{width:max-content;max-width:100%}
+  .fcol.brand .fnav{display:flex;justify-content:center;width:100%;box-sizing:border-box}
+}
+.fnav:hover{border-color:rgba(255,255,255,.5);color:#fff}
+.fnv{display:block;width:57px;height:11px}
+.fnav-go{color:#8d97a3;font-size:13px}
+@media (max-width:640px){.fnav{height:32px;padding:0 12px;gap:6px;font-size:13px}.fnav > .fnav-go{display:none}}
+@media (max-width:640px){.bnr-house{gap:14px;align-items:flex-start}.bc-mark{width:52px;height:52px;border-radius:12px}.bc-mark b{font-size:16px}.bc-mark i{font-size:12.5px}.bnr-house.bnr-band .bc-mark{width:60px;height:60px}}
+</style>
+<style>/* 머리 메뉴에 「이어 읽기」가 하나 늘어서, 좁은 화면에서만 칸 사이를 조금 줄인다.
+   넓은 화면은 그대로다. 줄 수와 머리 높이는 늘기 전과 같게 맞췄다. */
+@media (min-width:761px) and (max-width:1180px){.nav a.nv-side{padding-left:10px;padding-right:10px}.nav a.nv-side + a.nv-side{margin-left:2px}}
+@media (min-width:761px) and (max-width:1080px){.nav a.nv-side{padding-left:7px;padding-right:7px;margin-left:12px}.nav a.nv-side + a.nv-side{margin-left:0}}
+/* 같이 읽기 고유색: 연두(사이트 대표색). 편집 노트 띠는 대신 노랑 막대를 쓴다(2026-09-29 맞바꿈). */
+:root{--pk:#8ed600;--pk-bg:#f3f8e8;--pk-chip:#edf6dc;--pk-line:#dcebc3;--pk-ink:#2f5500;--pk-on:#111418}
+.enote:not(.cnote){border-left-color:#ffcc1a}
+/* 밑바탕 고유색: 모래. (같이 읽기가 연두를 가져가면서 회청에서 바꿨다. 2026-09-29)
+   카드 모양은 style.css 에 있어서 여기서 덮어쓴다. */
+.card.basic{background:#f6f0e4;border-color:#e6d9c0}
+.card.basic .thumb{background:#ece0c8}
+.card.basic .p{color:#6b5a44}
+/* 휴대폰: 첫 줄 홈·담아둔 글·같이 읽기·밑바탕·용어 사전, 둘째 줄 분야 여섯.
+   첫 줄은 알약 모양. 같이 읽기는 연두, 밑바탕은 회청 바탕으로 홈 두 칸의 색과 맞춘다.
+   분야는 글자와 밑줄을 그 분야 색으로 칠한다. */
+@media (max-width:760px){
+  /* 윗줄 알약은 양 끝을 아랫줄 분야 탭 양 끝에 맞춘다(홈 왼쪽 = 경제 왼쪽, 용어 사전 오른쪽 = 환경 오른쪽). */
+  .nav{justify-content:space-between;column-gap:4px;row-gap:8px;padding-bottom:0}
+  .nav .nv-home{order:0}
+  .nav .nv-side{order:3}
+  .nav a.nv-saved{order:1}
+  .nav .nv-cats{order:5}
+  .nav a.nv-home,.nav a.nv-side{padding:6px 10px;border-radius:99px;background:#f1f3f6;border:0;font-size:14px;font-weight:700;color:var(--ink-2)}
+  .nav a.nv-picks{background:var(--pk-chip);color:var(--pk-ink)}
+  .nav a.nv-basics{background:#efe3c9;color:#5c4424}
+  .nav a.nv-home.on,.nav a.nv-side.on{background:var(--ink);color:#fff}
+  /* 분야는 폴더 탭. 회색 칸 머리에 분야 색 선, 들어와 있는 분야만 그 색으로 꽉 채운다.
+     탭 아래는 바로 지표 띠라서 서랍 손잡이처럼 붙는다. */
+  .nav .nv-cats{gap:0 3px;margin-top:4px;justify-content:space-between}
+  .nav .nv-cats > a.nv{flex:1 1 0;text-align:center;padding:8px 0 6px;border:0;border-radius:9px 9px 0 0;
+    background:#f4f6f9;color:var(--ink-2);font-weight:700;font-size:14px;box-shadow:inset 0 3px 0 var(--tone)}
+  .nav .nv-cats > a.nv::before,.nav .nv-cats > a.nv::after{display:none}
+  .nav .nv-cats > a.nv.on{background:var(--tone);color:#fff;box-shadow:none}
+}
+@media (max-width:413px){
+  .nav{column-gap:4px}
+  .nav a.nv-home,.nav a.nv-side{padding:6px 8px;font-size:13.5px}
+}
+@media (max-width:359px){
+  .nav a.nv-home,.nav a.nv-side{padding:5px 6px;font-size:12.5px}
+}
+@media (max-width:339px){
+  .nav{column-gap:3px}
+  .nav a.nv-home,.nav a.nv-side{padding:5px 5px;font-size:12px;letter-spacing:-.02em}
+}
+</style>
+<script>(function(){try{
+  var q = location.search.indexOf('edit=1') >= 0;
+  if (q) localStorage.setItem('yomo-edit','1');
+  if (!q && localStorage.getItem('yomo-edit') !== '1') return;
+  var s = document.createElement('script');
+  s.src = '../../../assets/edit.js'; s.defer = true;
+  document.head.appendChild(s);
+}catch(e){}})();</script>
+</head>
+<body><div class="topfix"><header class="site-head"><div class="wrap">
+  <div class="head-row">
+    <a href="../../../" class="logo"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M16 3 28.5 10.2 16 17.4 3.5 10.2Z" fill="currentColor"/>
+  <path d="M3.5 10.2 16 17.4V29L3.5 21.8Z" fill="currentColor" opacity=".38"/>
+  <path d="M28.5 10.2 16 17.4V29l12.5-7.2Z" fill="var(--accent)"/>
+</svg><span class="name">요모조모</span><span class="dot">.</span></a>
+    <span class="hd-date hd-when">2026년 12월 21일 월요일</span>
+    <div class="head-sub">오늘 뉴스, 요모조모 따져봅니다</div>
+    <form class="search" action="../../../search/" method="get" role="search">
+      <button class="sgo" type="submit" aria-label="찾기">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13.5 13.5 L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <input type="search" name="q" placeholder="해설 찾기" aria-label="해설 찾기">
+    </form>
+  </div>
+  <nav class="nav"><a href="../../../" class="nv nv-home">홈</a><a href="../../../picks/" class="nv nv-side nv-picks">이어 읽기</a><a href="../../../basics/" class="nv nv-side nv-basics on">밑바탕</a><a href="../../../words/" class="nv nv-side">용어 사전</a><a href="../../../saved/" class="nv nv-side nv-saved">저장한 글<b class="svcount" data-saved-count hidden></b></a><span class="nv-cats"><a href="../../../economy/" class="nv c-economy">경제</a><a href="../../../society/" class="nv c-society">사회</a><a href="../../../living/" class="nv c-living">생활</a><a href="../../../policy/" class="nv c-policy">정책</a><a href="../../../technology/" class="nv c-technology">기술</a><a href="../../../environment/" class="nv c-environment">환경</a></span>
+    <span class="nav-right"><span class="hd-date">2026년 12월 21일 월요일</span></span>
+  </nav>
+</div><div class="head-line"></div></header><a class="mkband" href="../../../market/"><div class="wrap mkwrap"><span class="mktag">오늘 시장</span><div class="mkrow"><span class="mkset"><span class="mk flat" data-k="usdkrw"><b>원/달러</b><i>1,345.1원</i><u>· 0.00%</u></span><span class="mk flat" data-k="kospi"><b>코스피</b><i>5,150.48</i><u>· 0.00%</u></span><span class="mk flat" data-k="wti"><b>유가</b><i>80.69달러</i><u>· 0.00%</u></span><span class="mk flat" data-k="gold"><b>금</b><i>3,677.9달러</i><u>· 0.00%</u></span></span><span class="mkset mkdup" aria-hidden="true"><span class="mk flat" data-k="usdkrw"><b>원/달러</b><i>1,345.1원</i><u>· 0.00%</u></span><span class="mk flat" data-k="kospi"><b>코스피</b><i>5,150.48</i><u>· 0.00%</u></span><span class="mk flat" data-k="wti"><b>유가</b><i>80.69달러</i><u>· 0.00%</u></span><span class="mk flat" data-k="gold"><b>금</b><i>3,677.9달러</i><u>· 0.00%</u></span></span><span class="mkat">2026-12-20 18:32 기준 · 흐름 보기 ↗</span></div></div></a></div><main class="wrap"><div class="art-head">
+    <h1>밑바탕 <span class="h1sub">10쪽</span></h1>
+    <p class="lead">뉴스를 읽기 전에 알아두면 좋은 것들입니다. 은행 창구와 계약서 앞에서 꼭 필요해지는 말들을 모았습니다.</p>
+  </div>
+  <nav class="bjump"><a class="bj on" href="../../../basics/">전체</a><span class="bj-br" aria-hidden="true"></span><a class="bj c-economy" href="../../../basics/economy/">경제</a><a class="bj c-society" href="../../../basics/society/">사회</a><a class="bj c-living" href="../../../basics/living/">생활</a><a class="bj c-policy" href="../../../basics/policy/">정책</a><a class="bj c-technology" href="../../../basics/technology/">기술</a><a class="bj c-environment" href="../../../basics/environment/">환경</a></nav>
+  <div class="grid"><a class="card c-economy basic" href="../../../article/percent-point-meaning/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0659.jpg" alt="계산대에서 두 사람이 현금을 세는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">경제</span></span>
+    <span class="h3">퍼센트포인트 뜻, %와 %p를 헷갈리면 숫자가 달라지는 까닭</span>
+    <span class="p">뉴스에서 금리가 0.25%p 올랐다고 하면 퍼센트 뒤에 붙은 p가 무엇인지 궁금해져요. 퍼센트포인트는 퍼센트로 나타낸 두 수가 얼마나 떨어져 있는지를 말하는 단위예요.</span>
+    <span class="meta-row"><span class="date basic">밑바탕</span></span>
+  </span>
+</a><a class="card c-living basic" href="../../../article/collective-loan-interim-payment/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0197.jpg" alt="새벽에 남성이 냉동 탑차에서 물건을 내리는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">집단대출 뜻, 분양 아파트 중도금을 단지 단위로 빌리는 방식</span>
+    <span class="p">분양 아파트 계약서를 쓰고 나면 중도금 대출이라는 말이 바로 따라와요. 집단대출은 같은 단지 계약자들이 시행사나 시공사가 정한 은행과 같은 틀로 받는 대출이에요.</span>
+    <span class="meta-row"><span class="date basic">밑바탕</span></span>
+  </span>
+</a><a class="card c-policy basic" href="../../../article/budget-transfer-carryover-unused/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0116.jpg" alt="사무실에서 남성이 복사기를 사용하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">정책</span></span>
+    <span class="h3">예산 전용 이월 불용 뜻, 옮겨 쓰고 남은 예산은 어떻게 되나</span>
+    <span class="p">뉴스에서 예산을 전용했다, 이월했다, 불용액이 컸다는 말이 나오면 비슷한 낱말이 한꺼번에 쏟아져요. 이 네 말은 국회가 정한 예산을 옮기거나 넘기거나 남기는 길에 붙은 이름이에요.</span>
+    <span class="meta-row"><span class="date basic">밑바탕</span></span>
+  </span>
+</a><a class="card c-society basic" href="../../../article/injury-sickness-compensation-pension/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0009.jpg" alt="병원에서 의료진이 환자의 혈압을 재는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">상병보상연금 신청 시기, 요양 2년이 지나도 낫지 않을 때 받는 돈</span>
+    <span class="p">산재로 요양을 시작한 지 2년이 지났는데도 몸이 낫지 않으면 휴업급여 자리에 상병보상연금이라는 이름이 등장해요. 이 연금은 조건이 세 가지이고, 청구서를 내야 시작돼요.</span>
+    <span class="meta-row"><span class="date basic">밑바탕</span></span>
+  </span>
+</a><a class="card c-policy basic" href="../../../article/dividend-gross-up-tax-credit/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0697.jpg" alt="사무실에서 남성이 전화하며 메모하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">정책</span></span>
+    <span class="h3">배당가산액 계산, 배당소득에 금액을 더하고 세액에서 빼는 이유</span>
+    <span class="p">종합소득세 신고서에서 배당소득 아래에 배당가산액이라는 칸을 만나면, 내 배당이 늘어난 것처럼 보여서 놀라는 사람이 많아요. 이 금액은 세금을 계산하는 도중에 더해졌다가 같은 금액이 세액에서 빠지는 구조예요.</span>
+    <span class="meta-row"><span class="date basic">밑바탕</span></span>
+  </span>
+</a><a class="card c-economy basic" href="../../../article/short-squeeze-meaning/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0117.jpg" alt="사무실에서 두 사람이 프로젝트 회의를 하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">경제</span></span>
+    <span class="h3">숏스퀴즈 뜻, 공매도한 사람이 주식을 되사며 주가가 치솟는 과정</span>
+    <span class="p">주가가 갑자기 몇 배로 뛰었다는 기사에 숏스퀴즈라는 말이 붙어 나올 때가 있어요. 공매도한 사람이 오르는 주식을 되사야 하는 처지가 되면서 그 매수가 다시 주가를 올리는 구조예요.</span>
+    <span class="meta-row"><span class="date basic">밑바탕</span></span>
+  </span>
+</a><a class="card c-economy basic" href="../../../article/debt-restructuring-credit-recovery/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0008.jpg" alt="주방에서 여성이 채소를 앞에 두고 태블릿을 보는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">경제</span></span>
+    <span class="h3">채무조정 뜻, 빚을 못 갚게 됐을 때 이자와 기간을 고치는 제도</span>
+    <span class="p">카드값이나 대출 이자를 한두 달 못 내기 시작하면 독촉 전화가 오고, 그때부터 길이 막힌 것처럼 느껴져요. 채무조정은 연체가 더 길어지기 전에 갚는 조건을 다시 짜 주는 제도로, 연체 기간에 따라 이름과 내용이 달라져요.</span>
+    <span class="meta-row"><span class="date basic">밑바탕</span></span>
+  </span>
+</a><a class="card c-policy basic" href="../../../article/flexible-tax-rate-fuel/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0084.jpg" alt="사무실에서 손이 문서를 세단기에 넣는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">정책</span></span>
+    <span class="h3">탄력세율 뜻, 정부가 유류세를 올리고 내릴 수 있는 이유</span>
+    <span class="p">유류세 인하가 연장됐다는 소식이 나오면 주유소 가격이 어떻게 달라질지 먼저 궁금해져요. 그 인하를 가능하게 하는 장치가 탄력세율이고, 국회가 세법을 다시 고치지 않아도 정부가 정해진 범위 안에서 세율을 움직일 수 있게 한 제도예요.</span>
+    <span class="meta-row"><span class="date basic">밑바탕</span></span>
+  </span>
+</a><a class="card c-living basic" href="../../../article/long-term-care-home-benefit/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0102.jpg" alt="거실에서 남성이 노트북을 보며 메모하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">재가급여 뜻, 집에서 받는 장기요양과 월 한도액의 구조</span>
+    <span class="p">부모님이 거동이 불편해지면 요양원부터 떠올리지만, 노인장기요양보험에는 집에 머물면서 도움받는 길이 먼저 있어요. 그 길이 재가급여이고, 등급마다 한 달에 쓸 수 있는 한도가 정해져 있어요.</span>
+    <span class="meta-row"><span class="date basic">밑바탕</span></span>
+  </span>
+</a><a class="card c-economy basic" href="../../../article/short-selling-basics/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0413.jpg" alt="유리문 너머로 보이는 두 사람의 실루엣"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">경제</span></span>
+    <span class="h3">공매도 뜻, 주식을 빌려 먼저 파는 거래가 논란인 이유</span>
+    <span class="p">뉴스에서 공매도 금지나 재개라는 말이 나오면 주가를 떨어뜨리는 거래인지, 불법인지부터 헷갈려요. 이 거래가 어떤 순서로 이뤄지고 왜 허용과 금지를 오가는지 풀어요.</span>
+    <span class="meta-row"><span class="date basic">밑바탕</span></span>
+  </span>
+</a><a class="card c-economy basic" href="../../../article/insurance-surrender-value/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0192.jpg" alt="사무실 창가 책상에서 서류를 보는 남성"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">경제</span></span>
+    <span class="h3">해지환급금 뜻, 보험을 해지하면 낸 돈보다 적게 받는 이유</span>
+    <span class="p">보험을 해지하려고 문의하면 낸 보험료보다 훨씬 적은 금액을 안내받고 당황하는 일이 많아요. 해지환급금이 어떻게 정해지고 왜 초반에 적은지 풀어요.</span>
+    <span class="meta-row"><span class="date basic">밑바탕</span></span>
+  </span>
+</a><a class="card c-economy basic" href="../../../article/freelancer-withholding-3-3/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0717.jpg" alt="베이커리에서 남성이 노트북 앞에서 기록하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">경제</span></span>
+    <span class="h3">3.3% 환급, 프리랜서 수입에서 3.3%를 떼는 이유</span>
+    <span class="p">용역비를 받았는데 계약서대로 3.3%가 빠져 입금되면 이게 세금의 전부인지, 따로 할 일이 있는지 궁금해져요. 3.3%의 정체와 해마다 5월께 하는 신고에서 환급이 생기는 까닭을 풀어요.</span>
+    <span class="meta-row"><span class="date basic">밑바탕</span></span>
+  </span>
+</a><a class="card c-living basic" href="../../../article/sham-address-registration/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0709.jpg" alt="거리를 걷는 여성의 뒷모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">위장전입 뜻과 처벌, 주소만 옮기면 왜 문제가 되는가</span>
+    <span class="p">청약 공고문이나 전입신고 화면에서 위장전입이라는 말을 만나면, 이사를 자주 다니는 사람도 괜히 마음이 쓰여요. 실제로 살지 않는 곳으로 주소를 옮기는 일이 왜 처벌 대상인지, 어디서부터 선을 넘는지 풀어요.</span>
+    <span class="meta-row"><span class="date basic">밑바탕</span></span>
+  </span>
+</a><a class="card c-policy basic" href="../../../article/silver-loan-national-pension/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0043.jpg" alt="복도에서 남성이 상자를 옮기는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">정책</span></span>
+    <span class="h3">실버론 조건과 한도, 국민연금 받는 60세 이상의 급전 대출</span>
+    <span class="p">국민연금을 받는 부모님이 전세보증금을 올려 줘야 하거나 큰 병원비를 내야 할 때 떠올리는 대출이 실버론이에요. 쓰임과 대상이 정해져 있어서, 신청하기 전에 내가 해당하는지부터 알아 두면 헛걸음을 줄여요.</span>
+    <span class="meta-row"><span class="date basic">밑바탕</span></span>
+  </span>
+</a><a class="card c-society basic" href="../../../article/non-regular-worker-types/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0365.jpg" alt="비 오는 거리를 걷는 남성의 뒷모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">비정규직 뜻과 종류, 한시적·시간제·비전형은 무엇이 다른가</span>
+    <span class="p">근로계약서나 고용 통계 기사에서 비정규직이라는 말을 만나면 계약직과 같은 말인지, 아르바이트도 들어가는지 헷갈려요. 이 말은 법에서 정한 이름이라기보다 통계에서 쓰는 분류라는 점에서 출발하면 정리가 쉬워요.</span>
+    <span class="meta-row"><span class="date basic">밑바탕</span></span>
+  </span>
+</a><a class="card c-economy basic" href="../../../article/financial-income-comprehensive-taxation/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0024.jpg" alt="사무실에서 여성이 서류를 검토하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">경제</span></span>
+    <span class="h3">금융소득종합과세 기준, 이자·배당이 한도를 넘으면 생기는 일</span>
+    <span class="p">예금 만기 이자나 주식 배당금이 쌓이다 보면 증권사와 은행에서 종합과세 대상이라는 안내를 받는 날이 와요. 이자와 배당을 합친 금액이 정해진 선을 넘으면 세금을 계산하는 방식이 통째로 바뀌는 제도예요.</span>
+    <span class="meta-row"><span class="date basic">밑바탕</span></span>
+  </span>
+</a><a class="card c-society basic" href="../../../article/occupational-accident-insurance/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0093.jpg" alt="공장에서 남성들이 기계를 점검하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">산재보험 뜻과 휴업급여, 일하다 다치면 받는 보상의 구조</span>
+    <span class="p">일하다 다치거나 병이 났을 때 병원비와 쉬는 동안의 생활비를 어디서 받는지 몰라서 막막해지는 사람이 많아요. 산재보험은 업무상 재해를 당한 근로자에게 근로복지공단이 보험급여를 주는 제도예요.</span>
+    <span class="meta-row"><span class="date basic">밑바탕</span></span>
+  </span>
+</a><a class="card c-living basic" href="../../../article/indemnity-insurance-generations/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0037.jpg" alt="병원 접수대에서 직원이 환자를 응대하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">실손보험 세대별 차이, 4세대와 5세대는 무엇이 달라졌나</span>
+    <span class="p">보험 갱신 안내문이나 설계사의 권유 전화에서 4세대, 5세대라는 말을 처음 만나면 무엇을 기준으로 나뉘는지 알기 어려워요. 실손보험의 세대는 상품이 나온 시기와 보장 구조의 차이를 가리키는 말이에요.</span>
+    <span class="meta-row"><span class="date basic">밑바탕</span></span>
+  </span>
+</a><a class="card c-economy basic" href="../../../article/current-account-balance/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0130.jpg" alt="전자제품 매장에서 남녀가 상품을 살펴보는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">경제</span></span>
+    <span class="h3">경상수지 뜻, 상품수지와 본원소득수지가 합쳐지는 방식</span>
+    <span class="p">경상수지 기사에는 흑자인데 어떤 항목은 적자라는 말이 함께 나와요. 경상수지는 나라 밖과 오간 돈을 네 갈래로 나눠 더한 값이라서, 합계와 항목이 서로 다른 방향을 가리키는 일이 흔해요.</span>
+    <span class="meta-row"><span class="date basic">밑바탕</span></span>
+  </span>
+</a><a class="card c-policy basic" href="../../../article/market-dominance-abuse/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0090.jpg" alt="사무실에서 여성이 서류철을 들고 걷는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">정책</span></span>
+    <span class="h3">시장지배적지위 남용 뜻, 독점 자체가 아니라 힘을 휘두르는 행위</span>
+    <span class="p">한 업체가 시장을 거의 차지하고 있다는 사실만으로는 법 위반이 아니에요. 공정거래법은 그 힘으로 값을 부당하게 올리거나 경쟁자를 몰아내는 행위를 막아요.</span>
+    <span class="meta-row"><span class="date basic">밑바탕</span></span>
+  </span>
+</a><a class="card c-society basic" href="../../../article/income-decile-mobility/">
+  <span class="thumb"><img loading="lazy" src="../../../images/lib/0362.jpg" alt="사무실에서 두 사람이 마주앉아 이야기하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">소득분위 뜻, 소득이동성이 말하는 계층 이동의 크기</span>
+    <span class="p">소득 상위 20% 같은 말은 사람들을 소득 순서대로 줄 세운 뒤 다섯 구간으로 나눈 결과예요. 소득이동성은 그 줄에서 사람들이 한 해 사이에 자리를 얼마나 옮겼는지를 보는 통계예요.</span>
+    <span class="meta-row"><span class="date basic">밑바탕</span></span>
+  </span>
+</a></div>
+  <nav class="pager"><a href="../../../basics/page/9/" class="pv">← 이전</a><a href="../../../basics/">1</a><span class="gap">…</span><a href="../../../basics/page/9/">9</a><span class="on">10</span><a href="../../../basics/page/11/">11</a><span class="gap">…</span><a href="../../../basics/page/23/">23</a><a href="../../../basics/page/11/" class="pv">다음 →</a></nav>
+</main><script>
+(function(){
+  var KEY = 'yomojomo.saved';
+  function read(){
+    try { var v = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(v) ? v : []; }
+    catch(e){ return []; }
+  }
+  function write(list){
+    try { localStorage.setItem(KEY, JSON.stringify(list.slice(0, 500))); return true; }
+    catch(e){ return false; }
+  }
+  var ON  = "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M6 3.6h12v16.8l-6-4.2-6 4.2z\"/></svg>";
+  var OFF = "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 3.6h12v16.8l-6-4.2-6 4.2z\"/></svg>";
+
+  function paintCount(){
+    var n = read().length;
+    var els = document.querySelectorAll('[data-saved-count]');
+    Array.prototype.forEach.call(els, function(el){
+      el.textContent = n ? String(n) : '';
+      el.hidden = !n;
+    });
+  }
+  function paintBtn(btn){
+    var on = read().indexOf(btn.getAttribute('data-slug')) >= 0;
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.classList.toggle('on', on);
+    var sp = btn.querySelector('span');
+    if (sp) sp.textContent = on ? '저장됨' : '나중에 읽기';
+    var svg = btn.querySelector('svg');
+    if (svg) svg.outerHTML = on ? ON : OFF;
+  }
+
+  var btns = document.querySelectorAll('[data-act="save"]');
+  Array.prototype.forEach.call(btns, function(btn){
+    paintBtn(btn);
+    btn.addEventListener('click', function(){
+      var slug = btn.getAttribute('data-slug');
+      var list = read(), i = list.indexOf(slug);
+      if (i >= 0) list.splice(i, 1); else list.unshift(slug);
+      if (!write(list)) { alert('이 브라우저에서는 저장이 막혀 있어요.'); return; }
+      Array.prototype.forEach.call(document.querySelectorAll('[data-act="save"][data-slug="' + slug + '"]'), paintBtn);
+      paintCount();
+    });
+  });
+  paintCount();
+
+  // 담아둔 글 목록 화면
+  var box = document.getElementById('savedlist');
+  if (box && window.YOMO_ALL) {
+    var draw = function(){
+      var keep = read();
+      var by = {}; window.YOMO_ALL.forEach(function(a){ by[a.s] = a; });
+      var rows = keep.map(function(sl){ return by[sl]; }).filter(Boolean);
+      document.getElementById('savedempty').hidden = rows.length > 0;
+      document.getElementById('savedtools').hidden = rows.length === 0;
+      box.innerHTML = rows.map(function(a){
+        return '<li class="svi"><a href="../article/' + a.s + '/">'
+          + '<span class="svcat">' + a.c + '</span>'
+          + '<span class="svt">' + a.t + '</span>'
+          + '<span class="svd">' + (a.d || '밑바탕') + '</span></a>'
+          + '<button class="svx" type="button" data-drop="' + a.s + '" aria-label="목록에서 빼기">빼기</button></li>';
+      }).join('');
+    };
+    box.addEventListener('click', function(e){
+      var el = e.target.closest ? e.target.closest('[data-drop]') : null;
+      if (!el) return;
+      var list = read(), i = list.indexOf(el.getAttribute('data-drop'));
+      if (i >= 0) { list.splice(i, 1); write(list); draw(); paintCount(); }
+    });
+    var clr = document.getElementById('savedclear');
+    if (clr) clr.addEventListener('click', function(){
+      if (!confirm('저장한 글을 모두 지울까요?')) return;
+      write([]); draw(); paintCount();
+    });
+    draw();
+  }
+})();
+</script><script>
+(function(){
+  var list = document.querySelectorAll('.hd-date');
+  if (!list.length) return;
+  var n = new Date(Date.now() + 9 * 3600 * 1000);
+  var d = ['일','월','화','수','목','금','토'];
+  var s = n.getUTCFullYear() + '년 ' + (n.getUTCMonth() + 1) + '월 '
+    + n.getUTCDate() + '일 ' + d[n.getUTCDay()] + '요일';
+  // 날짜 칸이 둘이다. 넓은 화면은 메뉴 오른쪽, 좁은 화면은 로고 오른쪽. 둘 다 고친다.
+  Array.prototype.forEach.call(list, function(e){ e.textContent = s; });
+})();
+</script><button class="gotop" type="button" aria-label="맨 위로">
+  <svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16V5M5 10l5-5 5 5"/></svg>
+</button><script>
+(function(){
+  var b = document.querySelector('.gotop');
+  if (!b) return;
+  var tick = function(){
+    if (window.pageYOffset > 600) b.classList.add('on'); else b.classList.remove('on');
+  };
+  window.addEventListener('scroll', tick, { passive: true });
+  tick();
+  b.addEventListener('click', function(){
+    try { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+    catch (e) { window.scrollTo(0, 0); }   // 옛 브라우저
+  });
+})();
+</script><footer class="site-foot"><div class="wrap">
+  <div class="foot-top">
+    <div class="fcol brand">
+      <div class="flogo"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M16 3 28.5 10.2 16 17.4 3.5 10.2Z" fill="currentColor"/>
+  <path d="M3.5 10.2 16 17.4V29L3.5 21.8Z" fill="currentColor" opacity=".38"/>
+  <path d="M28.5 10.2 16 17.4V29l12.5-7.2Z" fill="var(--accent)"/>
+</svg><span class="name">요모조모</span><span class="dot">.</span></div>
+      <p class="fsub">오늘 뉴스, 요모조모 따져봅니다</p>
+      <p class="fsub2">시사 해설 · 밑바탕부터 차근차근</p>
+      <a class="fnav" href="https://www.youtube.com/@yomojomo_news" target="_blank" rel="noopener"><span>유튜브 1분 쇼츠</span><span class="fnav-go">↗</span></a>
+    </div>
+    <div class="fcol">
+      <h4>안내</h4>
+      <ul>
+        <li><a href="../../../about/">요모조모 소개</a></li>
+        <li><a href="../../../notes/">편집 노트</a></li>
+        <li><a href="../../../corrections/">정정 기록</a></li>
+        <li><a href="../../../terms/">이용약관</a></li>
+        <li><a href="../../../privacy/">개인정보 처리방침</a></li>
+        <li><a href="../../../sitemap.xml">사이트맵</a></li>
+      </ul>
+    </div>
+    <div class="fcol wide">
+      <h4>읽기 전에</h4>
+      <p class="fnote fj">요모조모는 언론사가 아닙니다. 글과 사진은 인공지능이 만들며, 날짜와 수치는 작성 시점의 것입니다. 중요한 판단 전에는 원 출처를 함께 확인해 주세요.</p>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 요모조모. 이해를 위한 한 걸음.</span>
+    <span class="fmail">문의 yomojomo.news@gmail.com</span>
+  </div>
+</div></footer>
+</body></html>

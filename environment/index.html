@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>환경 해설 | 요모조모</title>
+<meta name="description" content="환경 분야 뉴스 해설">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:site_name" content="요모조모">
+<meta property="og:title" content="환경 해설 | 요모조모">
+<meta property="og:description" content="환경 분야 뉴스 해설">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yomojomo.kr/environment/">
+<meta property="og:image" content="https://yomojomo.kr/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="환경 해설 | 요모조모">
+<meta name="twitter:description" content="환경 분야 뉴스 해설">
+<meta name="twitter:image" content="https://yomojomo.kr/og-default.jpg">
+<link rel="canonical" href="https://yomojomo.kr/environment/">
+
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="요모조모" href="https://yomojomo.kr/rss.xml">
+<meta name="naver-site-verification" content="a7f985461a40c8fa5ad31ad3ad4d30b965d0a402">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SEPS0W390M"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+// 관리실 열쇠가 든 브라우저(=운영자 본인)는 세지 않는다. 고치느라 오래 머문 시간이 숫자를 부풀린다.
+if (!(function () { try { return localStorage.getItem('yomo-gh'); } catch (e) { return null; } })()) {
+  gtag('config', 'G-SEPS0W390M', { anonymize_ip: true });
+}
+// 글 끝 배너를 누르면 따로 센다. 관리실 「배너 누름」이 이걸 읽는다.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a.bnr-item');
+  if (a) gtag('event', 'banner_click', { link_url: a.href, banner_slot: (a.parentNode.className || '').replace('bnr ', ''), transport_type: 'beacon' });
+});
+</script>
+
+<style>/* 글이 짧아 스크롤바가 없는 쪽(저장한 글 등)에서 화면이 옆으로 밀리지 않게, 스크롤바 자리를 늘 비워 둔다. */
+html{scrollbar-gutter:stable}
+</style>
+<style>/* 2026-09-30 이름 손질: 지표 띠 왼쪽 「오늘 시장」 이름표, 광고 배너 이름표, 저장한 글 안내 */
+.mkwrap{display:flex;align-items:center;gap:18px}
+.mkwrap .mkrow{flex:1;min-width:0}
+.mktag{flex:none;font-size:11.5px;font-weight:800;letter-spacing:.02em;color:#0f1319;background:#fff;padding:4px 8px;border-radius:5px;line-height:1}
+@media (max-width:760px){.mkband .wrap.mkwrap{position:relative;display:block}.mkwrap::before{content:'';position:absolute;left:0;top:0;bottom:0;width:96px;z-index:1;background:#0f1319;box-shadow:8px 0 10px -2px #0f1319}.mktag{position:absolute;left:16px;top:50%;transform:translateY(-50%);z-index:2}.mkwrap .mkrow{padding-left:108px}}
+.bnr-ad{display:block;margin:0 0 -6px;color:var(--muted);font-size:11.5px;font-weight:700;letter-spacing:.02em}
+.svhere{display:inline-block;margin-top:6px;font-size:.88em;color:var(--muted)}
+/* 2026-10-02 우리 것 안내 카드(절세BIZ)에 표식을 달아 광고 사이에서도 눈에 들어오게 */
+.bnr-house{display:flex;align-items:center;gap:18px}
+.bnr-house .bc-body{display:block;min-width:0;flex:1}
+.bc-mark{flex:none;width:64px;height:64px;border-radius:14px;background:#1f3a5f;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;letter-spacing:-.02em}
+.bc-mark b{font-size:19px;font-weight:800}
+.bc-mark i{font-style:normal;font-size:15px;font-weight:800;color:#ffcc33;margin-top:3px}
+.bnr-house.bnr-icon{border-left:4px solid #1f3a5f}
+.bnr-house.bnr-band{background:#1f3a5f;border-color:#1f3a5f;color:#fff;padding:22px 24px}
+.bnr-house.bnr-band .bc-mark{width:80px;height:80px;background:#fff;color:#1f3a5f;border-radius:16px}
+.bnr-house.bnr-band .bc-mark i{color:#c58a00}
+.bnr-house.bnr-band .bc-label{background:rgba(255,255,255,.14);color:#dbe4f0}
+.bnr-house.bnr-band .bc-title{color:#fff;font-size:19px}
+.bnr-house.bnr-band .bc-desc{color:#c9d4e3}
+.bnr-house.bnr-band .bc-go{display:inline-block;margin-top:10px;background:#ffcc33;color:#1f2a3b;border:0;border-radius:999px;padding:7px 14px;font-weight:800}
+.bnr-house.bnr-band:hover{background:#17304f}
+/* 'tint' — 흰 카드와 남색 띠의 중간. 옅은 남색 바탕에 남색 글자, 테두리 단추. 광고를 덮지 않으면서 묻히지도 않게. */
+.bnr-house.bnr-tint{background:#e9eff8;border-color:#c8d5e8;border-left:4px solid #1f3a5f;padding:20px 22px}
+.bnr-house.bnr-tint .bc-label{background:#d7e2f2;color:#1f3a5f}
+.bnr-house.bnr-tint .bc-title{color:#1f3a5f;font-size:18px}
+.bnr-house.bnr-tint .bc-desc{color:#3d4a5c}
+.bnr-house.bnr-tint .bc-go{display:inline-block;margin-top:10px;background:#fff;color:#1f3a5f;border:1.5px solid #1f3a5f;border-radius:999px;padding:6px 14px;font-weight:800}
+.bnr-house.bnr-tint:hover{background:#dfe8f5;border-color:#1f3a5f}
+.bnr-house.bnr-tint:hover .bc-go{background:#1f3a5f;color:#fff}
+/* 휴대폰: 광고보다 커지지 않게 한 줄짜리로 줄인다 (설명·이름표 빼고 표식 작게, 단추는 오른쪽 글자로) */
+@media (max-width:640px){
+  .bnr-house.bnr-tint{align-items:center;gap:12px;padding:12px 14px}
+  .bnr-house.bnr-tint .bc-mark{width:44px;height:44px;border-radius:10px}
+  .bnr-house.bnr-tint .bc-mark b{font-size:14px}.bnr-house.bnr-tint .bc-mark i{font-size:11px;margin-top:2px}
+  .bnr-house.bnr-tint .bc-label,.bnr-house.bnr-tint .bc-desc{display:none}
+  .bnr-house.bnr-tint .bc-body{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .bnr-house.bnr-tint .bc-title{font-size:15px;margin:0}
+  .bnr-house.bnr-tint .bc-go{margin:0;padding:5px 10px;font-size:12.5px;white-space:nowrap;flex:none}
+}
+/* 바닥글 「읽기 전에」 — 줄을 손으로 끊지 않고 양끝 맞춤. 줄 끝이 글 칸(기사 카드) 오른쪽 선에 붙는다. (2026-10-02)
+   네이버 블로그(로고 칸 아래 알약): 저장소 images/naver-logotype.svg(네이버 공식 브랜드 리소스, 손대지 않은 원본)가 있으면
+   「NAVER 블로그」로, 없으면 「네이버 블로그 ↗」 글자로. 네이버 가이드: 모양·색·비율을 바꾸지 않는다. */
+@media (min-width:1001px){.fnote.fj{text-align:justify;text-justify:inter-character}}
+.fnav{display:inline-flex;align-items:center;gap:7px;margin-top:16px;height:34px;padding:0 14px;border:1px solid rgba(255,255,255,.16);border-radius:999px;color:#c9d1db;font-size:13.5px;line-height:1;white-space:nowrap;text-decoration:none}
+.fnav > span{display:block;line-height:1}
+/* 넓은 화면: 로고 칸을 글 폭만큼만 잡고, 알약을 그 폭(=한 줄 소개 폭)으로 펴서 안의 글을 가운데에.
+   좁은 화면: 칸이 좁아 소개가 줄바꿈되므로 알약은 제 크기로, 화살표는 뺀다. */
+@media (min-width:1001px){
+  .site-foot .fcol.brand{width:max-content;max-width:100%}
+  .fcol.brand .fnav{display:flex;justify-content:center;width:100%;box-sizing:border-box}
+}
+.fnav:hover{border-color:rgba(255,255,255,.5);color:#fff}
+.fnv{display:block;width:57px;height:11px}
+.fnav-go{color:#8d97a3;font-size:13px}
+@media (max-width:640px){.fnav{height:32px;padding:0 12px;gap:6px;font-size:13px}.fnav > .fnav-go{display:none}}
+@media (max-width:640px){.bnr-house{gap:14px;align-items:flex-start}.bc-mark{width:52px;height:52px;border-radius:12px}.bc-mark b{font-size:16px}.bc-mark i{font-size:12.5px}.bnr-house.bnr-band .bc-mark{width:60px;height:60px}}
+</style>
+<style>/* 머리 메뉴에 「이어 읽기」가 하나 늘어서, 좁은 화면에서만 칸 사이를 조금 줄인다.
+   넓은 화면은 그대로다. 줄 수와 머리 높이는 늘기 전과 같게 맞췄다. */
+@media (min-width:761px) and (max-width:1180px){.nav a.nv-side{padding-left:10px;padding-right:10px}.nav a.nv-side + a.nv-side{margin-left:2px}}
+@media (min-width:761px) and (max-width:1080px){.nav a.nv-side{padding-left:7px;padding-right:7px;margin-left:12px}.nav a.nv-side + a.nv-side{margin-left:0}}
+/* 같이 읽기 고유색: 연두(사이트 대표색). 편집 노트 띠는 대신 노랑 막대를 쓴다(2026-09-29 맞바꿈). */
+:root{--pk:#8ed600;--pk-bg:#f3f8e8;--pk-chip:#edf6dc;--pk-line:#dcebc3;--pk-ink:#2f5500;--pk-on:#111418}
+.enote:not(.cnote){border-left-color:#ffcc1a}
+/* 밑바탕 고유색: 모래. (같이 읽기가 연두를 가져가면서 회청에서 바꿨다. 2026-09-29)
+   카드 모양은 style.css 에 있어서 여기서 덮어쓴다. */
+.card.basic{background:#f6f0e4;border-color:#e6d9c0}
+.card.basic .thumb{background:#ece0c8}
+.card.basic .p{color:#6b5a44}
+/* 휴대폰: 첫 줄 홈·담아둔 글·같이 읽기·밑바탕·용어 사전, 둘째 줄 분야 여섯.
+   첫 줄은 알약 모양. 같이 읽기는 연두, 밑바탕은 회청 바탕으로 홈 두 칸의 색과 맞춘다.
+   분야는 글자와 밑줄을 그 분야 색으로 칠한다. */
+@media (max-width:760px){
+  /* 윗줄 알약은 양 끝을 아랫줄 분야 탭 양 끝에 맞춘다(홈 왼쪽 = 경제 왼쪽, 용어 사전 오른쪽 = 환경 오른쪽). */
+  .nav{justify-content:space-between;column-gap:4px;row-gap:8px;padding-bottom:0}
+  .nav .nv-home{order:0}
+  .nav .nv-side{order:3}
+  .nav a.nv-saved{order:1}
+  .nav .nv-cats{order:5}
+  .nav a.nv-home,.nav a.nv-side{padding:6px 10px;border-radius:99px;background:#f1f3f6;border:0;font-size:14px;font-weight:700;color:var(--ink-2)}
+  .nav a.nv-picks{background:var(--pk-chip);color:var(--pk-ink)}
+  .nav a.nv-basics{background:#efe3c9;color:#5c4424}
+  .nav a.nv-home.on,.nav a.nv-side.on{background:var(--ink);color:#fff}
+  /* 분야는 폴더 탭. 회색 칸 머리에 분야 색 선, 들어와 있는 분야만 그 색으로 꽉 채운다.
+     탭 아래는 바로 지표 띠라서 서랍 손잡이처럼 붙는다. */
+  .nav .nv-cats{gap:0 3px;margin-top:4px;justify-content:space-between}
+  .nav .nv-cats > a.nv{flex:1 1 0;text-align:center;padding:8px 0 6px;border:0;border-radius:9px 9px 0 0;
+    background:#f4f6f9;color:var(--ink-2);font-weight:700;font-size:14px;box-shadow:inset 0 3px 0 var(--tone)}
+  .nav .nv-cats > a.nv::before,.nav .nv-cats > a.nv::after{display:none}
+  .nav .nv-cats > a.nv.on{background:var(--tone);color:#fff;box-shadow:none}
+}
+@media (max-width:413px){
+  .nav{column-gap:4px}
+  .nav a.nv-home,.nav a.nv-side{padding:6px 8px;font-size:13.5px}
+}
+@media (max-width:359px){
+  .nav a.nv-home,.nav a.nv-side{padding:5px 6px;font-size:12.5px}
+}
+@media (max-width:339px){
+  .nav{column-gap:3px}
+  .nav a.nv-home,.nav a.nv-side{padding:5px 5px;font-size:12px;letter-spacing:-.02em}
+}
+</style>
+<script>(function(){try{
+  var q = location.search.indexOf('edit=1') >= 0;
+  if (q) localStorage.setItem('yomo-edit','1');
+  if (!q && localStorage.getItem('yomo-edit') !== '1') return;
+  var s = document.createElement('script');
+  s.src = '../assets/edit.js'; s.defer = true;
+  document.head.appendChild(s);
+}catch(e){}})();</script>
+</head>
+<body><div class="topfix"><header class="site-head"><div class="wrap">
+  <div class="head-row">
+    <a href="../" class="logo"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M16 3 28.5 10.2 16 17.4 3.5 10.2Z" fill="currentColor"/>
+  <path d="M3.5 10.2 16 17.4V29L3.5 21.8Z" fill="currentColor" opacity=".38"/>
+  <path d="M28.5 10.2 16 17.4V29l12.5-7.2Z" fill="var(--accent)"/>
+</svg><span class="name">요모조모</span><span class="dot">.</span></a>
+    <span class="hd-date hd-when">2026년 12월 21일 월요일</span>
+    <div class="head-sub">오늘 뉴스, 요모조모 따져봅니다</div>
+    <form class="search" action="../search/" method="get" role="search">
+      <button class="sgo" type="submit" aria-label="찾기">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13.5 13.5 L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <input type="search" name="q" placeholder="해설 찾기" aria-label="해설 찾기">
+    </form>
+  </div>
+  <nav class="nav"><a href="../" class="nv nv-home">홈</a><a href="../picks/" class="nv nv-side nv-picks">이어 읽기</a><a href="../basics/" class="nv nv-side nv-basics">밑바탕</a><a href="../words/" class="nv nv-side">용어 사전</a><a href="../saved/" class="nv nv-side nv-saved">저장한 글<b class="svcount" data-saved-count hidden></b></a><span class="nv-cats"><a href="../economy/" class="nv c-economy">경제</a><a href="../society/" class="nv c-society">사회</a><a href="../living/" class="nv c-living">생활</a><a href="../policy/" class="nv c-policy">정책</a><a href="../technology/" class="nv c-technology">기술</a><a href="../environment/" class="nv c-environment on">환경</a></span>
+    <span class="nav-right"><span class="hd-date">2026년 12월 21일 월요일</span></span>
+  </nav>
+</div><div class="head-line"></div></header><a class="mkband" href="../market/"><div class="wrap mkwrap"><span class="mktag">오늘 시장</span><div class="mkrow"><span class="mkset"><span class="mk flat" data-k="usdkrw"><b>원/달러</b><i>1,345.1원</i><u>· 0.00%</u></span><span class="mk flat" data-k="kospi"><b>코스피</b><i>5,150.48</i><u>· 0.00%</u></span><span class="mk flat" data-k="wti"><b>유가</b><i>80.69달러</i><u>· 0.00%</u></span><span class="mk flat" data-k="gold"><b>금</b><i>3,677.9달러</i><u>· 0.00%</u></span></span><span class="mkset mkdup" aria-hidden="true"><span class="mk flat" data-k="usdkrw"><b>원/달러</b><i>1,345.1원</i><u>· 0.00%</u></span><span class="mk flat" data-k="kospi"><b>코스피</b><i>5,150.48</i><u>· 0.00%</u></span><span class="mk flat" data-k="wti"><b>유가</b><i>80.69달러</i><u>· 0.00%</u></span><span class="mk flat" data-k="gold"><b>금</b><i>3,677.9달러</i><u>· 0.00%</u></span></span><span class="mkat">2026-12-20 18:32 기준 · 흐름 보기 ↗</span></div></div></a></div><main>
+  
+  <div class="wrap">
+    
+    
+    <div class="tagline"><span class="lead-label">오늘의 머리 해설</span></div>
+    <div class="carousel c-hero" data-auto="7000">
+  <div class="viewport"><div class="track"><div class="slide"><a class="hero c-environment" href="../article/battery-recycled-material-cert-20261220/">
+  <img src="../images/lib/0023.jpg" alt="비닐하우스에서 남성이 태블릿으로 채소를 확인하는 모습">
+  <span class="shade"></span>
+  <span class="inner">
+    <span class="chips hchips"><span class="badge">환경 뉴스의 요모조모</span></span>
+    <span class="h1">배터리 재생원료 인증제, 2027년 5월 도입 전 시범사업이 연말에 끝나요</span>
+    <span class="p">폐배터리에서 뽑은 리튬과 니켈이 진짜 재생원료인지 공식으로 확인해주는 인증제가 2027년 5월 시작돼요. 올해 6월 시작한 시범사업은 연말까지고, 세부 운영지침은 내년 초 확정 고시돼요.</span>
+    <span class="meta-row light"><span class="date">2026. 12. 20</span><span class="new">NEW</span></span>
+    <span class="more">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="hero c-environment" href="../article/commercial-vehicle-ghg-2027-20261219/">
+  <img src="../images/lib/0578.jpg" alt="비 오는 거리의 건물 입구 전경">
+  <span class="shade"></span>
+  <span class="inner">
+    <span class="chips hchips"><span class="badge">환경 뉴스의 요모조모</span></span>
+    <span class="h1">상용차 온실가스 감축 의무, 2027년 15톤 이상 화물차부터</span>
+    <span class="p">그동안 자발적 감축에 맡겨졌던 중·대형 상용차가 2027년부터 온실가스 의무 감축 대상이 돼요. 기준을 못 맞추면 1g당 50만원의 과징금이 붙는 개정안이에요.</span>
+    <span class="meta-row light"><span class="date">2026. 12. 19</span></span>
+    <span class="more">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="hero c-environment" href="../article/ets-paid-allocation-2027-power-20-20261218/">
+  <img src="../images/lib/0095.jpg" alt="새벽 어시장에서 남성들이 물건을 확인하는 모습">
+  <span class="shade"></span>
+  <span class="inner">
+    <span class="chips hchips"><span class="badge">환경 뉴스의 요모조모</span></span>
+    <span class="h1">배출권거래제 유상할당, 2027년 발전 부문은 20%로 올라요</span>
+    <span class="p">기업이 탄소를 내보내려면 정부에서 배출권을 받아야 하고, 그중 돈을 내고 사는 몫이 해마다 커져요. 제4차 계획기간 첫 해 15%였던 발전 부문 유상할당 비율이 2027년에 20%로 올라요.</span>
+    <span class="meta-row light"><span class="date">2026. 12. 18</span></span>
+    <span class="more">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="hero c-environment" href="../article/carton-separate-disposal-apartment-20261217/">
+  <img src="../images/lib/0175.jpg" alt="젖은 바닥의 창고에서 인부들이 작업하는 모습">
+  <span class="shade"></span>
+  <span class="inner">
+    <span class="chips hchips"><span class="badge">환경 뉴스의 요모조모</span></span>
+    <span class="h1">종이팩 분리배출 의무화, 2027년 1월 1일부터 아파트에서 달라지는 것</span>
+    <span class="p">우유팩을 신문지와 함께 폐지함에 넣던 습관이 2027년 1월 1일부터 바뀌어요. 기후에너지환경부가 정리한 배출 방법과 종이팩 재활용 숫자를 풀어요.</span>
+    <span class="meta-row light"><span class="date">2026. 12. 17</span></span>
+    <span class="more">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="hero c-environment" href="../article/keep-energy-efficiency-partnership-20261216/">
+  <img src="../images/lib/0048.jpg" alt="시장에서 남성들이 상자를 확인하는 모습">
+  <span class="shade"></span>
+  <span class="inner">
+    <span class="chips hchips"><span class="badge">환경 뉴스의 요모조모</span></span>
+    <span class="h1">한국형 에너지 효율혁신 파트너십 KEEP, 신규 51개 사업장 참여</span>
+    <span class="p">같은 물건을 만드는데 에너지를 덜 쓰는 공장이 늘고 있어요. 기후에너지환경부가 12월 3일 낸 자료로, 3년 평균 개선 폭과 새로 참여하는 사업장 수를 풀어요.</span>
+    <span class="meta-row light"><span class="date">2026. 12. 16</span></span>
+    <span class="more">본문 읽기 ↗</span>
+  </span>
+</a></div></div></div>
+  <button class="cnav prev" aria-label="이전">‹</button>
+  <button class="cnav next" aria-label="다음">›</button>
+  <div class="dots"><button class="dot on" data-i="0" aria-label="1번째"></button><button class="dot" data-i="1" aria-label="2번째"></button><button class="dot" data-i="2" aria-label="3번째"></button><button class="dot" data-i="3" aria-label="4번째"></button><button class="dot" data-i="4" aria-label="5번째"></button></div>
+</div>
+    
+  </div>
+  
+  <div class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title">환경 해설</h2>
+      </div>
+      <style>
+.mmore{display:none}
+@media (max-width:760px){
+  html.mfold .card.mh{display:none}
+  html.mfold .mmore{display:flex;justify-content:center;align-items:center;gap:6px;width:100%;margin:18px 0 6px;padding:14px 16px;
+    border:1px solid var(--line);border-radius:12px;background:#fff;font:inherit;font-size:15px;font-weight:800;color:var(--ink);cursor:pointer}
+  html.mfold .mmore:active{background:var(--soft)}
+}
+</style><script>document.documentElement.classList.add('mfold');</script>
+      <div class="grid"><a class="card c-environment" href="../article/battery-recycled-material-cert-20261220/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0023.jpg" alt="비닐하우스에서 남성이 태블릿으로 채소를 확인하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">배터리 재생원료 인증제, 2027년 5월 도입 전 시범사업이 연말에 끝나요</span>
+    <span class="p">폐배터리에서 뽑은 리튬과 니켈이 진짜 재생원료인지 공식으로 확인해주는 인증제가 2027년 5월 시작돼요. 올해 6월 시작한 시범사업은 연말까지고, 세부 운영지침은 내년 초 확정 고시돼요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 20</span><span class="new">NEW</span></span>
+  </span>
+</a><a class="card c-environment" href="../article/commercial-vehicle-ghg-2027-20261219/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0578.jpg" alt="비 오는 거리의 건물 입구 전경"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">상용차 온실가스 감축 의무, 2027년 15톤 이상 화물차부터</span>
+    <span class="p">그동안 자발적 감축에 맡겨졌던 중·대형 상용차가 2027년부터 온실가스 의무 감축 대상이 돼요. 기준을 못 맞추면 1g당 50만원의 과징금이 붙는 개정안이에요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 19</span></span>
+  </span>
+</a><a class="card c-environment" href="../article/ets-paid-allocation-2027-power-20-20261218/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0095.jpg" alt="새벽 어시장에서 남성들이 물건을 확인하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">배출권거래제 유상할당, 2027년 발전 부문은 20%로 올라요</span>
+    <span class="p">기업이 탄소를 내보내려면 정부에서 배출권을 받아야 하고, 그중 돈을 내고 사는 몫이 해마다 커져요. 제4차 계획기간 첫 해 15%였던 발전 부문 유상할당 비율이 2027년에 20%로 올라요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 18</span></span>
+  </span>
+</a><a class="card c-environment" href="../article/carton-separate-disposal-apartment-20261217/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0175.jpg" alt="젖은 바닥의 창고에서 인부들이 작업하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">종이팩 분리배출 의무화, 2027년 1월 1일부터 아파트에서 달라지는 것</span>
+    <span class="p">우유팩을 신문지와 함께 폐지함에 넣던 습관이 2027년 1월 1일부터 바뀌어요. 기후에너지환경부가 정리한 배출 방법과 종이팩 재활용 숫자를 풀어요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 17</span></span>
+  </span>
+</a><a class="card c-environment" href="../article/keep-energy-efficiency-partnership-20261216/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0048.jpg" alt="시장에서 남성들이 상자를 확인하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">한국형 에너지 효율혁신 파트너십 KEEP, 신규 51개 사업장 참여</span>
+    <span class="p">같은 물건을 만드는데 에너지를 덜 쓰는 공장이 늘고 있어요. 기후에너지환경부가 12월 3일 낸 자료로, 3년 평균 개선 폭과 새로 참여하는 사업장 수를 풀어요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 16</span></span>
+  </span>
+</a><a class="card c-environment" href="../article/national-env-plan-2040-revision-20261215/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0451.jpg" alt="비 오는 거리의 상점가 풍경"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">제5차 국가환경종합계획 수정계획, 2040년 온실가스 69~80% 감축</span>
+    <span class="p">정부가 12월 15일 앞으로 15년 환경정책의 큰 그림을 고쳐 의결했어요. 온실가스·재생에너지·재활용·보호지역 목표가 지금 속도로 닿는 숫자인지 대봐요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 15</span></span>
+  </span>
+</a></div>
+      <div class="carousel c-feat" data-auto="7000">
+  <div class="viewport"><div class="track"><div class="slide"><a class="feature c-environment" href="../article/circular-economy-basic-plan-20261209/">
+  <span class="fimg"><img loading="lazy" src="../images/lib/0048.jpg" alt="시장에서 남성들이 상자를 확인하는 모습"></span>
+  <span class="ftext">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">제1차 순환경제 기본계획 2027~2036, 페트병 재생원료 15%로</span>
+    <span class="p">기후에너지환경부가 12월 9일 앞으로 10년의 폐기물 정책을 담은 제1차 순환경제 기본계획을 보고했어요. 내년부터 생활에서 보이는 변화가 이미 적혀 있어요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 09</span></span>
+    <span class="more dark">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="feature c-environment" href="../article/just-transition-special-zone-apply-20261208/">
+  <span class="fimg"><img loading="lazy" src="../images/lib/0023.jpg" alt="비닐하우스에서 남성이 태블릿으로 채소를 확인하는 모습"></span>
+  <span class="ftext">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">정의로운전환 특별지구 신청 시작, 12월 8일 고시 시행으로 달라진 것</span>
+    <span class="p">10월에 행정예고였던 정의로운전환 특별지구 지정 기준이 고시로 확정돼 12월 8일부터 신청을 받아요. 개인이나 기업이 직접 내는 신청은 아니고 지방정부가 문을 두드리는 첫 단계예요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 08</span></span>
+    <span class="more dark">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="feature c-environment" href="../article/green-product-purchase-plan-5th-20261207/">
+  <span class="fimg"><img loading="lazy" src="../images/lib/0354.jpg" alt="비 오는 날 가방과 우산이 놓인 모습"></span>
+  <span class="ftext">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">제5차 녹색제품 구매촉진 기본계획, 공공 의무구매비율 도입 검토</span>
+    <span class="p">기후에너지환경부가 12월 8일 공개하는 5개년 계획에 녹색제품 인증 범위 확대와 공공 의무구매비율 검토가 들어가요. 비율과 품목은 아직 알려지지 않았어요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 07</span></span>
+    <span class="more dark">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="feature c-environment" href="../article/recycled-soil-illegal-landfill-20261206/">
+  <span class="fimg"><img loading="lazy" src="../images/lib/0420.jpg" alt="비닐하우스에서 작물을 살펴보는 남성"></span>
+  <span class="ftext">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">재생토사 위장 불법매립, 화성·연천 농지에 2만6600t 묻혔다</span>
+    <span class="p">폐기물을 흙과 섞어 재활용한 것처럼 꾸며 농지에 묻은 혐의로 업체 관계자 등이 추가로 송치됐어요. 기후에너지환경부 특별사법경찰은 화성과 연천을 합쳐 약 2만6600t으로 파악했어요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 06</span></span>
+    <span class="more dark">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="feature c-environment" href="../article/waste-field-info-fine-20261205/">
+  <span class="fimg"><img loading="lazy" src="../images/lib/0054.jpg" alt="건설 현장에서 인부들이 작업하는 모습"></span>
+  <span class="ftext">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">폐기물처리 현장정보 미입력 과태료, 2027년 1월 8일부터 50만원에서</span>
+    <span class="p">폐기물관리법 개정으로 처리 현장정보를 제때 입력하지 않거나 부실하게 입력하면 과태료를 물게 돼요. 시행은 2027년 1월 8일이고, 시행령 입법예고안은 1차 50만원부터 시작해요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 05</span></span>
+    <span class="more dark">본문 읽기 ↗</span>
+  </span>
+</a></div></div></div>
+  <button class="cnav prev" aria-label="이전">‹</button>
+  <button class="cnav next" aria-label="다음">›</button>
+  <div class="dots"><button class="dot on" data-i="0" aria-label="1번째"></button><button class="dot" data-i="1" aria-label="2번째"></button><button class="dot" data-i="2" aria-label="3번째"></button><button class="dot" data-i="3" aria-label="4번째"></button><button class="dot" data-i="4" aria-label="5번째"></button></div>
+</div>
+      <div class="grid"><a class="card c-environment" href="../article/green-bond-guideline-2027-20261214/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0408.jpg" alt="밭에서 클립보드를 들고 작물을 살펴보는 두 사람"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">한국형 녹색채권 가이드라인 개정, 2027년 1월 1일 발행분부터 적용</span>
+    <span class="p">'친환경 채권'이라는 이름만 붙으면 정말 환경에 쓰이는지 어떻게 알까요? 기후에너지환경부가 12월 3일 한국형 녹색채권 가이드라인 개정을 발표했고, 2027년 1월 1일 이후 발행하는 채권부터 새 절차와 서식을 따라요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 14</span></span>
+  </span>
+</a><a class="card c-environment" href="../article/algae-budget-2027-1048-20261213/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0131.jpg" alt="주유소에서 남성이 태블릿을 확인하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">녹조 집중관리 예산 1048억원 신설, 수질개선 투자 74.7% 늘어</span>
+    <span class="p">2027년 예산안에서 기후에너지환경부는 국가주도 녹조집중관리 사업에 1048억원을 새로 잡았어요. 수질개선 투자는 5986억원으로 올해보다 74.7% 늘어요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 13</span></span>
+  </span>
+</a><a class="card c-environment" href="../article/btr-2nd-emissions-18-9-20261212/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0420.jpg" alt="비닐하우스에서 작물을 살펴보는 남성"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">제2차 격년투명성보고서, 온실가스 2018년 대비 18.9% 감축의 뜻</span>
+    <span class="p">정부가 12월 9일 제2차 격년투명성보고서를 의결했고, 2024년 배출량이 2018년보다 18.9% 줄었다고 밝혔어요. 2030년 목표 40%까지는 21.1%p가 남아요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 12</span></span>
+  </span>
+</a><a class="card c-environment" href="../article/renewable-contract-market-2027-20261211/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0163.jpg" alt="수산시장에서 인부들이 해산물을 손질하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">재생에너지 계약시장 전환, 2027년 1월 1일 RPS가 바뀌는 방식</span>
+    <span class="p">2027년 1월 1일부터 신규 재생에너지 설비는 경쟁입찰로 낙찰받아야 해요. 15년 된 RPS는 단계적으로 사라지고 한전과 장기 고정가격 계약을 맺는 방식으로 바뀌어요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 11</span></span>
+  </span>
+</a><a class="card mh c-environment" href="../article/jangseong-transmission-route-deal-20261210/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0146.jpg" alt="건설 현장에서 남성들이 태블릿을 보며 이야기하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">장성 송전선로 경과지 합의, 3년 갈등을 풀어낸 권익위 조정</span>
+    <span class="p">국민권익위원회가 12월 10일 345kV 신장성-신정읍 송전선로 장성군 구간의 주민 갈등을 조정한 결과를 발표했어요. 10개 마을이 합의했고 12월 1일 최종 경과지가 정해졌어요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 10</span></span>
+  </span>
+</a><a class="card mh c-environment" href="../article/circular-economy-basic-plan-20261209/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0048.jpg" alt="시장에서 남성들이 상자를 확인하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">제1차 순환경제 기본계획 2027~2036, 페트병 재생원료 15%로</span>
+    <span class="p">기후에너지환경부가 12월 9일 앞으로 10년의 폐기물 정책을 담은 제1차 순환경제 기본계획을 보고했어요. 내년부터 생활에서 보이는 변화가 이미 적혀 있어요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 09</span></span>
+  </span>
+</a><a class="card mh c-environment" href="../article/just-transition-special-zone-apply-20261208/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0023.jpg" alt="비닐하우스에서 남성이 태블릿으로 채소를 확인하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">정의로운전환 특별지구 신청 시작, 12월 8일 고시 시행으로 달라진 것</span>
+    <span class="p">10월에 행정예고였던 정의로운전환 특별지구 지정 기준이 고시로 확정돼 12월 8일부터 신청을 받아요. 개인이나 기업이 직접 내는 신청은 아니고 지방정부가 문을 두드리는 첫 단계예요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 08</span></span>
+  </span>
+</a><a class="card mh c-environment" href="../article/green-product-purchase-plan-5th-20261207/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0354.jpg" alt="비 오는 날 가방과 우산이 놓인 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">제5차 녹색제품 구매촉진 기본계획, 공공 의무구매비율 도입 검토</span>
+    <span class="p">기후에너지환경부가 12월 8일 공개하는 5개년 계획에 녹색제품 인증 범위 확대와 공공 의무구매비율 검토가 들어가요. 비율과 품목은 아직 알려지지 않았어요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 07</span></span>
+  </span>
+</a><a class="card mh c-environment" href="../article/recycled-soil-illegal-landfill-20261206/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0420.jpg" alt="비닐하우스에서 작물을 살펴보는 남성"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">재생토사 위장 불법매립, 화성·연천 농지에 2만6600t 묻혔다</span>
+    <span class="p">폐기물을 흙과 섞어 재활용한 것처럼 꾸며 농지에 묻은 혐의로 업체 관계자 등이 추가로 송치됐어요. 기후에너지환경부 특별사법경찰은 화성과 연천을 합쳐 약 2만6600t으로 파악했어요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 06</span></span>
+  </span>
+</a><a class="card mh c-environment" href="../article/waste-field-info-fine-20261205/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0054.jpg" alt="건설 현장에서 인부들이 작업하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">폐기물처리 현장정보 미입력 과태료, 2027년 1월 8일부터 50만원에서</span>
+    <span class="p">폐기물관리법 개정으로 처리 현장정보를 제때 입력하지 않거나 부실하게 입력하면 과태료를 물게 돼요. 시행은 2027년 1월 8일이고, 시행령 입법예고안은 1차 50만원부터 시작해요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 05</span></span>
+  </span>
+</a><a class="card mh c-environment" href="../article/pm25-standard-12-decree-20261204/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0390.jpg" alt="항구에서 클립보드를 든 두 남성"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">초미세먼지 환경기준 15에서 12㎍/㎥로, 2030년 1월 1일부터 강화</span>
+    <span class="p">기후에너지환경부가 12월 2일 환경정책기본법 시행령 개정안을 입법예고했어요. 초미세먼지 연평균 환경기준이 2030년 1월 1일부터 15㎍/㎥에서 12㎍/㎥로 내려가요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 04</span></span>
+  </span>
+</a><a class="card mh c-environment" href="../article/ev-subsidy-430k-budget-20261203/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0530.jpg" alt="건설 현장에서 작업하는 인부들"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">전기차 보조금 2027년 43만 대로 확대, 기후부 예산 25.2조 확정</span>
+    <span class="p">내년에 전기차를 살 계획이라면 보조금 물량이 올해 30만 대에서 43만 대로 늘어난다는 소식이 반가울 거예요. 2027년 예산이 12월 2일 국회를 통과하면서 기후에너지환경부 전체 예산은 25조1986억원으로 확정됐어요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 03</span></span>
+  </span>
+</a><a class="card mh c-environment" href="../article/ccus-cdr-ets-offset-20261202/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0354.jpg" alt="비 오는 날 가방과 우산이 놓인 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">CCUS·CDR 감축실적 배출권거래제 활용, 신규 방법론 4종 등록</span>
+    <span class="p">공장에서 잡은 이산화탄소나 농가가 만든 바이오차도 이제 탄소 거래 시장의 실적으로 잡히기 시작해요. 기후에너지환경부가 12월 2일 배출권거래제 외부사업 활성화 방안을 내놨어요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 02</span></span>
+  </span>
+</a><a class="card mh c-environment" href="../article/yokjido-groundwater-dam-resume-20261130/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0451.jpg" alt="비 오는 거리의 상점가 풍경"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">욕지도 지하수저류댐 공사 재개, 12월 1일부터 주민과 어떻게 합의했나</span>
+    <span class="p">기후에너지환경부가 11월 30일 통영 욕지도 지하수저류댐 공사를 12월 1일부터 다시 시작한다고 알렸어요. 주민 우려로 멈췄던 공사가 협약을 거쳐 재개되는 거예요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 30</span></span>
+  </span>
+</a><a class="card mh c-environment" href="../article/public-office-indoor-temp-20261129/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0148.jpg" alt="어시장에서 남성들이 태블릿을 확인하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">공공기관 실내온도 기준, 11월 30일부터 냉방 26도 난방 20도</span>
+    <span class="p">겨울에 구청이나 주민센터 안이 서늘했던 기억이 있다면 내일부터 달라져요. 기후에너지환경부가 11월 29일 공공기관 실내온도 기준을 2도씩 완화한다고 밝혔고, 시행은 11월 30일이에요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 29</span></span>
+  </span>
+</a><a class="card mh c-environment" href="../article/shared-river-peace-forum-20261128/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0406.jpg" alt="주유소에서 차량에 주유하는 남성"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">남북 공유하천 협력 대토론회, 홍수 대응이 왜 첫 의제인가</span>
+    <span class="p">기후에너지환경부가 11월 27일 서울에서 남북 공유하천 협력을 다루는 대토론회를 열었어요. 두 나라를 가로지르는 강의 홍수와 에너지, 국제 공조를 논의했지만 아직 약속된 사업은 없어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 28</span></span>
+  </span>
+</a><a class="card mh c-environment" href="../article/nature-capital-disclosure-alliance-20261127/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0420.jpg" alt="비닐하우스에서 작물을 살펴보는 남성"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">자연자본공시 지원연합 연례회의, 94곳이 국제 기준을 미리 맞춘다</span>
+    <span class="p">국립생물자원관이 11월 27일 대한상공회의소와 함께 자연자본공시 지원연합 연례회의를 열었어요. 기업이 자연에 기대고 영향을 주는 정도를 보고서로 밝히는 국제 기준이 바뀌는 중이라, 그 변화를 기업들과 나누는 자리예요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 27</span></span>
+  </span>
+</a><a class="card mh c-environment" href="../article/farm-residue-shredding-wildfire-20261126/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0170.jpg" alt="자동차 정비소 내부 전경"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">환경</span></span>
+    <span class="h3">영농부산물 파쇄 지원, 소각이 산불 22%라 11월 30일까지 파쇄 주간</span>
+    <span class="p">산림청이 11월 26일 영농부산물 파쇄 지원으로 산불을 막겠다고 알렸어요. 가을철 일제 파쇄 주간은 11월 16일부터 30일까지이고, 논·밭두렁 등 소각이 최근 10년 산불의 약 22%를 차지해요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 26</span></span>
+  </span>
+</a></div>
+      <button type="button" class="mmore" onclick="document.documentElement.classList.remove('mfold')">환경 해설 14편 더 보기 <span aria-hidden="true">↓</span></button>
+      <nav class="pager"><span class="on">1</span><a href="../environment/page/2/">2</a><span class="gap">…</span><a href="../environment/page/5/">5</a><a href="../environment/page/2/" class="pv">다음 →</a></nav>
+    </div>
+  </div>
+  
+</main><script>
+(function(){
+  document.querySelectorAll('.carousel').forEach(function(c){
+    var track=c.querySelector('.track'), slides=c.querySelectorAll('.slide'),
+        dots=c.querySelectorAll('.dot'), i=0, n=slides.length, timer=null;
+    function go(k){
+      i=(k+n)%n;
+      track.style.transform='translateX('+(-i*100)+'%)';
+      dots.forEach(function(d,j){ d.classList.toggle('on', j===i); });
+    }
+    c.querySelector('.prev').addEventListener('click',function(e){e.preventDefault();go(i-1);rest();});
+    c.querySelector('.next').addEventListener('click',function(e){e.preventDefault();go(i+1);rest();});
+    dots.forEach(function(d){ d.addEventListener('click',function(e){e.preventDefault();go(+d.dataset.i);rest();}); });
+    function start(){ var ms=+c.dataset.auto||0; if(ms) timer=setInterval(function(){go(i+1);},ms); }
+    function rest(){ clearInterval(timer); start(); }
+    c.addEventListener('mouseenter',function(){clearInterval(timer);});
+    c.addEventListener('mouseleave',start);
+    var x0=null;
+    c.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+    c.addEventListener('touchend',function(e){
+      if(x0===null)return; var dx=e.changedTouches[0].clientX-x0;
+      if(Math.abs(dx)>40){ go(dx<0?i+1:i-1); rest(); } x0=null;
+    },{passive:true});
+    start();
+  });
+})();
+</script><script>
+(function(){
+  var KEY = 'yomojomo.saved';
+  function read(){
+    try { var v = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(v) ? v : []; }
+    catch(e){ return []; }
+  }
+  function write(list){
+    try { localStorage.setItem(KEY, JSON.stringify(list.slice(0, 500))); return true; }
+    catch(e){ return false; }
+  }
+  var ON  = "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M6 3.6h12v16.8l-6-4.2-6 4.2z\"/></svg>";
+  var OFF = "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 3.6h12v16.8l-6-4.2-6 4.2z\"/></svg>";
+
+  function paintCount(){
+    var n = read().length;
+    var els = document.querySelectorAll('[data-saved-count]');
+    Array.prototype.forEach.call(els, function(el){
+      el.textContent = n ? String(n) : '';
+      el.hidden = !n;
+    });
+  }
+  function paintBtn(btn){
+    var on = read().indexOf(btn.getAttribute('data-slug')) >= 0;
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.classList.toggle('on', on);
+    var sp = btn.querySelector('span');
+    if (sp) sp.textContent = on ? '저장됨' : '나중에 읽기';
+    var svg = btn.querySelector('svg');
+    if (svg) svg.outerHTML = on ? ON : OFF;
+  }
+
+  var btns = document.querySelectorAll('[data-act="save"]');
+  Array.prototype.forEach.call(btns, function(btn){
+    paintBtn(btn);
+    btn.addEventListener('click', function(){
+      var slug = btn.getAttribute('data-slug');
+      var list = read(), i = list.indexOf(slug);
+      if (i >= 0) list.splice(i, 1); else list.unshift(slug);
+      if (!write(list)) { alert('이 브라우저에서는 저장이 막혀 있어요.'); return; }
+      Array.prototype.forEach.call(document.querySelectorAll('[data-act="save"][data-slug="' + slug + '"]'), paintBtn);
+      paintCount();
+    });
+  });
+  paintCount();
+
+  // 담아둔 글 목록 화면
+  var box = document.getElementById('savedlist');
+  if (box && window.YOMO_ALL) {
+    var draw = function(){
+      var keep = read();
+      var by = {}; window.YOMO_ALL.forEach(function(a){ by[a.s] = a; });
+      var rows = keep.map(function(sl){ return by[sl]; }).filter(Boolean);
+      document.getElementById('savedempty').hidden = rows.length > 0;
+      document.getElementById('savedtools').hidden = rows.length === 0;
+      box.innerHTML = rows.map(function(a){
+        return '<li class="svi"><a href="../article/' + a.s + '/">'
+          + '<span class="svcat">' + a.c + '</span>'
+          + '<span class="svt">' + a.t + '</span>'
+          + '<span class="svd">' + (a.d || '밑바탕') + '</span></a>'
+          + '<button class="svx" type="button" data-drop="' + a.s + '" aria-label="목록에서 빼기">빼기</button></li>';
+      }).join('');
+    };
+    box.addEventListener('click', function(e){
+      var el = e.target.closest ? e.target.closest('[data-drop]') : null;
+      if (!el) return;
+      var list = read(), i = list.indexOf(el.getAttribute('data-drop'));
+      if (i >= 0) { list.splice(i, 1); write(list); draw(); paintCount(); }
+    });
+    var clr = document.getElementById('savedclear');
+    if (clr) clr.addEventListener('click', function(){
+      if (!confirm('저장한 글을 모두 지울까요?')) return;
+      write([]); draw(); paintCount();
+    });
+    draw();
+  }
+})();
+</script><script>
+(function(){
+  var list = document.querySelectorAll('.hd-date');
+  if (!list.length) return;
+  var n = new Date(Date.now() + 9 * 3600 * 1000);
+  var d = ['일','월','화','수','목','금','토'];
+  var s = n.getUTCFullYear() + '년 ' + (n.getUTCMonth() + 1) + '월 '
+    + n.getUTCDate() + '일 ' + d[n.getUTCDay()] + '요일';
+  // 날짜 칸이 둘이다. 넓은 화면은 메뉴 오른쪽, 좁은 화면은 로고 오른쪽. 둘 다 고친다.
+  Array.prototype.forEach.call(list, function(e){ e.textContent = s; });
+})();
+</script><button class="gotop" type="button" aria-label="맨 위로">
+  <svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16V5M5 10l5-5 5 5"/></svg>
+</button><script>
+(function(){
+  var b = document.querySelector('.gotop');
+  if (!b) return;
+  var tick = function(){
+    if (window.pageYOffset > 600) b.classList.add('on'); else b.classList.remove('on');
+  };
+  window.addEventListener('scroll', tick, { passive: true });
+  tick();
+  b.addEventListener('click', function(){
+    try { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+    catch (e) { window.scrollTo(0, 0); }   // 옛 브라우저
+  });
+})();
+</script><footer class="site-foot"><div class="wrap">
+  <div class="foot-top">
+    <div class="fcol brand">
+      <div class="flogo"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M16 3 28.5 10.2 16 17.4 3.5 10.2Z" fill="currentColor"/>
+  <path d="M3.5 10.2 16 17.4V29L3.5 21.8Z" fill="currentColor" opacity=".38"/>
+  <path d="M28.5 10.2 16 17.4V29l12.5-7.2Z" fill="var(--accent)"/>
+</svg><span class="name">요모조모</span><span class="dot">.</span></div>
+      <p class="fsub">오늘 뉴스, 요모조모 따져봅니다</p>
+      <p class="fsub2">시사 해설 · 밑바탕부터 차근차근</p>
+      <a class="fnav" href="https://www.youtube.com/@yomojomo_news" target="_blank" rel="noopener"><span>유튜브 1분 쇼츠</span><span class="fnav-go">↗</span></a>
+    </div>
+    <div class="fcol">
+      <h4>안내</h4>
+      <ul>
+        <li><a href="../about/">요모조모 소개</a></li>
+        <li><a href="../notes/">편집 노트</a></li>
+        <li><a href="../corrections/">정정 기록</a></li>
+        <li><a href="../terms/">이용약관</a></li>
+        <li><a href="../privacy/">개인정보 처리방침</a></li>
+        <li><a href="../sitemap.xml">사이트맵</a></li>
+      </ul>
+    </div>
+    <div class="fcol wide">
+      <h4>읽기 전에</h4>
+      <p class="fnote fj">요모조모는 언론사가 아닙니다. 글과 사진은 인공지능이 만들며, 날짜와 수치는 작성 시점의 것입니다. 중요한 판단 전에는 원 출처를 함께 확인해 주세요.</p>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 요모조모. 이해를 위한 한 걸음.</span>
+    <span class="fmail">문의 yomojomo.news@gmail.com</span>
+  </div>
+</div></footer>
+</body></html>

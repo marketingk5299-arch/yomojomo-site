@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사회 해설 | 요모조모</title>
+<meta name="description" content="사회 분야 뉴스 해설">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:site_name" content="요모조모">
+<meta property="og:title" content="사회 해설 | 요모조모">
+<meta property="og:description" content="사회 분야 뉴스 해설">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yomojomo.kr/society/">
+<meta property="og:image" content="https://yomojomo.kr/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="사회 해설 | 요모조모">
+<meta name="twitter:description" content="사회 분야 뉴스 해설">
+<meta name="twitter:image" content="https://yomojomo.kr/og-default.jpg">
+<link rel="canonical" href="https://yomojomo.kr/society/">
+
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="요모조모" href="https://yomojomo.kr/rss.xml">
+<meta name="naver-site-verification" content="a7f985461a40c8fa5ad31ad3ad4d30b965d0a402">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SEPS0W390M"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+// 관리실 열쇠가 든 브라우저(=운영자 본인)는 세지 않는다. 고치느라 오래 머문 시간이 숫자를 부풀린다.
+if (!(function () { try { return localStorage.getItem('yomo-gh'); } catch (e) { return null; } })()) {
+  gtag('config', 'G-SEPS0W390M', { anonymize_ip: true });
+}
+// 글 끝 배너를 누르면 따로 센다. 관리실 「배너 누름」이 이걸 읽는다.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a.bnr-item');
+  if (a) gtag('event', 'banner_click', { link_url: a.href, banner_slot: (a.parentNode.className || '').replace('bnr ', ''), transport_type: 'beacon' });
+});
+</script>
+
+<style>/* 글이 짧아 스크롤바가 없는 쪽(저장한 글 등)에서 화면이 옆으로 밀리지 않게, 스크롤바 자리를 늘 비워 둔다. */
+html{scrollbar-gutter:stable}
+</style>
+<style>/* 2026-09-30 이름 손질: 지표 띠 왼쪽 「오늘 시장」 이름표, 광고 배너 이름표, 저장한 글 안내 */
+.mkwrap{display:flex;align-items:center;gap:18px}
+.mkwrap .mkrow{flex:1;min-width:0}
+.mktag{flex:none;font-size:11.5px;font-weight:800;letter-spacing:.02em;color:#0f1319;background:#fff;padding:4px 8px;border-radius:5px;line-height:1}
+@media (max-width:760px){.mkband .wrap.mkwrap{position:relative;display:block}.mkwrap::before{content:'';position:absolute;left:0;top:0;bottom:0;width:96px;z-index:1;background:#0f1319;box-shadow:8px 0 10px -2px #0f1319}.mktag{position:absolute;left:16px;top:50%;transform:translateY(-50%);z-index:2}.mkwrap .mkrow{padding-left:108px}}
+.bnr-ad{display:block;margin:0 0 -6px;color:var(--muted);font-size:11.5px;font-weight:700;letter-spacing:.02em}
+.svhere{display:inline-block;margin-top:6px;font-size:.88em;color:var(--muted)}
+/* 2026-10-02 우리 것 안내 카드(절세BIZ)에 표식을 달아 광고 사이에서도 눈에 들어오게 */
+.bnr-house{display:flex;align-items:center;gap:18px}
+.bnr-house .bc-body{display:block;min-width:0;flex:1}
+.bc-mark{flex:none;width:64px;height:64px;border-radius:14px;background:#1f3a5f;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;letter-spacing:-.02em}
+.bc-mark b{font-size:19px;font-weight:800}
+.bc-mark i{font-style:normal;font-size:15px;font-weight:800;color:#ffcc33;margin-top:3px}
+.bnr-house.bnr-icon{border-left:4px solid #1f3a5f}
+.bnr-house.bnr-band{background:#1f3a5f;border-color:#1f3a5f;color:#fff;padding:22px 24px}
+.bnr-house.bnr-band .bc-mark{width:80px;height:80px;background:#fff;color:#1f3a5f;border-radius:16px}
+.bnr-house.bnr-band .bc-mark i{color:#c58a00}
+.bnr-house.bnr-band .bc-label{background:rgba(255,255,255,.14);color:#dbe4f0}
+.bnr-house.bnr-band .bc-title{color:#fff;font-size:19px}
+.bnr-house.bnr-band .bc-desc{color:#c9d4e3}
+.bnr-house.bnr-band .bc-go{display:inline-block;margin-top:10px;background:#ffcc33;color:#1f2a3b;border:0;border-radius:999px;padding:7px 14px;font-weight:800}
+.bnr-house.bnr-band:hover{background:#17304f}
+/* 'tint' — 흰 카드와 남색 띠의 중간. 옅은 남색 바탕에 남색 글자, 테두리 단추. 광고를 덮지 않으면서 묻히지도 않게. */
+.bnr-house.bnr-tint{background:#e9eff8;border-color:#c8d5e8;border-left:4px solid #1f3a5f;padding:20px 22px}
+.bnr-house.bnr-tint .bc-label{background:#d7e2f2;color:#1f3a5f}
+.bnr-house.bnr-tint .bc-title{color:#1f3a5f;font-size:18px}
+.bnr-house.bnr-tint .bc-desc{color:#3d4a5c}
+.bnr-house.bnr-tint .bc-go{display:inline-block;margin-top:10px;background:#fff;color:#1f3a5f;border:1.5px solid #1f3a5f;border-radius:999px;padding:6px 14px;font-weight:800}
+.bnr-house.bnr-tint:hover{background:#dfe8f5;border-color:#1f3a5f}
+.bnr-house.bnr-tint:hover .bc-go{background:#1f3a5f;color:#fff}
+/* 휴대폰: 광고보다 커지지 않게 한 줄짜리로 줄인다 (설명·이름표 빼고 표식 작게, 단추는 오른쪽 글자로) */
+@media (max-width:640px){
+  .bnr-house.bnr-tint{align-items:center;gap:12px;padding:12px 14px}
+  .bnr-house.bnr-tint .bc-mark{width:44px;height:44px;border-radius:10px}
+  .bnr-house.bnr-tint .bc-mark b{font-size:14px}.bnr-house.bnr-tint .bc-mark i{font-size:11px;margin-top:2px}
+  .bnr-house.bnr-tint .bc-label,.bnr-house.bnr-tint .bc-desc{display:none}
+  .bnr-house.bnr-tint .bc-body{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .bnr-house.bnr-tint .bc-title{font-size:15px;margin:0}
+  .bnr-house.bnr-tint .bc-go{margin:0;padding:5px 10px;font-size:12.5px;white-space:nowrap;flex:none}
+}
+/* 바닥글 「읽기 전에」 — 줄을 손으로 끊지 않고 양끝 맞춤. 줄 끝이 글 칸(기사 카드) 오른쪽 선에 붙는다. (2026-10-02)
+   네이버 블로그(로고 칸 아래 알약): 저장소 images/naver-logotype.svg(네이버 공식 브랜드 리소스, 손대지 않은 원본)가 있으면
+   「NAVER 블로그」로, 없으면 「네이버 블로그 ↗」 글자로. 네이버 가이드: 모양·색·비율을 바꾸지 않는다. */
+@media (min-width:1001px){.fnote.fj{text-align:justify;text-justify:inter-character}}
+.fnav{display:inline-flex;align-items:center;gap:7px;margin-top:16px;height:34px;padding:0 14px;border:1px solid rgba(255,255,255,.16);border-radius:999px;color:#c9d1db;font-size:13.5px;line-height:1;white-space:nowrap;text-decoration:none}
+.fnav > span{display:block;line-height:1}
+/* 넓은 화면: 로고 칸을 글 폭만큼만 잡고, 알약을 그 폭(=한 줄 소개 폭)으로 펴서 안의 글을 가운데에.
+   좁은 화면: 칸이 좁아 소개가 줄바꿈되므로 알약은 제 크기로, 화살표는 뺀다. */
+@media (min-width:1001px){
+  .site-foot .fcol.brand{width:max-content;max-width:100%}
+  .fcol.brand .fnav{display:flex;justify-content:center;width:100%;box-sizing:border-box}
+}
+.fnav:hover{border-color:rgba(255,255,255,.5);color:#fff}
+.fnv{display:block;width:57px;height:11px}
+.fnav-go{color:#8d97a3;font-size:13px}
+@media (max-width:640px){.fnav{height:32px;padding:0 12px;gap:6px;font-size:13px}.fnav > .fnav-go{display:none}}
+@media (max-width:640px){.bnr-house{gap:14px;align-items:flex-start}.bc-mark{width:52px;height:52px;border-radius:12px}.bc-mark b{font-size:16px}.bc-mark i{font-size:12.5px}.bnr-house.bnr-band .bc-mark{width:60px;height:60px}}
+</style>
+<style>/* 머리 메뉴에 「이어 읽기」가 하나 늘어서, 좁은 화면에서만 칸 사이를 조금 줄인다.
+   넓은 화면은 그대로다. 줄 수와 머리 높이는 늘기 전과 같게 맞췄다. */
+@media (min-width:761px) and (max-width:1180px){.nav a.nv-side{padding-left:10px;padding-right:10px}.nav a.nv-side + a.nv-side{margin-left:2px}}
+@media (min-width:761px) and (max-width:1080px){.nav a.nv-side{padding-left:7px;padding-right:7px;margin-left:12px}.nav a.nv-side + a.nv-side{margin-left:0}}
+/* 같이 읽기 고유색: 연두(사이트 대표색). 편집 노트 띠는 대신 노랑 막대를 쓴다(2026-09-29 맞바꿈). */
+:root{--pk:#8ed600;--pk-bg:#f3f8e8;--pk-chip:#edf6dc;--pk-line:#dcebc3;--pk-ink:#2f5500;--pk-on:#111418}
+.enote:not(.cnote){border-left-color:#ffcc1a}
+/* 밑바탕 고유색: 모래. (같이 읽기가 연두를 가져가면서 회청에서 바꿨다. 2026-09-29)
+   카드 모양은 style.css 에 있어서 여기서 덮어쓴다. */
+.card.basic{background:#f6f0e4;border-color:#e6d9c0}
+.card.basic .thumb{background:#ece0c8}
+.card.basic .p{color:#6b5a44}
+/* 휴대폰: 첫 줄 홈·담아둔 글·같이 읽기·밑바탕·용어 사전, 둘째 줄 분야 여섯.
+   첫 줄은 알약 모양. 같이 읽기는 연두, 밑바탕은 회청 바탕으로 홈 두 칸의 색과 맞춘다.
+   분야는 글자와 밑줄을 그 분야 색으로 칠한다. */
+@media (max-width:760px){
+  /* 윗줄 알약은 양 끝을 아랫줄 분야 탭 양 끝에 맞춘다(홈 왼쪽 = 경제 왼쪽, 용어 사전 오른쪽 = 환경 오른쪽). */
+  .nav{justify-content:space-between;column-gap:4px;row-gap:8px;padding-bottom:0}
+  .nav .nv-home{order:0}
+  .nav .nv-side{order:3}
+  .nav a.nv-saved{order:1}
+  .nav .nv-cats{order:5}
+  .nav a.nv-home,.nav a.nv-side{padding:6px 10px;border-radius:99px;background:#f1f3f6;border:0;font-size:14px;font-weight:700;color:var(--ink-2)}
+  .nav a.nv-picks{background:var(--pk-chip);color:var(--pk-ink)}
+  .nav a.nv-basics{background:#efe3c9;color:#5c4424}
+  .nav a.nv-home.on,.nav a.nv-side.on{background:var(--ink);color:#fff}
+  /* 분야는 폴더 탭. 회색 칸 머리에 분야 색 선, 들어와 있는 분야만 그 색으로 꽉 채운다.
+     탭 아래는 바로 지표 띠라서 서랍 손잡이처럼 붙는다. */
+  .nav .nv-cats{gap:0 3px;margin-top:4px;justify-content:space-between}
+  .nav .nv-cats > a.nv{flex:1 1 0;text-align:center;padding:8px 0 6px;border:0;border-radius:9px 9px 0 0;
+    background:#f4f6f9;color:var(--ink-2);font-weight:700;font-size:14px;box-shadow:inset 0 3px 0 var(--tone)}
+  .nav .nv-cats > a.nv::before,.nav .nv-cats > a.nv::after{display:none}
+  .nav .nv-cats > a.nv.on{background:var(--tone);color:#fff;box-shadow:none}
+}
+@media (max-width:413px){
+  .nav{column-gap:4px}
+  .nav a.nv-home,.nav a.nv-side{padding:6px 8px;font-size:13.5px}
+}
+@media (max-width:359px){
+  .nav a.nv-home,.nav a.nv-side{padding:5px 6px;font-size:12.5px}
+}
+@media (max-width:339px){
+  .nav{column-gap:3px}
+  .nav a.nv-home,.nav a.nv-side{padding:5px 5px;font-size:12px;letter-spacing:-.02em}
+}
+</style>
+<script>(function(){try{
+  var q = location.search.indexOf('edit=1') >= 0;
+  if (q) localStorage.setItem('yomo-edit','1');
+  if (!q && localStorage.getItem('yomo-edit') !== '1') return;
+  var s = document.createElement('script');
+  s.src = '../assets/edit.js'; s.defer = true;
+  document.head.appendChild(s);
+}catch(e){}})();</script>
+</head>
+<body><div class="topfix"><header class="site-head"><div class="wrap">
+  <div class="head-row">
+    <a href="../" class="logo"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M16 3 28.5 10.2 16 17.4 3.5 10.2Z" fill="currentColor"/>
+  <path d="M3.5 10.2 16 17.4V29L3.5 21.8Z" fill="currentColor" opacity=".38"/>
+  <path d="M28.5 10.2 16 17.4V29l12.5-7.2Z" fill="var(--accent)"/>
+</svg><span class="name">요모조모</span><span class="dot">.</span></a>
+    <span class="hd-date hd-when">2026년 12월 21일 월요일</span>
+    <div class="head-sub">오늘 뉴스, 요모조모 따져봅니다</div>
+    <form class="search" action="../search/" method="get" role="search">
+      <button class="sgo" type="submit" aria-label="찾기">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13.5 13.5 L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <input type="search" name="q" placeholder="해설 찾기" aria-label="해설 찾기">
+    </form>
+  </div>
+  <nav class="nav"><a href="../" class="nv nv-home">홈</a><a href="../picks/" class="nv nv-side nv-picks">이어 읽기</a><a href="../basics/" class="nv nv-side nv-basics">밑바탕</a><a href="../words/" class="nv nv-side">용어 사전</a><a href="../saved/" class="nv nv-side nv-saved">저장한 글<b class="svcount" data-saved-count hidden></b></a><span class="nv-cats"><a href="../economy/" class="nv c-economy">경제</a><a href="../society/" class="nv c-society on">사회</a><a href="../living/" class="nv c-living">생활</a><a href="../policy/" class="nv c-policy">정책</a><a href="../technology/" class="nv c-technology">기술</a><a href="../environment/" class="nv c-environment">환경</a></span>
+    <span class="nav-right"><span class="hd-date">2026년 12월 21일 월요일</span></span>
+  </nav>
+</div><div class="head-line"></div></header><a class="mkband" href="../market/"><div class="wrap mkwrap"><span class="mktag">오늘 시장</span><div class="mkrow"><span class="mkset"><span class="mk flat" data-k="usdkrw"><b>원/달러</b><i>1,345.1원</i><u>· 0.00%</u></span><span class="mk flat" data-k="kospi"><b>코스피</b><i>5,150.48</i><u>· 0.00%</u></span><span class="mk flat" data-k="wti"><b>유가</b><i>80.69달러</i><u>· 0.00%</u></span><span class="mk flat" data-k="gold"><b>금</b><i>3,677.9달러</i><u>· 0.00%</u></span></span><span class="mkset mkdup" aria-hidden="true"><span class="mk flat" data-k="usdkrw"><b>원/달러</b><i>1,345.1원</i><u>· 0.00%</u></span><span class="mk flat" data-k="kospi"><b>코스피</b><i>5,150.48</i><u>· 0.00%</u></span><span class="mk flat" data-k="wti"><b>유가</b><i>80.69달러</i><u>· 0.00%</u></span><span class="mk flat" data-k="gold"><b>금</b><i>3,677.9달러</i><u>· 0.00%</u></span></span><span class="mkat">2026-12-20 18:32 기준 · 흐름 보기 ↗</span></div></div></a></div><main>
+  
+  <div class="wrap">
+    
+    
+    <div class="tagline"><span class="lead-label">오늘의 머리 해설</span></div>
+    <div class="carousel c-hero" data-auto="7000">
+  <div class="viewport"><div class="track"><div class="slide"><a class="hero c-society" href="../article/median-income-2027-living-benefit-20261220/">
+  <img src="../images/lib/0133.jpg" alt="병원 복도에서 의사가 클립보드를 들고 걷는 모습">
+  <span class="shade"></span>
+  <span class="inner">
+    <span class="chips hchips"><span class="badge">사회 뉴스의 요모조모</span></span>
+    <span class="h1">2027년 기준 중위소득 4인 692만원, 생계급여 221만원까지 올라요</span>
+    <span class="p">새해부터 기초생활보장 급여의 자격선이 되는 기준 중위소득이 4인 가구 692만9885원으로 6.7% 올라요. 생계급여로 받을 수 있는 최대 금액도 4인 가구 기준 월 221만7563원이 돼요.</span>
+    <span class="meta-row light"><span class="date">2026. 12. 20</span><span class="new">NEW</span></span>
+    <span class="more">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="hero c-society" href="../article/marriage-support-100-20261219/">
+  <img src="../images/lib/0357.jpg" alt="야간에 남성이 머리를 감싸고 앉아있는 모습">
+  <span class="shade"></span>
+  <span class="inner">
+    <span class="chips hchips"><span class="badge">사회 뉴스의 요모조모</span></span>
+    <span class="h1">혼인지원금 100만원, 2027년 1월 1일 이후 혼인신고한 부부부터</span>
+    <span class="p">2027년 1월 1일 이후 혼인신고를 하는 부부에게 소득과 상관없이 100만원을 현금으로 줘요. 지급은 2027년 하반기에 시작한다고 성평등가족부가 밝혔어요.</span>
+    <span class="meta-row light"><span class="date">2026. 12. 19</span></span>
+    <span class="more">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="hero c-society" href="../article/first-pension-premium-support-20261218/">
+  <img src="../images/lib/0105.jpg" alt="밤거리에서 여성이 걸어가는 모습">
+  <span class="shade"></span>
+  <span class="inner">
+    <span class="chips hchips"><span class="badge">사회 뉴스의 요모조모</span></span>
+    <span class="h1">생애 첫 연금보험료 지원, 2009년생 1개월분을 국가가 내줘요</span>
+    <span class="p">만 18세가 되는 2009년생부터 국민연금 첫 보험료 1개월분을 국가가 대신 내줘요. 2027년 1월 1일 시행이고, 사전신청은 지난 10월 1일부터 받고 있어요.</span>
+    <span class="meta-row light"><span class="date">2026. 12. 18</span></span>
+    <span class="more">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="hero c-society" href="../article/crime-victim-support-budget-61-20261210/">
+  <img src="../images/lib/0358.jpg" alt="병원에서 마스크를 쓴 간호사가 기기를 다루는 모습">
+  <span class="shade"></span>
+  <span class="inner">
+    <span class="chips hchips"><span class="badge">사회 뉴스의 요모조모</span></span>
+    <span class="h1">범죄피해자 지원 예산 61억원 증액, 국선변호사·구조금은 어떻게</span>
+    <span class="p">법무부가 12월 10일 국회에서 확정된 2027년 범죄피해자 지원 예산이 올해보다 61억원 늘었다고 밝혔어요. 직접 지원 확대와 피해자 권리 강화에 쓰이지만 기금의 앞날은 빠듯해요.</span>
+    <span class="meta-row light"><span class="date">2026. 12. 10</span></span>
+    <span class="more">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="hero c-society" href="../article/child-rehab-hospital-66-20261209/">
+  <img src="../images/lib/0715.jpg" alt="병원에서 의료진이 의료 기구를 정리하는 모습">
+  <span class="shade"></span>
+  <span class="inner">
+    <span class="chips hchips"><span class="badge">사회 뉴스의 요모조모</span></span>
+    <span class="h1">어린이재활의료기관 66곳으로 확대, 2027년 1월 수가는 어떻게 바뀌나</span>
+    <span class="p">보건복지부가 12월 9일 어린이재활의료기관을 전국 66곳으로 늘린다고 밝혔어요. 2027년 1월 1일부터는 소아 재활치료 수가도 달라져요.</span>
+    <span class="meta-row light"><span class="date">2026. 12. 09</span></span>
+    <span class="more">본문 읽기 ↗</span>
+  </span>
+</a></div></div></div>
+  <button class="cnav prev" aria-label="이전">‹</button>
+  <button class="cnav next" aria-label="다음">›</button>
+  <div class="dots"><button class="dot on" data-i="0" aria-label="1번째"></button><button class="dot" data-i="1" aria-label="2번째"></button><button class="dot" data-i="2" aria-label="3번째"></button><button class="dot" data-i="3" aria-label="4번째"></button><button class="dot" data-i="4" aria-label="5번째"></button></div>
+</div>
+    
+  </div>
+  
+  <div class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title">사회 해설</h2>
+      </div>
+      <style>
+.mmore{display:none}
+@media (max-width:760px){
+  html.mfold .card.mh{display:none}
+  html.mfold .mmore{display:flex;justify-content:center;align-items:center;gap:6px;width:100%;margin:18px 0 6px;padding:14px 16px;
+    border:1px solid var(--line);border-radius:12px;background:#fff;font:inherit;font-size:15px;font-weight:800;color:var(--ink);cursor:pointer}
+  html.mfold .mmore:active{background:var(--soft)}
+}
+</style><script>document.documentElement.classList.add('mfold');</script>
+      <div class="grid"><a class="card c-society" href="../article/median-income-2027-living-benefit-20261220/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0133.jpg" alt="병원 복도에서 의사가 클립보드를 들고 걷는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">2027년 기준 중위소득 4인 692만원, 생계급여 221만원까지 올라요</span>
+    <span class="p">새해부터 기초생활보장 급여의 자격선이 되는 기준 중위소득이 4인 가구 692만9885원으로 6.7% 올라요. 생계급여로 받을 수 있는 최대 금액도 4인 가구 기준 월 221만7563원이 돼요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 20</span><span class="new">NEW</span></span>
+  </span>
+</a><a class="card c-society" href="../article/marriage-support-100-20261219/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0357.jpg" alt="야간에 남성이 머리를 감싸고 앉아있는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">혼인지원금 100만원, 2027년 1월 1일 이후 혼인신고한 부부부터</span>
+    <span class="p">2027년 1월 1일 이후 혼인신고를 하는 부부에게 소득과 상관없이 100만원을 현금으로 줘요. 지급은 2027년 하반기에 시작한다고 성평등가족부가 밝혔어요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 19</span></span>
+  </span>
+</a><a class="card c-society" href="../article/first-pension-premium-support-20261218/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0105.jpg" alt="밤거리에서 여성이 걸어가는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">생애 첫 연금보험료 지원, 2009년생 1개월분을 국가가 내줘요</span>
+    <span class="p">만 18세가 되는 2009년생부터 국민연금 첫 보험료 1개월분을 국가가 대신 내줘요. 2027년 1월 1일 시행이고, 사전신청은 지난 10월 1일부터 받고 있어요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 18</span></span>
+  </span>
+</a><a class="card c-society" href="../article/crime-victim-support-budget-61-20261210/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0358.jpg" alt="병원에서 마스크를 쓴 간호사가 기기를 다루는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">범죄피해자 지원 예산 61억원 증액, 국선변호사·구조금은 어떻게</span>
+    <span class="p">법무부가 12월 10일 국회에서 확정된 2027년 범죄피해자 지원 예산이 올해보다 61억원 늘었다고 밝혔어요. 직접 지원 확대와 피해자 권리 강화에 쓰이지만 기금의 앞날은 빠듯해요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 10</span></span>
+  </span>
+</a><a class="card c-society" href="../article/child-rehab-hospital-66-20261209/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0715.jpg" alt="병원에서 의료진이 의료 기구를 정리하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">어린이재활의료기관 66곳으로 확대, 2027년 1월 수가는 어떻게 바뀌나</span>
+    <span class="p">보건복지부가 12월 9일 어린이재활의료기관을 전국 66곳으로 늘린다고 밝혔어요. 2027년 1월 1일부터는 소아 재활치료 수가도 달라져요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 09</span></span>
+  </span>
+</a><a class="card c-society" href="../article/regional-doctor-support-center-20261208/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0127.jpg" alt="병원 로비 안내데스크에서 여성이 서류를 보는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">지역의사제 지원센터 2027년 1월 출범, 490명 선발과 10년 복무</span>
+    <span class="p">지역의사제로 의대에 들어간 학생이 면허를 딴 뒤 어디서 일하고 누가 돕는지가 구체화되고 있어요. 보건복지부는 12월 8일 지역의사지원센터가 내년 1월에 출범한다고 알렸어요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 08</span></span>
+  </span>
+</a></div>
+      <div class="carousel c-feat" data-auto="7000">
+  <div class="viewport"><div class="track"><div class="slide"><a class="feature c-society" href="../article/parametric-release-iv-fluid-20261124/">
+  <span class="fimg"><img loading="lazy" src="../images/lib/0400.jpg" alt="태권도장에서 로봇 옆에 앉아 노트북을 보는 남성"></span>
+  <span class="ftext">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">매개변수기반 출하 뜻, 수액제 무균시험 대신 공정을 보는 제도</span>
+    <span class="p">식약처가 11월 24일 매개변수기반 출하 현장을 살펴보며 수액제 안정 공급 지원에 나섰어요. 제품마다 하던 무균시험을 공정 관리로 대체하는 제도예요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 24</span></span>
+    <span class="more dark">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="feature c-society" href="../article/developmental-disability-justice-support-20261123/">
+  <span class="fimg"><img loading="lazy" src="../images/lib/0362.jpg" alt="사무실에서 두 사람이 마주앉아 이야기하는 모습"></span>
+  <span class="ftext">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">발달장애인 형사·사법절차 지원, 혼자 조사받는 일 줄인다</span>
+    <span class="p">보건복지부와 경찰청이 11월 23일 발달장애인법 시행 11주년 워크숍을 열고, 수사 과정에서 곁에서 돕는 사람이 함께하도록 하는 방안을 논의했어요. 시행 시점은 아직 나오지 않았어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 23</span></span>
+    <span class="more dark">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="feature c-society" href="../article/social-survey-2026-family-20261121/">
+  <span class="fimg"><img loading="lazy" src="../images/lib/0110.jpg" alt="거실에서 여성이 스트레칭하는 모습"></span>
+  <span class="ftext">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">2026년 사회조사, 결혼 인식 55.0%에 가사 공평 분담 27.6%</span>
+    <span class="p">국가데이터처가 11월 18일 낸 2026년 사회조사에서 결혼을 해야 한다는 응답이 55.0%로 2년 전보다 2.5%포인트 올랐어요. 가사를 공평히 나눠야 한다는 생각과 실제 분담 사이에는 41.5%포인트의 벌어짐이 남아 있어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 21</span></span>
+    <span class="more dark">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="feature c-society" href="../article/national-exam-ai-cheating-measures-20261119/">
+  <span class="fimg"><img loading="lazy" src="../images/lib/0599.jpg" alt="교실에서 여성 교사가 책을 보는 모습"></span>
+  <span class="ftext">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">국가자격시험 AI 부정행위 대책, 응시제한 10년으로 늘어나나</span>
+    <span class="p">세무사 시험에서 AI를 쓴 부정행위가 불거지자 정부가 올해 치른 모든 국가자격시험을 전수조사하고 응시제한 연장을 추진해요. 시험장에서 무엇이 달라지고 부정행위가 확인되면 어떻게 되는지 정리했어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 19</span></span>
+    <span class="more dark">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="feature c-society" href="../article/measles-elimination-13th-year-20261117/">
+  <span class="fimg"><img loading="lazy" src="../images/lib/0105.jpg" alt="밤거리에서 여성이 걸어가는 모습"></span>
+  <span class="ftext">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">홍역 퇴치국 13년 연속 인증, 해외유입 86명에도 지위는 유지</span>
+    <span class="p">질병관리청이 11월 17일 우리나라가 WHO 홍역 퇴치국 지위를 13년 연속 유지했다고 밝혔어요. 평가 기간에 환자가 86명 나왔는데도 지위가 유지된 까닭과, 해외여행 앞둔 사람이 챙길 접종 기준을 정리해요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 17</span></span>
+    <span class="more dark">본문 읽기 ↗</span>
+  </span>
+</a></div></div></div>
+  <button class="cnav prev" aria-label="이전">‹</button>
+  <button class="cnav next" aria-label="다음">›</button>
+  <div class="dots"><button class="dot on" data-i="0" aria-label="1번째"></button><button class="dot" data-i="1" aria-label="2번째"></button><button class="dot" data-i="2" aria-label="3번째"></button><button class="dot" data-i="3" aria-label="4번째"></button><button class="dot" data-i="4" aria-label="5번째"></button></div>
+</div>
+      <div class="grid"><a class="card c-society" href="../article/household-finance-survey-2026-20261207/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0032.jpg" alt="복도를 걸어가는 여성"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">2026 가계금융복지조사, 평균 순자산 4억9799만원인데 중앙값은 절반</span>
+    <span class="p">국가데이터처가 12월 3일 낸 조사에서 가구당 평균 순자산은 4억9799만원이에요. 그런데 가구를 줄 세워 한가운데에 선 집은 그 절반 수준이에요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 07</span></span>
+  </span>
+</a><a class="card c-society" href="../article/youth-shelter-leaver-settlement-fund-20261206/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0365.jpg" alt="비 오는 거리를 걷는 남성의 뒷모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">자립정착금 전국 확대, 1월 1일부터 청소년복지시설 퇴소 청소년도</span>
+    <span class="p">청소년쉼터 같은 청소년복지시설을 나온 청소년이 받는 자립정착금이 내년 1월 1일부터 전국으로 넓어져요. 지금까지는 경기·부산·울산·제주에서만 줬어요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 06</span></span>
+  </span>
+</a><a class="card c-society" href="../article/newleap-fund-first-write-off-20261130/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0301.jpg" alt="매장에서 두 사람이 태블릿을 보며 대화하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">새도약기금 첫 상환능력 심사, 15만3000명 빚 2조3000억원 소각</span>
+    <span class="p">금융위원회가 11월 30일 새도약기금의 첫 상환능력 심사 결과를 알렸어요. 심사 대상 43만7000명 가운데 15만3000명의 장기연체채권 2조3000억원이 소각됐어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 30</span></span>
+  </span>
+</a><a class="card c-society" href="../article/public-service-worker-wage-survey-20261128/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0719.jpg" alt="야간 책상에서 남성이 머리를 감싸고 있는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">공무직 임금 실태조사, 23.2만 명 월 정액급여 316.8만원</span>
+    <span class="p">고용노동부가 11월 27일 공무직위원회 발전협의회 첫 대면회의에서 공공부문 공무직·기간제 임금 실태조사 결과를 내놨어요. 공무직은 월 정액급여 316.8만원, 기간제는 279.8만원으로 37만원 벌어졌어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 28</span></span>
+  </span>
+</a><a class="card mh c-society" href="../article/jeonse-fraud-planned-probe-20261126/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0350.jpg" alt="공장 앞에서 두 남성이 함께 서 있는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">전세사기 기획조사 결과, 의심 88건 적발에 22명 수사의뢰</span>
+    <span class="p">국토교통부가 11월 26일 '26년 전세사기 기획조사 결과를 냈어요. 조사 대상 2,083건에서 위법의심거래 1,457건이 나왔고, 그중 전세사기 의심 88건과 관련해 22명이 경찰에 수사의뢰됐어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 26</span></span>
+  </span>
+</a><a class="card mh c-society" href="../article/parametric-release-iv-fluid-20261124/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0400.jpg" alt="태권도장에서 로봇 옆에 앉아 노트북을 보는 남성"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">매개변수기반 출하 뜻, 수액제 무균시험 대신 공정을 보는 제도</span>
+    <span class="p">식약처가 11월 24일 매개변수기반 출하 현장을 살펴보며 수액제 안정 공급 지원에 나섰어요. 제품마다 하던 무균시험을 공정 관리로 대체하는 제도예요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 24</span></span>
+  </span>
+</a><a class="card mh c-society" href="../article/developmental-disability-justice-support-20261123/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0362.jpg" alt="사무실에서 두 사람이 마주앉아 이야기하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">발달장애인 형사·사법절차 지원, 혼자 조사받는 일 줄인다</span>
+    <span class="p">보건복지부와 경찰청이 11월 23일 발달장애인법 시행 11주년 워크숍을 열고, 수사 과정에서 곁에서 돕는 사람이 함께하도록 하는 방안을 논의했어요. 시행 시점은 아직 나오지 않았어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 23</span></span>
+  </span>
+</a><a class="card mh c-society" href="../article/social-survey-2026-family-20261121/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0110.jpg" alt="거실에서 여성이 스트레칭하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">2026년 사회조사, 결혼 인식 55.0%에 가사 공평 분담 27.6%</span>
+    <span class="p">국가데이터처가 11월 18일 낸 2026년 사회조사에서 결혼을 해야 한다는 응답이 55.0%로 2년 전보다 2.5%포인트 올랐어요. 가사를 공평히 나눠야 한다는 생각과 실제 분담 사이에는 41.5%포인트의 벌어짐이 남아 있어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 21</span></span>
+  </span>
+</a><a class="card mh c-society" href="../article/national-exam-ai-cheating-measures-20261119/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0599.jpg" alt="교실에서 여성 교사가 책을 보는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">국가자격시험 AI 부정행위 대책, 응시제한 10년으로 늘어나나</span>
+    <span class="p">세무사 시험에서 AI를 쓴 부정행위가 불거지자 정부가 올해 치른 모든 국가자격시험을 전수조사하고 응시제한 연장을 추진해요. 시험장에서 무엇이 달라지고 부정행위가 확인되면 어떻게 되는지 정리했어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 19</span></span>
+  </span>
+</a><a class="card mh c-society" href="../article/measles-elimination-13th-year-20261117/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0105.jpg" alt="밤거리에서 여성이 걸어가는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">홍역 퇴치국 13년 연속 인증, 해외유입 86명에도 지위는 유지</span>
+    <span class="p">질병관리청이 11월 17일 우리나라가 WHO 홍역 퇴치국 지위를 13년 연속 유지했다고 밝혔어요. 평가 기간에 환자가 86명 나왔는데도 지위가 유지된 까닭과, 해외여행 앞둔 사람이 챙길 접종 기준을 정리해요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 17</span></span>
+  </span>
+</a><a class="card mh c-society" href="../article/job-deliberation-30-citizens-20261115/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0540.jpg" alt="진료실에서 환자와 마주 앉아 기록하는 의사"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">일자리 공론화 30인 시민회의, 64개 방안이 시민제안서로 간다</span>
+    <span class="p">경제사회노동위원회의 일자리 공론화가 11월 14일 3단계인 30인 시민회의로 넘어갔어요. 100인 시민회의가 만든 64개 방안을 시민 34명이 시민제안서로 줄이는 자리예요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 15</span></span>
+  </span>
+</a><a class="card mh c-society" href="../article/youth-employment-oct-48months-20261114/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0365.jpg" alt="비 오는 거리를 걷는 남성의 뒷모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">10월 고용동향, 청년 취업자 19만6000명 줄어 48개월째 감소</span>
+    <span class="p">전체 취업자는 늘었다는데 청년만 계속 줄었다는 소식에 고개를 갸웃했다면, 숫자를 나이별로 쪼개 보면 이유가 보여요. 국가데이터처가 11월 11일 낸 10월 고용동향에서 청년 취업자는 48개월째 줄었어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 14</span></span>
+  </span>
+</a><a class="card mh c-society" href="../article/fake-33-contract-inspection-20261113/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0362.jpg" alt="사무실에서 두 사람이 마주앉아 이야기하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">가짜 3.3 계약 기획감독, 11월 16일부터 140곳 점검</span>
+    <span class="p">프리랜서로 계약했는데 출퇴근 시간과 업무를 사장이 정한다면 가짜 3.3 계약일 수 있어요. 고용노동부가 11월 16일부터 약 두 달간 의심 사업장 약 140곳을 점검해요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 13</span></span>
+  </span>
+</a><a class="card mh c-society" href="../article/winter-vulnerable-protection-plan-20261112/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0357.jpg" alt="야간에 남성이 머리를 감싸고 앉아있는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">겨울철 취약계층 보호대책, 위기가구 40만 명을 먼저 찾는다</span>
+    <span class="p">보건복지부가 11월 10일 국무회의에 「2026~2027년 겨울철 취약계층 보호대책」을 보고했어요. 지난겨울 한랭질환 사망자가 8명에서 14명으로 늘어난 것이 배경이에요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 12</span></span>
+  </span>
+</a><a class="card mh c-society" href="../article/basic-pension-livelihood-offset-20261111/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0265.jpg" alt="교실에서 교사가 학생에게 실험을 설명하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">기초연금 인상과 생계급여 차감, 저소득 노인 소득은 실제로 늘까</span>
+    <span class="p">기초연금이 올라도 생계급여가 같이 깎이면 손에 남는 돈은 그대로라는 얘기가 나와요. 정책브리핑이 11월 11일 이 지적과 정부 설명을 함께 다뤘어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 11</span></span>
+  </span>
+</a><a class="card mh c-society" href="../article/suicide-hotline-debt-counsel-link-20261110/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0078.jpg" alt="헬스장에서 남성이 운동기구를 점검하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">자살예방상담전화 109와 채무상담 1375 연계, 빚 상담까지 이어져요</span>
+    <span class="p">빚 때문에 109에 전화해도 채무 해결 방법을 안내받는 데서 끝나던 상담이 달라졌어요. 보건복지부와 신용회복위원회가 11월 10일 밝힌 대로 이제 109 상담 중에 신용회복위원회 1375 전용창구로 직접 이어져요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 10</span></span>
+  </span>
+</a><a class="card mh c-society" href="../article/reablement-pilot-home-centers-20261109/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0133.jpg" alt="병원 복도에서 의사가 클립보드를 들고 걷는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">장기요양 재택자립훈련, 11월 20일 공모 마감 뒤 12월 초 시작</span>
+    <span class="p">부모님이 장기요양 재가급여를 받는데 침대에서 일어나고 화장실 가는 일이 점점 힘들어지면, 가족은 방문 돌봄 말고 무엇이 있는지 묻게 돼요. 보건복지부가 11월 2일 재택의료센터가 집에서 최대 120일 동안 일상동작 훈련을 해 주는 시범사업의 참여기관 공모를 냈어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 09</span></span>
+  </span>
+</a><a class="card mh c-society" href="../article/hospice-annual-report-2025-20261108/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0009.jpg" alt="병원에서 의료진이 환자의 혈압을 재는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">사회</span></span>
+    <span class="h3">호스피스 이용 환자 2만6020명, 2025 연례보고서에서 늘어난 것</span>
+    <span class="p">부모님이 말기 진단을 받으면 가족은 통증과 마음을 돌봐 줄 곳이 있는지부터 찾게 돼요. 보건복지부가 11월 5일 낸 연례보고서 발표에서 2025년 호스피스 신규 이용 환자가 26,020명으로 늘었다고 밝혔어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 08</span></span>
+  </span>
+</a></div>
+      <button type="button" class="mmore" onclick="document.documentElement.classList.remove('mfold')">사회 해설 14편 더 보기 <span aria-hidden="true">↓</span></button>
+      <nav class="pager"><span class="on">1</span><a href="../society/page/2/">2</a><span class="gap">…</span><a href="../society/page/4/">4</a><a href="../society/page/2/" class="pv">다음 →</a></nav>
+    </div>
+  </div>
+  
+</main><script>
+(function(){
+  document.querySelectorAll('.carousel').forEach(function(c){
+    var track=c.querySelector('.track'), slides=c.querySelectorAll('.slide'),
+        dots=c.querySelectorAll('.dot'), i=0, n=slides.length, timer=null;
+    function go(k){
+      i=(k+n)%n;
+      track.style.transform='translateX('+(-i*100)+'%)';
+      dots.forEach(function(d,j){ d.classList.toggle('on', j===i); });
+    }
+    c.querySelector('.prev').addEventListener('click',function(e){e.preventDefault();go(i-1);rest();});
+    c.querySelector('.next').addEventListener('click',function(e){e.preventDefault();go(i+1);rest();});
+    dots.forEach(function(d){ d.addEventListener('click',function(e){e.preventDefault();go(+d.dataset.i);rest();}); });
+    function start(){ var ms=+c.dataset.auto||0; if(ms) timer=setInterval(function(){go(i+1);},ms); }
+    function rest(){ clearInterval(timer); start(); }
+    c.addEventListener('mouseenter',function(){clearInterval(timer);});
+    c.addEventListener('mouseleave',start);
+    var x0=null;
+    c.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+    c.addEventListener('touchend',function(e){
+      if(x0===null)return; var dx=e.changedTouches[0].clientX-x0;
+      if(Math.abs(dx)>40){ go(dx<0?i+1:i-1); rest(); } x0=null;
+    },{passive:true});
+    start();
+  });
+})();
+</script><script>
+(function(){
+  var KEY = 'yomojomo.saved';
+  function read(){
+    try { var v = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(v) ? v : []; }
+    catch(e){ return []; }
+  }
+  function write(list){
+    try { localStorage.setItem(KEY, JSON.stringify(list.slice(0, 500))); return true; }
+    catch(e){ return false; }
+  }
+  var ON  = "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M6 3.6h12v16.8l-6-4.2-6 4.2z\"/></svg>";
+  var OFF = "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 3.6h12v16.8l-6-4.2-6 4.2z\"/></svg>";
+
+  function paintCount(){
+    var n = read().length;
+    var els = document.querySelectorAll('[data-saved-count]');
+    Array.prototype.forEach.call(els, function(el){
+      el.textContent = n ? String(n) : '';
+      el.hidden = !n;
+    });
+  }
+  function paintBtn(btn){
+    var on = read().indexOf(btn.getAttribute('data-slug')) >= 0;
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.classList.toggle('on', on);
+    var sp = btn.querySelector('span');
+    if (sp) sp.textContent = on ? '저장됨' : '나중에 읽기';
+    var svg = btn.querySelector('svg');
+    if (svg) svg.outerHTML = on ? ON : OFF;
+  }
+
+  var btns = document.querySelectorAll('[data-act="save"]');
+  Array.prototype.forEach.call(btns, function(btn){
+    paintBtn(btn);
+    btn.addEventListener('click', function(){
+      var slug = btn.getAttribute('data-slug');
+      var list = read(), i = list.indexOf(slug);
+      if (i >= 0) list.splice(i, 1); else list.unshift(slug);
+      if (!write(list)) { alert('이 브라우저에서는 저장이 막혀 있어요.'); return; }
+      Array.prototype.forEach.call(document.querySelectorAll('[data-act="save"][data-slug="' + slug + '"]'), paintBtn);
+      paintCount();
+    });
+  });
+  paintCount();
+
+  // 담아둔 글 목록 화면
+  var box = document.getElementById('savedlist');
+  if (box && window.YOMO_ALL) {
+    var draw = function(){
+      var keep = read();
+      var by = {}; window.YOMO_ALL.forEach(function(a){ by[a.s] = a; });
+      var rows = keep.map(function(sl){ return by[sl]; }).filter(Boolean);
+      document.getElementById('savedempty').hidden = rows.length > 0;
+      document.getElementById('savedtools').hidden = rows.length === 0;
+      box.innerHTML = rows.map(function(a){
+        return '<li class="svi"><a href="../article/' + a.s + '/">'
+          + '<span class="svcat">' + a.c + '</span>'
+          + '<span class="svt">' + a.t + '</span>'
+          + '<span class="svd">' + (a.d || '밑바탕') + '</span></a>'
+          + '<button class="svx" type="button" data-drop="' + a.s + '" aria-label="목록에서 빼기">빼기</button></li>';
+      }).join('');
+    };
+    box.addEventListener('click', function(e){
+      var el = e.target.closest ? e.target.closest('[data-drop]') : null;
+      if (!el) return;
+      var list = read(), i = list.indexOf(el.getAttribute('data-drop'));
+      if (i >= 0) { list.splice(i, 1); write(list); draw(); paintCount(); }
+    });
+    var clr = document.getElementById('savedclear');
+    if (clr) clr.addEventListener('click', function(){
+      if (!confirm('저장한 글을 모두 지울까요?')) return;
+      write([]); draw(); paintCount();
+    });
+    draw();
+  }
+})();
+</script><script>
+(function(){
+  var list = document.querySelectorAll('.hd-date');
+  if (!list.length) return;
+  var n = new Date(Date.now() + 9 * 3600 * 1000);
+  var d = ['일','월','화','수','목','금','토'];
+  var s = n.getUTCFullYear() + '년 ' + (n.getUTCMonth() + 1) + '월 '
+    + n.getUTCDate() + '일 ' + d[n.getUTCDay()] + '요일';
+  // 날짜 칸이 둘이다. 넓은 화면은 메뉴 오른쪽, 좁은 화면은 로고 오른쪽. 둘 다 고친다.
+  Array.prototype.forEach.call(list, function(e){ e.textContent = s; });
+})();
+</script><button class="gotop" type="button" aria-label="맨 위로">
+  <svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16V5M5 10l5-5 5 5"/></svg>
+</button><script>
+(function(){
+  var b = document.querySelector('.gotop');
+  if (!b) return;
+  var tick = function(){
+    if (window.pageYOffset > 600) b.classList.add('on'); else b.classList.remove('on');
+  };
+  window.addEventListener('scroll', tick, { passive: true });
+  tick();
+  b.addEventListener('click', function(){
+    try { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+    catch (e) { window.scrollTo(0, 0); }   // 옛 브라우저
+  });
+})();
+</script><footer class="site-foot"><div class="wrap">
+  <div class="foot-top">
+    <div class="fcol brand">
+      <div class="flogo"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M16 3 28.5 10.2 16 17.4 3.5 10.2Z" fill="currentColor"/>
+  <path d="M3.5 10.2 16 17.4V29L3.5 21.8Z" fill="currentColor" opacity=".38"/>
+  <path d="M28.5 10.2 16 17.4V29l12.5-7.2Z" fill="var(--accent)"/>
+</svg><span class="name">요모조모</span><span class="dot">.</span></div>
+      <p class="fsub">오늘 뉴스, 요모조모 따져봅니다</p>
+      <p class="fsub2">시사 해설 · 밑바탕부터 차근차근</p>
+      <a class="fnav" href="https://www.youtube.com/@yomojomo_news" target="_blank" rel="noopener"><span>유튜브 1분 쇼츠</span><span class="fnav-go">↗</span></a>
+    </div>
+    <div class="fcol">
+      <h4>안내</h4>
+      <ul>
+        <li><a href="../about/">요모조모 소개</a></li>
+        <li><a href="../notes/">편집 노트</a></li>
+        <li><a href="../corrections/">정정 기록</a></li>
+        <li><a href="../terms/">이용약관</a></li>
+        <li><a href="../privacy/">개인정보 처리방침</a></li>
+        <li><a href="../sitemap.xml">사이트맵</a></li>
+      </ul>
+    </div>
+    <div class="fcol wide">
+      <h4>읽기 전에</h4>
+      <p class="fnote fj">요모조모는 언론사가 아닙니다. 글과 사진은 인공지능이 만들며, 날짜와 수치는 작성 시점의 것입니다. 중요한 판단 전에는 원 출처를 함께 확인해 주세요.</p>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 요모조모. 이해를 위한 한 걸음.</span>
+    <span class="fmail">문의 yomojomo.news@gmail.com</span>
+  </div>
+</div></footer>
+</body></html>

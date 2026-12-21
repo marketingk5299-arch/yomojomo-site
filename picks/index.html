@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이어 읽으면 좋은 해설 | 요모조모</title>
+<meta name="description" content="오늘 해설을 읽고 이어서 읽으면 좋은 지난 해설들입니다. 숫자 하나로는 안 보이던 흐름이 나란히 놓으면 보이는 글들을 모았습니다.">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:site_name" content="요모조모">
+<meta property="og:title" content="이어 읽으면 좋은 해설 | 요모조모">
+<meta property="og:description" content="오늘 해설을 읽고 이어서 읽으면 좋은 지난 해설들입니다. 숫자 하나로는 안 보이던 흐름이 나란히 놓으면 보이는 글들을 모았습니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yomojomo.kr/picks/">
+<meta property="og:image" content="https://yomojomo.kr/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="이어 읽으면 좋은 해설 | 요모조모">
+<meta name="twitter:description" content="오늘 해설을 읽고 이어서 읽으면 좋은 지난 해설들입니다. 숫자 하나로는 안 보이던 흐름이 나란히 놓으면 보이는 글들을 모았습니다.">
+<meta name="twitter:image" content="https://yomojomo.kr/og-default.jpg">
+<link rel="canonical" href="https://yomojomo.kr/picks/">
+
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="요모조모" href="https://yomojomo.kr/rss.xml">
+<meta name="naver-site-verification" content="a7f985461a40c8fa5ad31ad3ad4d30b965d0a402">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SEPS0W390M"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+// 관리실 열쇠가 든 브라우저(=운영자 본인)는 세지 않는다. 고치느라 오래 머문 시간이 숫자를 부풀린다.
+if (!(function () { try { return localStorage.getItem('yomo-gh'); } catch (e) { return null; } })()) {
+  gtag('config', 'G-SEPS0W390M', { anonymize_ip: true });
+}
+// 글 끝 배너를 누르면 따로 센다. 관리실 「배너 누름」이 이걸 읽는다.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a.bnr-item');
+  if (a) gtag('event', 'banner_click', { link_url: a.href, banner_slot: (a.parentNode.className || '').replace('bnr ', ''), transport_type: 'beacon' });
+});
+</script>
+
+<style>/* 글이 짧아 스크롤바가 없는 쪽(저장한 글 등)에서 화면이 옆으로 밀리지 않게, 스크롤바 자리를 늘 비워 둔다. */
+html{scrollbar-gutter:stable}
+</style>
+<style>/* 2026-09-30 이름 손질: 지표 띠 왼쪽 「오늘 시장」 이름표, 광고 배너 이름표, 저장한 글 안내 */
+.mkwrap{display:flex;align-items:center;gap:18px}
+.mkwrap .mkrow{flex:1;min-width:0}
+.mktag{flex:none;font-size:11.5px;font-weight:800;letter-spacing:.02em;color:#0f1319;background:#fff;padding:4px 8px;border-radius:5px;line-height:1}
+@media (max-width:760px){.mkband .wrap.mkwrap{position:relative;display:block}.mkwrap::before{content:'';position:absolute;left:0;top:0;bottom:0;width:96px;z-index:1;background:#0f1319;box-shadow:8px 0 10px -2px #0f1319}.mktag{position:absolute;left:16px;top:50%;transform:translateY(-50%);z-index:2}.mkwrap .mkrow{padding-left:108px}}
+.bnr-ad{display:block;margin:0 0 -6px;color:var(--muted);font-size:11.5px;font-weight:700;letter-spacing:.02em}
+.svhere{display:inline-block;margin-top:6px;font-size:.88em;color:var(--muted)}
+/* 2026-10-02 우리 것 안내 카드(절세BIZ)에 표식을 달아 광고 사이에서도 눈에 들어오게 */
+.bnr-house{display:flex;align-items:center;gap:18px}
+.bnr-house .bc-body{display:block;min-width:0;flex:1}
+.bc-mark{flex:none;width:64px;height:64px;border-radius:14px;background:#1f3a5f;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;letter-spacing:-.02em}
+.bc-mark b{font-size:19px;font-weight:800}
+.bc-mark i{font-style:normal;font-size:15px;font-weight:800;color:#ffcc33;margin-top:3px}
+.bnr-house.bnr-icon{border-left:4px solid #1f3a5f}
+.bnr-house.bnr-band{background:#1f3a5f;border-color:#1f3a5f;color:#fff;padding:22px 24px}
+.bnr-house.bnr-band .bc-mark{width:80px;height:80px;background:#fff;color:#1f3a5f;border-radius:16px}
+.bnr-house.bnr-band .bc-mark i{color:#c58a00}
+.bnr-house.bnr-band .bc-label{background:rgba(255,255,255,.14);color:#dbe4f0}
+.bnr-house.bnr-band .bc-title{color:#fff;font-size:19px}
+.bnr-house.bnr-band .bc-desc{color:#c9d4e3}
+.bnr-house.bnr-band .bc-go{display:inline-block;margin-top:10px;background:#ffcc33;color:#1f2a3b;border:0;border-radius:999px;padding:7px 14px;font-weight:800}
+.bnr-house.bnr-band:hover{background:#17304f}
+/* 'tint' — 흰 카드와 남색 띠의 중간. 옅은 남색 바탕에 남색 글자, 테두리 단추. 광고를 덮지 않으면서 묻히지도 않게. */
+.bnr-house.bnr-tint{background:#e9eff8;border-color:#c8d5e8;border-left:4px solid #1f3a5f;padding:20px 22px}
+.bnr-house.bnr-tint .bc-label{background:#d7e2f2;color:#1f3a5f}
+.bnr-house.bnr-tint .bc-title{color:#1f3a5f;font-size:18px}
+.bnr-house.bnr-tint .bc-desc{color:#3d4a5c}
+.bnr-house.bnr-tint .bc-go{display:inline-block;margin-top:10px;background:#fff;color:#1f3a5f;border:1.5px solid #1f3a5f;border-radius:999px;padding:6px 14px;font-weight:800}
+.bnr-house.bnr-tint:hover{background:#dfe8f5;border-color:#1f3a5f}
+.bnr-house.bnr-tint:hover .bc-go{background:#1f3a5f;color:#fff}
+/* 휴대폰: 광고보다 커지지 않게 한 줄짜리로 줄인다 (설명·이름표 빼고 표식 작게, 단추는 오른쪽 글자로) */
+@media (max-width:640px){
+  .bnr-house.bnr-tint{align-items:center;gap:12px;padding:12px 14px}
+  .bnr-house.bnr-tint .bc-mark{width:44px;height:44px;border-radius:10px}
+  .bnr-house.bnr-tint .bc-mark b{font-size:14px}.bnr-house.bnr-tint .bc-mark i{font-size:11px;margin-top:2px}
+  .bnr-house.bnr-tint .bc-label,.bnr-house.bnr-tint .bc-desc{display:none}
+  .bnr-house.bnr-tint .bc-body{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .bnr-house.bnr-tint .bc-title{font-size:15px;margin:0}
+  .bnr-house.bnr-tint .bc-go{margin:0;padding:5px 10px;font-size:12.5px;white-space:nowrap;flex:none}
+}
+/* 바닥글 「읽기 전에」 — 줄을 손으로 끊지 않고 양끝 맞춤. 줄 끝이 글 칸(기사 카드) 오른쪽 선에 붙는다. (2026-10-02)
+   네이버 블로그(로고 칸 아래 알약): 저장소 images/naver-logotype.svg(네이버 공식 브랜드 리소스, 손대지 않은 원본)가 있으면
+   「NAVER 블로그」로, 없으면 「네이버 블로그 ↗」 글자로. 네이버 가이드: 모양·색·비율을 바꾸지 않는다. */
+@media (min-width:1001px){.fnote.fj{text-align:justify;text-justify:inter-character}}
+.fnav{display:inline-flex;align-items:center;gap:7px;margin-top:16px;height:34px;padding:0 14px;border:1px solid rgba(255,255,255,.16);border-radius:999px;color:#c9d1db;font-size:13.5px;line-height:1;white-space:nowrap;text-decoration:none}
+.fnav > span{display:block;line-height:1}
+/* 넓은 화면: 로고 칸을 글 폭만큼만 잡고, 알약을 그 폭(=한 줄 소개 폭)으로 펴서 안의 글을 가운데에.
+   좁은 화면: 칸이 좁아 소개가 줄바꿈되므로 알약은 제 크기로, 화살표는 뺀다. */
+@media (min-width:1001px){
+  .site-foot .fcol.brand{width:max-content;max-width:100%}
+  .fcol.brand .fnav{display:flex;justify-content:center;width:100%;box-sizing:border-box}
+}
+.fnav:hover{border-color:rgba(255,255,255,.5);color:#fff}
+.fnv{display:block;width:57px;height:11px}
+.fnav-go{color:#8d97a3;font-size:13px}
+@media (max-width:640px){.fnav{height:32px;padding:0 12px;gap:6px;font-size:13px}.fnav > .fnav-go{display:none}}
+@media (max-width:640px){.bnr-house{gap:14px;align-items:flex-start}.bc-mark{width:52px;height:52px;border-radius:12px}.bc-mark b{font-size:16px}.bc-mark i{font-size:12.5px}.bnr-house.bnr-band .bc-mark{width:60px;height:60px}}
+</style>
+<style>/* 머리 메뉴에 「이어 읽기」가 하나 늘어서, 좁은 화면에서만 칸 사이를 조금 줄인다.
+   넓은 화면은 그대로다. 줄 수와 머리 높이는 늘기 전과 같게 맞췄다. */
+@media (min-width:761px) and (max-width:1180px){.nav a.nv-side{padding-left:10px;padding-right:10px}.nav a.nv-side + a.nv-side{margin-left:2px}}
+@media (min-width:761px) and (max-width:1080px){.nav a.nv-side{padding-left:7px;padding-right:7px;margin-left:12px}.nav a.nv-side + a.nv-side{margin-left:0}}
+/* 같이 읽기 고유색: 연두(사이트 대표색). 편집 노트 띠는 대신 노랑 막대를 쓴다(2026-09-29 맞바꿈). */
+:root{--pk:#8ed600;--pk-bg:#f3f8e8;--pk-chip:#edf6dc;--pk-line:#dcebc3;--pk-ink:#2f5500;--pk-on:#111418}
+.enote:not(.cnote){border-left-color:#ffcc1a}
+/* 밑바탕 고유색: 모래. (같이 읽기가 연두를 가져가면서 회청에서 바꿨다. 2026-09-29)
+   카드 모양은 style.css 에 있어서 여기서 덮어쓴다. */
+.card.basic{background:#f6f0e4;border-color:#e6d9c0}
+.card.basic .thumb{background:#ece0c8}
+.card.basic .p{color:#6b5a44}
+/* 휴대폰: 첫 줄 홈·담아둔 글·같이 읽기·밑바탕·용어 사전, 둘째 줄 분야 여섯.
+   첫 줄은 알약 모양. 같이 읽기는 연두, 밑바탕은 회청 바탕으로 홈 두 칸의 색과 맞춘다.
+   분야는 글자와 밑줄을 그 분야 색으로 칠한다. */
+@media (max-width:760px){
+  /* 윗줄 알약은 양 끝을 아랫줄 분야 탭 양 끝에 맞춘다(홈 왼쪽 = 경제 왼쪽, 용어 사전 오른쪽 = 환경 오른쪽). */
+  .nav{justify-content:space-between;column-gap:4px;row-gap:8px;padding-bottom:0}
+  .nav .nv-home{order:0}
+  .nav .nv-side{order:3}
+  .nav a.nv-saved{order:1}
+  .nav .nv-cats{order:5}
+  .nav a.nv-home,.nav a.nv-side{padding:6px 10px;border-radius:99px;background:#f1f3f6;border:0;font-size:14px;font-weight:700;color:var(--ink-2)}
+  .nav a.nv-picks{background:var(--pk-chip);color:var(--pk-ink)}
+  .nav a.nv-basics{background:#efe3c9;color:#5c4424}
+  .nav a.nv-home.on,.nav a.nv-side.on{background:var(--ink);color:#fff}
+  /* 분야는 폴더 탭. 회색 칸 머리에 분야 색 선, 들어와 있는 분야만 그 색으로 꽉 채운다.
+     탭 아래는 바로 지표 띠라서 서랍 손잡이처럼 붙는다. */
+  .nav .nv-cats{gap:0 3px;margin-top:4px;justify-content:space-between}
+  .nav .nv-cats > a.nv{flex:1 1 0;text-align:center;padding:8px 0 6px;border:0;border-radius:9px 9px 0 0;
+    background:#f4f6f9;color:var(--ink-2);font-weight:700;font-size:14px;box-shadow:inset 0 3px 0 var(--tone)}
+  .nav .nv-cats > a.nv::before,.nav .nv-cats > a.nv::after{display:none}
+  .nav .nv-cats > a.nv.on{background:var(--tone);color:#fff;box-shadow:none}
+}
+@media (max-width:413px){
+  .nav{column-gap:4px}
+  .nav a.nv-home,.nav a.nv-side{padding:6px 8px;font-size:13.5px}
+}
+@media (max-width:359px){
+  .nav a.nv-home,.nav a.nv-side{padding:5px 6px;font-size:12.5px}
+}
+@media (max-width:339px){
+  .nav{column-gap:3px}
+  .nav a.nv-home,.nav a.nv-side{padding:5px 5px;font-size:12px;letter-spacing:-.02em}
+}
+</style>
+<script>(function(){try{
+  var q = location.search.indexOf('edit=1') >= 0;
+  if (q) localStorage.setItem('yomo-edit','1');
+  if (!q && localStorage.getItem('yomo-edit') !== '1') return;
+  var s = document.createElement('script');
+  s.src = '../assets/edit.js'; s.defer = true;
+  document.head.appendChild(s);
+}catch(e){}})();</script>
+</head>
+<body><style>
+main.has-rail{position:relative}
+.trail{display:none}
+.tband{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 8px}
+.tr-sec{border-radius:16px;padding:18px 18px 14px}
+.tr-sec{display:flex;flex-direction:column}
+.tr-pick{background:var(--pk-bg);border:1px solid var(--pk-line)}
+.tr-basic{background:#f6f0e4;border:1px solid #e6d9c0}
+.tr-h{display:flex;align-items:center;gap:8px;font-size:16px;font-weight:800;margin:0;color:var(--ink);letter-spacing:-.02em}
+.tr-h::before{content:"";flex:none;width:5px;height:18px;border-radius:3px;background:var(--pk)}
+.tr-basic .tr-h::before{background:#5c4424}
+.tr-pick .tr-h i{background:var(--pk);color:var(--pk-on)}
+.tr-h i{flex:none;white-space:nowrap}
+.tr-h i{font-style:normal;font-size:11.5px;font-weight:800;color:#fff;background:#5c4424;border-radius:99px;padding:3px 9px;letter-spacing:0}
+.tr-d{margin:5px 0 12px 13px;font-size:12.5px;color:var(--muted)}
+.tr-basic .tr-d{color:#5a6472}
+.tr-list{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.tr-a{display:flex;gap:12px;align-items:flex-start;padding:9px 8px;margin:0 -8px;border-radius:12px;color:inherit;
+  transition:background .16s ease}
+.tr-pick .tr-a:hover{background:#fff}
+.tr-pick .tr-cat{background:#fff}
+.tr-basic .tr-a:hover{background:#fff}
+.tr-th{position:relative;flex:none;width:76px;height:76px;border-radius:10px;overflow:hidden;background:var(--tone-bg)}
+.tr-th img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.tr-a:hover .tr-th img{transform:scale(1.07)}
+.tr-n{position:absolute;left:0;top:0;min-width:24px;height:24px;display:grid;place-items:center;padding:0 6px;
+  font-size:13px;font-weight:800;color:var(--pk-on);background:var(--pk);border-bottom-right-radius:9px}
+.tr-tx{min-width:0;display:flex;flex-direction:column;align-items:flex-start}
+.tr-cat{font-size:11px;font-weight:800;color:var(--tone);background:var(--tone-bg);border-radius:5px;padding:2px 7px;margin-bottom:5px}
+.tr-basic .tr-cat{background:#fff}
+.tr-t{font-size:14.5px;font-weight:800;line-height:1.42;color:var(--ink);letter-spacing:-.01em;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tr-t span{background-image:linear-gradient(var(--tone),var(--tone));background-repeat:no-repeat;background-position:0 100%;background-size:0 2px;
+  transition:background-size .25s ease}
+.tr-a:hover .tr-t span{background-size:100% 2px}
+.tr-t span{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.tr-s{margin-top:6px;font-size:11.5px;font-weight:600;color:#44505e;background:#fff;border:1px solid #e6d9c0;border-radius:99px;padding:2px 9px}
+.tr-s em{font-style:normal;font-weight:800;color:var(--tone)}
+.tr-s{white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.tr-s em::before{content:"「"}.tr-s em::after{content:"」"}
+.tr-basic .tr-a:hover .tr-s{border-color:var(--tone)}
+.tr-why{margin:0;padding:10px 12px;border-radius:10px;background:#fff;border:1px solid var(--pk-line);font-size:13px;line-height:1.6;color:var(--ink-2)}
+.tr-why summary{cursor:pointer;font-weight:800;color:var(--pk-ink);font-size:12.5px;list-style:none}
+.tr-why summary::-webkit-details-marker{display:none}
+.tr-why summary::after{content:" ▾";font-size:11px}
+.tr-why[open] summary::after{content:" ▴"}
+.tr-why p{margin:6px 0 0}
+.tr-basic .tr-n{background:#5c4424;color:#fff}
+.tr-basic .tr-why{border-color:#e6d9c0}
+.tr-basic .tr-why summary{color:#5c4424}
+.tr-pick .tr-wl b{background:var(--pk);color:var(--pk-on)}
+.tr-pick .tr-wl small{color:var(--ink-2)}
+.tr-wl{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:8px}
+.tr-wl span{color:var(--muted);font-size:12.5px;line-height:1.55}
+.tr-wl li{display:flex;gap:7px;align-items:baseline}
+.tr-wl span{color:var(--ink-2)}
+.tr-wl small{display:block;margin-top:2px;font-size:12px;color:var(--muted)}
+.tr-wl small a{font-size:12px;font-weight:600;color:var(--ink-2)}
+.tr-wsrc{margin:6px 0 0;font-size:12.5px;color:var(--muted);line-height:1.6}
+.tr-wsrc a{color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-color:#c2c9d4;text-underline-offset:3px}
+.tr-wl b{flex:none;display:inline-grid;place-items:center;width:17px;height:17px;border-radius:5px;background:#5c4424;color:#fff;font-size:10.5px;font-weight:800;transform:translateY(-1px)}
+.tr-wl em{font-style:normal;font-weight:800;color:var(--tone,#1668c7)}
+.tr-wl a{display:inline;background:none;border:0;padding:0;color:var(--ink);font-size:13px;font-weight:700;text-decoration:underline;text-decoration-color:#c2c9d4;text-underline-offset:3px}
+.tr-wl a:hover{text-decoration-color:var(--ink)}
+.tr-wl .wl-rest{color:var(--muted);font-size:12.5px}
+.tr-more{display:flex;justify-content:center;align-items:center;gap:6px;padding:10px 12px;border-radius:10px;
+  font-size:13px;font-weight:800;color:#fff;background:#5c4424;transition:background .16s ease}
+.tr-more span{transition:transform .16s ease}
+.tr-more:hover{background:#3f2d16}
+.tr-pick .tr-more{background:var(--pk);color:var(--pk-on)}
+.tr-pick .tr-more:hover{filter:brightness(.92)}
+.tr-sec > .tr-list{margin-bottom:auto;padding-bottom:12px}
+.tr-sec > .tr-why{margin-bottom:12px}
+.tr-more:hover span{transform:translateX(3px)}
+/* 두 칸의 줄을 맞춘다. 제목·설명·1번·2번·3번·까닭·단추가 좌우로 같은 높이에 온다.
+   한쪽 글이 짧아도 빈 자리가 한 군데 몰리지 않고 줄마다 나뉜다. */
+@supports (grid-template-rows: subgrid) {
+  @media (min-width:761px) {
+    .tband{grid-template-rows:repeat(7,auto);row-gap:0}
+    .tband .tr-sec{display:grid;grid-row:1 / 8;grid-template-rows:subgrid;row-gap:0}
+    .tband .tr-h{grid-row:1}
+    .tband .tr-d{grid-row:2}
+    .tband .tr-list{grid-row:3 / 6;display:grid;grid-template-rows:subgrid;row-gap:0;margin:0;padding:0}
+    .tband .tr-list > li{display:flex;padding:2px 0}
+    .tband .tr-list > li > .tr-a{flex:1}
+    .tband .tr-why{grid-row:6;margin:10px 0 12px}
+    .tband .tr-more{grid-row:7}
+  }
+}
+@media (max-width:760px){
+  .tband{grid-template-columns:1fr;gap:12px;margin-top:20px}
+  .tr-sec{padding:16px 14px 12px}
+  .tr-th{width:68px;height:68px}
+}
+@media (min-width:1760px){
+  .tband{display:none}
+  .trail{display:block;position:absolute;top:0;bottom:0;left:calc(50% + 584px);width:288px}
+  .trail-in{position:sticky;top:180px;max-height:calc(100vh - 200px);overflow:auto;display:grid;gap:14px;scrollbar-width:thin}
+  .trail .tr-sec{padding:13px 14px 12px}
+  .trail .tr-d{display:none}
+  .trail .tr-h{margin-bottom:8px;font-size:14.5px;gap:6px;white-space:nowrap}
+  .trail .tr-h i{font-size:10.5px;padding:2px 7px}
+  .trail-in{gap:12px !important}
+  .trail .tr-list{gap:0}
+  .trail .tr-a{padding:5px 8px;gap:10px}
+  .trail .tr-th{width:54px;height:54px}
+  .trail .tr-cat{margin-bottom:3px}
+  .trail .tr-t{font-size:13.5px;line-height:1.4}
+  .trail .tr-s{margin-top:4px}
+  .trail .tr-more{padding:9px 12px}
+  .trail .tr-why{padding:8px 10px;font-size:12.5px}
+}
+</style><style>
+.pk-wrap{display:grid;gap:16px;margin:8px 0 10px}
+.pk-run{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px 12px}
+.pk-run.now{background:var(--pk-bg);border-color:var(--pk-line)}
+.pk-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pk-date{font-size:14px;font-weight:800;color:var(--ink);white-space:nowrap}
+.pk-date .eslot{display:inline;margin:0 0 0 6px;font-size:13px}
+.pk-now{font-size:11.5px;font-weight:800;color:var(--pk-on);background:var(--pk);border-radius:99px;padding:3px 9px}
+.pk-why{margin:8px 0 10px;font-size:14px;line-height:1.7;color:var(--ink-2)}
+.pk-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 14px}
+.pk-note{display:block;margin-top:5px;font-size:12.5px;line-height:1.55;color:var(--ink-2)}
+.pk-run .tr-a:hover{background:var(--soft)}
+.pk-run.now .tr-a:hover{background:#fff}
+.pk-run.now .tr-cat{background:#fff}
+@media (max-width:900px){ .pk-list{grid-template-columns:1fr} }
+@media (max-width:760px){ .pk-run{padding:16px 14px 10px} }
+</style><div class="topfix"><header class="site-head"><div class="wrap">
+  <div class="head-row">
+    <a href="../" class="logo"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M16 3 28.5 10.2 16 17.4 3.5 10.2Z" fill="currentColor"/>
+  <path d="M3.5 10.2 16 17.4V29L3.5 21.8Z" fill="currentColor" opacity=".38"/>
+  <path d="M28.5 10.2 16 17.4V29l12.5-7.2Z" fill="var(--accent)"/>
+</svg><span class="name">요모조모</span><span class="dot">.</span></a>
+    <span class="hd-date hd-when">2026년 12월 21일 월요일</span>
+    <div class="head-sub">오늘 뉴스, 요모조모 따져봅니다</div>
+    <form class="search" action="../search/" method="get" role="search">
+      <button class="sgo" type="submit" aria-label="찾기">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13.5 13.5 L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <input type="search" name="q" placeholder="해설 찾기" aria-label="해설 찾기">
+    </form>
+  </div>
+  <nav class="nav"><a href="../" class="nv nv-home">홈</a><a href="../picks/" class="nv nv-side nv-picks on">이어 읽기</a><a href="../basics/" class="nv nv-side nv-basics">밑바탕</a><a href="../words/" class="nv nv-side">용어 사전</a><a href="../saved/" class="nv nv-side nv-saved">저장한 글<b class="svcount" data-saved-count hidden></b></a><span class="nv-cats"><a href="../economy/" class="nv c-economy">경제</a><a href="../society/" class="nv c-society">사회</a><a href="../living/" class="nv c-living">생활</a><a href="../policy/" class="nv c-policy">정책</a><a href="../technology/" class="nv c-technology">기술</a><a href="../environment/" class="nv c-environment">환경</a></span>
+    <span class="nav-right"><span class="hd-date">2026년 12월 21일 월요일</span></span>
+  </nav>
+</div><div class="head-line"></div></header><a class="mkband" href="../market/"><div class="wrap mkwrap"><span class="mktag">오늘 시장</span><div class="mkrow"><span class="mkset"><span class="mk flat" data-k="usdkrw"><b>원/달러</b><i>1,345.1원</i><u>· 0.00%</u></span><span class="mk flat" data-k="kospi"><b>코스피</b><i>5,150.48</i><u>· 0.00%</u></span><span class="mk flat" data-k="wti"><b>유가</b><i>80.69달러</i><u>· 0.00%</u></span><span class="mk flat" data-k="gold"><b>금</b><i>3,677.9달러</i><u>· 0.00%</u></span></span><span class="mkset mkdup" aria-hidden="true"><span class="mk flat" data-k="usdkrw"><b>원/달러</b><i>1,345.1원</i><u>· 0.00%</u></span><span class="mk flat" data-k="kospi"><b>코스피</b><i>5,150.48</i><u>· 0.00%</u></span><span class="mk flat" data-k="wti"><b>유가</b><i>80.69달러</i><u>· 0.00%</u></span><span class="mk flat" data-k="gold"><b>금</b><i>3,677.9달러</i><u>· 0.00%</u></span></span><span class="mkat">2026-12-20 18:32 기준 · 흐름 보기 ↗</span></div></div></a></div><main class="wrap"><div class="art-head">
+    <h1>이어 읽으면 좋은 해설</h1>
+    <p class="lead">오늘 해설을 읽고 이어서 읽으면 좋은 지난 해설들입니다. 숫자 하나로는 안 보이던 흐름이 나란히 놓으면 보이는 글들을 모았습니다.</p>
+  </div>
+  <nav class="bjump"><a class="bj on" href="../picks/">전체</a><span class="bj-br" aria-hidden="true"></span><a class="bj c-economy" href="../picks/economy/">경제</a><a class="bj c-society" href="../picks/society/">사회</a><a class="bj c-living" href="../picks/living/">생활</a><a class="bj c-policy" href="../picks/policy/">정책</a><a class="bj c-technology" href="../picks/technology/">기술</a><a class="bj c-environment" href="../picks/environment/">환경</a></nav>
+  <div class="pk-wrap"><section class="pk-run now">
+    <div class="pk-top"><span class="pk-date">2026. 12. 20</span><b class="pk-now">지금 홈에 걸린 추천</b></div>
+    <p class="pk-why">해외직구 통관, 생계급여 차감, 폐배터리 규칙은 모두 기준이 어디에 걸리는지를 따지는 글이에요.</p>
+    <ol class="tr-list pk-list"><li><a class="tr-a c-living" href="../article/ecommerce-customs-platform-open-20261026/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0338.jpg" alt=""><b class="tr-n">1</b></span>
+      <span class="tr-tx"><span class="tr-cat">생활</span>
+        <span class="tr-t"><span>해외직구 통관 플랫폼 정식 개통, 일회용 인증번호로 달라지는 것</span></span><span class="pk-note">해외직구 통관 플랫폼 글은 오늘 국내대리인 글에서 다룬 해외 쇼핑몰 거래의 앞 단계인 통관을 보여줘요.</span></span></a></li><li><a class="tr-a c-society" href="../article/basic-pension-livelihood-offset-20261111/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0265.jpg" alt=""><b class="tr-n">2</b></span>
+      <span class="tr-tx"><span class="tr-cat">사회</span>
+        <span class="tr-t"><span>기초연금 인상과 생계급여 차감, 저소득 노인 소득은 실제로 늘까</span></span><span class="pk-note">기초연금이 오르면 생계급여가 깎이는 구조를 다룬 글은 오늘 기준 중위소득 인상이 실제 수령액에 닿는 길을 짚어줘요.</span></span></a></li><li><a class="tr-a c-environment" href="../article/ess-battery-recycling-rules-20261104/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0354.jpg" alt=""><b class="tr-n">3</b></span>
+      <span class="tr-tx"><span class="tr-cat">환경</span>
+        <span class="tr-t"><span>ESS 컨테이너 CCTV 의무 완화, 폐배터리 재활용 규제 12개 손질</span></span><span class="pk-note">ESS 폐배터리 재활용 규제 12개 손질 글은 오늘 재생원료 인증제가 얹히는 폐배터리 규칙의 바탕이에요.</span></span></a></li></ol>
+  </section>
+<section class="pk-run">
+    <div class="pk-top"><span class="pk-date">2026. 12. 19</span></div>
+    <p class="pk-why">세액공제 한도, 연금 첫 보험료, 정보보호 공시가 모두 2027년 1월 시행일을 기준으로 달라지는 제도예요.</p>
+    <ol class="tr-list pk-list"><li><a class="tr-a c-policy" href="../article/rent-tax-credit-1400-20261209/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0465.jpg" alt=""><b class="tr-n">1</b></span>
+      <span class="tr-tx"><span class="tr-cat">정책</span>
+        <span class="tr-t"><span>월세 세액공제 한도 1400만원으로, 내년부터 얼마 더 돌려받나</span></span><span class="pk-note">월세 세액공제 한도가 오르는 글은 혼인세액공제가 현금 지원으로 바뀌는 오늘 글과 같은 세액공제의 한계를 보여줘요.</span></span></a></li><li><a class="tr-a c-society" href="../article/first-pension-premium-support-20261218/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0105.jpg" alt=""><b class="tr-n">2</b></span>
+      <span class="tr-tx"><span class="tr-cat">사회</span>
+        <span class="tr-t"><span>생애 첫 연금보험료 지원, 2009년생 1개월분을 국가가 내줘요</span></span><span class="pk-note">2009년생의 첫 연금보험료를 국가가 내주는 글은 오늘 혼인지원금처럼 2027년 1월 1일을 경계로 대상이 갈려요.</span></span></a></li><li><a class="tr-a c-technology" href="../article/infosec-disclosure-all-listed-20261021/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0704.jpg" alt=""><b class="tr-n">3</b></span>
+      <span class="tr-tx"><span class="tr-cat">기술</span>
+        <span class="tr-t"><span>정보보호 공시 의무, 2027년 전체 상장사로 확대, 매출 기준 폐지</span></span><span class="pk-note">상장사 전체로 넓어지는 정보보호 공시 글은 오늘 CI 분리보관과 같은 보안 의무의 흐름 위에 있어요.</span></span></a></li></ol>
+  </section>
+<section class="pk-run">
+    <div class="pk-top"><span class="pk-date">2026. 12. 18</span></div>
+    <p class="pk-why">43만 대, 배출권, 연금 보험료율이라는 큰 숫자가 오늘 세 글의 작은 숫자 곁에 어떻게 놓이는지 모았어요.</p>
+    <ol class="tr-list pk-list"><li><a class="tr-a c-environment" href="../article/ev-subsidy-430k-budget-20261203/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0530.jpg" alt=""><b class="tr-n">1</b></span>
+      <span class="tr-tx"><span class="tr-cat">환경</span>
+        <span class="tr-t"><span>전기차 보조금 2027년 43만 대로 확대, 기후부 예산 25.2조 확정</span></span><span class="pk-note">보조금 43만 대가 어떻게 잡혔는지 알면 오늘 배터리 리스 2000대가 얼마나 작은 시험인지 가늠돼요.</span></span></a></li><li><a class="tr-a c-environment" href="../article/ccus-cdr-ets-offset-20261202/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0354.jpg" alt=""><b class="tr-n">2</b></span>
+      <span class="tr-tx"><span class="tr-cat">환경</span>
+        <span class="tr-t"><span>CCUS·CDR 감축실적 배출권거래제 활용, 신규 방법론 4종 등록</span></span><span class="pk-note">배출권거래제에서 감축 실적을 인정받는 길을 다룬 글이라 오늘 유상할당이 왜 올라가는지와 이어져요.</span></span></a></li><li><a class="tr-a c-policy" href="../article/national-pension-rate-10pct-2027-20261216/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0594.jpg" alt=""><b class="tr-n">3</b></span>
+      <span class="tr-tx"><span class="tr-cat">정책</span>
+        <span class="tr-t"><span>국민연금 보험료율 10%, 2027년 1월부터 월급에서 얼마 더 빠지나</span></span><span class="pk-note">내년 1월부터 오르는 국민연금 보험료율 글은 오늘 2009년생 첫 보험료 지원이 어떤 제도 위에 얹히는지 보여줘요.</span></span></a></li></ol>
+  </section>
+<section class="pk-run">
+    <div class="pk-top"><span class="pk-date">2026. 12. 17</span></div>
+    <p class="pk-why">전세 보증, 재활용 목표, 무인 자율주행 제도라는 오늘 세 글의 앞 장면을 모았어요.</p>
+    <ol class="tr-list pk-list"><li><a class="tr-a c-living" href="../article/jeonse-fraud-minimum-guarantee-start-20261112/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0612.jpg" alt=""><b class="tr-n">1</b></span>
+      <span class="tr-tx"><span class="tr-cat">생활</span>
+        <span class="tr-t"><span>전세사기 최소보장제 11월 13일 시행, 신청은 어디서 어떻게 하나</span></span><span class="pk-note">전세사기 최소보장제 시행 글은 전세대출 보증이 조여지는 오늘 글과 세입자 보호의 반대편 장면을 보여줘요.</span></span></a></li><li><a class="tr-a c-environment" href="../article/circular-economy-basic-plan-20261209/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0048.jpg" alt=""><b class="tr-n">2</b></span>
+      <span class="tr-tx"><span class="tr-cat">환경</span>
+        <span class="tr-t"><span>제1차 순환경제 기본계획 2027~2036, 페트병 재생원료 15%로</span></span><span class="pk-note">순환경제 기본계획의 재생원료 목표가 종이팩 분리배출이라는 오늘 글의 생활 속 실행 단계와 이어져요.</span></span></a></li><li><a class="tr-a c-technology" href="../article/driverless-commercialization-framework-20261208/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0493.jpg" alt=""><b class="tr-n">3</b></span>
+      <span class="tr-tx"><span class="tr-cat">기술</span>
+        <span class="tr-t"><span>무인 자율주행차 상용화 제도 정비, 성능인증제와 서비스 사업자 기준</span></span><span class="pk-note">무인 자율주행 제도 정비 글은 성능인증제와 서비스 사업자 기준이라는 오늘 광주 협약의 제도 바탕을 설명해줘요.</span></span></a></li></ol>
+  </section>
+<section class="pk-run">
+    <div class="pk-top"><span class="pk-date">2026. 12. 16</span></div>
+    <p class="pk-why">2027년 1월에 달라지는 월급, 지금 막 열린 국산 AI 창구, 산업 에너지 정책의 큰 계획이 오늘 세 글의 바탕이에요.</p>
+    <ol class="tr-list pk-list"><li><a class="tr-a c-policy" href="../article/minimum-wage-2027-10700-20261211/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0168.jpg" alt=""><b class="tr-n">1</b></span>
+      <span class="tr-tx"><span class="tr-cat">정책</span>
+        <span class="tr-t"><span>2027년 최저임금 시급 1만700원, 월급과 알바 일급은 얼마나 오르나</span></span><span class="pk-note">2027년 최저임금 1만700원이 나온 날의 글이라, 같은 1월에 시작되는 국민연금 보험료율 10%와 합쳐 새해 월급명세서를 그려줘요.</span></span></a></li><li><a class="tr-a c-technology" href="../article/everyone-ai-launch-ktx-booking-20261202/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0140.jpg" alt=""><b class="tr-n">2</b></span>
+      <span class="tr-tx"><span class="tr-cat">기술</span>
+        <span class="tr-t"><span>모두의 AI 12월 15일 출시, 말로 KTX 승차권 예매까지</span></span><span class="pk-note">12월 2일에 예고된 모두의 AI가 15일 실제로 열렸으니, KTX 예매 같은 기능이 어떻게 약속됐는지 오늘 글과 비교해 줘요.</span></span></a></li><li><a class="tr-a c-environment" href="../article/circular-economy-basic-plan-20261209/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0048.jpg" alt=""><b class="tr-n">3</b></span>
+      <span class="tr-tx"><span class="tr-cat">환경</span>
+        <span class="tr-t"><span>제1차 순환경제 기본계획 2027~2036, 페트병 재생원료 15%로</span></span><span class="pk-note">순환경제 기본계획의 2036년 목표가 에너지 효율 협약 KEEP처럼 산업 현장의 자발적 감축과 어떻게 이어지는지 보여줘요.</span></span></a></li></ol>
+  </section>
+<section class="pk-run">
+    <div class="pk-top"><span class="pk-date">2026. 12. 15</span></div>
+    <p class="pk-why">건강보험 2027년 개정, 통신사 안내 제도, 온실가스 감축 실적이 오늘 세 글의 숫자 배경이에요.</p>
+    <ol class="tr-list pk-list"><li><a class="tr-a c-living" href="../article/health-insurance-2027-freeze-implant-20261205/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0105.jpg" alt=""><b class="tr-n">1</b></span>
+      <span class="tr-tx"><span class="tr-cat">생활</span>
+        <span class="tr-t"><span>2027년 건강보험료율 7.19% 동결, 임플란트 지원은 1월부터</span></span><span class="pk-note">2027년 건강보험료율 동결과 임플란트 지원이 1월 시행이라, 같은 날 시작되는 외래진료 300회 기준과 함께 새해 건강보험을 그려줘요.</span></span></a></li><li><a class="tr-a c-living" href="../article/telecom-optimal-plan-notice-20260925/">
+      <span class="tr-th"><img loading="lazy" src="../images/telecom-optimal-plan-notice-20260925-hero.jpg" alt=""><b class="tr-n">2</b></span>
+      <span class="tr-tx"><span class="tr-cat">생활</span>
+        <span class="tr-t"><span>통신사가 먼저 '더 싼 요금제 있어요'라고 알려준다는데, 정말 문자가 올까?</span></span><span class="pk-note">최적요금제 안내가 어떻게 시작됐는지 보여줘서 12월 1일 정책 다섯 가지 중 통신비 쪽이 이어져요.</span></span></a></li><li><a class="tr-a c-environment" href="../article/btr-2nd-emissions-18-9-20261212/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0420.jpg" alt=""><b class="tr-n">3</b></span>
+      <span class="tr-tx"><span class="tr-cat">환경</span>
+        <span class="tr-t"><span>제2차 격년투명성보고서, 온실가스 2018년 대비 18.9% 감축의 뜻</span></span><span class="pk-note">2024년까지 18.9% 줄였다는 실적이 오늘 계획의 2040년 목표 69~80%와 어떻게 이어지는지 출발점이 돼요.</span></span></a></li></ol>
+  </section>
+<section class="pk-run">
+    <div class="pk-top"><span class="pk-date">2026. 12. 14</span></div>
+    <p class="pk-why">퇴직금 구조, 연금 투자 위험 표시, 정부 AI 서비스 출시가 오늘 글의 배경이에요.</p>
+    <ol class="tr-list pk-list"><li><a class="tr-a c-society" href="../article/severance-pay-pension/">
+      <span class="tr-th"><img loading="lazy" src="../images/severance-pay-pension-hero.jpg" alt=""><b class="tr-n">1</b></span>
+      <span class="tr-tx"><span class="tr-cat">사회</span>
+        <span class="tr-t"><span>퇴직금과 퇴직연금은 같은 돈일까, 다른 돈일까?</span></span><span class="pk-note">퇴직금과 퇴직연금이 어떻게 다른지 풀어서 푸른씨앗이 어디에 끼어드는지 이해하게 해줘요.</span></span></a></li><li><a class="tr-a c-economy" href="../article/retirement-pension-limit-100-risk-grade-20261027/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0226.jpg" alt=""><b class="tr-n">2</b></span>
+      <span class="tr-tx"><span class="tr-cat">경제</span>
+        <span class="tr-t"><span>퇴직연금 투자한도 100% 표시, 원리금 보장이 아니라는 금감원 안내</span></span><span class="pk-note">퇴직연금 투자한도 100% 표시가 원리금 보장이 아니라는 안내라서 푸른씨앗 수익률을 읽을 때 같이 봐요.</span></span></a></li><li><a class="tr-a c-technology" href="../article/everyone-ai-launch-ktx-booking-20261202/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0140.jpg" alt=""><b class="tr-n">3</b></span>
+      <span class="tr-tx"><span class="tr-cat">기술</span>
+        <span class="tr-t"><span>모두의 AI 12월 15일 출시, 말로 KTX 승차권 예매까지</span></span><span class="pk-note">모두의 AI가 12월에 나오는 이야기라 이 서비스가 쓸 학습 데이터가 어디서 오는지 이어져요.</span></span></a></li></ol>
+  </section>
+<section class="pk-run">
+    <div class="pk-top"><span class="pk-date">2026. 12. 13</span></div>
+    <p class="pk-why">가입 문턱, 예산 총액, 녹조 대응이 모두 제도가 정한 기준과 첫해의 성적표로 이어져 있어서 함께 보면 오늘 글의 배경이 잡혀요.</p>
+    <ol class="tr-list pk-list"><li><a class="tr-a c-policy" href="../article/employment-insurance-fraud-report-period-20261109/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0273.jpg" alt=""><b class="tr-n">1</b></span>
+      <span class="tr-tx"><span class="tr-cat">정책</span>
+        <span class="tr-t"><span>고용보험 부정수급 집중신고기간, 12월 31일까지 자진신고하면 추가징수 면제</span></span><span class="pk-note">고용보험 부정수급 신고 기간을 다룬 글이라 오늘 가입 기준이 바뀌고 나면 보험을 어떻게 받고 지키는지 이어져요.</span></span></a></li><li><a class="tr-a c-technology" href="../article/rd-activity-survey-2025-139tril-20261129/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0691.jpg" alt=""><b class="tr-n">2</b></span>
+      <span class="tr-tx"><span class="tr-cat">기술</span>
+        <span class="tr-t"><span>연구개발활동조사 2025년, R&amp;D 139조원에 GDP 대비 5.2%</span></span><span class="pk-note">연구개발활동조사에서 나라 전체 R&amp;D가 139조원이라는 숫자를 다뤄서 오늘 정부 예산 39조4000억원이 그 가운데 어느 몫인지 가늠하게 해줘요.</span></span></a></li><li><a class="tr-a c-environment" href="../article/algae-season-management-scorecard-20260927/">
+      <span class="tr-th"><img loading="lazy" src="../images/algae-season-management-scorecard-20260927-hero.jpg" alt=""><b class="tr-n">3</b></span>
+      <span class="tr-tx"><span class="tr-cat">환경</span>
+        <span class="tr-t"><span>녹조를 계절 재난처럼 관리한다더니, 첫 여름 성적표는 어땠을까?</span></span><span class="pk-note">녹조계절관리제 첫 여름의 성적표를 다룬 글이라 내년 예산이 겨냥하는 문제가 올해 어떻게 나타났는지 보여줘요.</span></span></a></li></ol>
+  </section>
+<section class="pk-run">
+    <div class="pk-top"><span class="pk-date">2026. 12. 12</span></div>
+    <p class="pk-why">신청 기한, 유출 뒤의 조치, 감축 목표라는 오늘 세 글이 기대는 앞선 약속과 절차를 이어서 볼 수 있어요.</p>
+    <ol class="tr-list pk-list"><li><a class="tr-a c-economy" href="../article/eitc-late-application-20261102/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0685.jpg" alt=""><b class="tr-n">1</b></span>
+      <span class="tr-tx"><span class="tr-cat">경제</span>
+        <span class="tr-t"><span>근로·자녀장려금 기한 후 신청, 12월 1일 넘기면 올해 몫은 사라져요</span></span><span class="pk-note">근로·자녀장려금 기한 후 신청 규칙을 담은 글이라 오늘 확대되는 기준을 놓쳤을 때 어떻게 되는지 이어져요.</span></span></a></li><li><a class="tr-a c-policy" href="../article/pipc-breach-investigation-deadline-20261005/">
+      <span class="tr-th"><img loading="lazy" src="../images/pipc-breach-investigation-deadline-20261005-hero.jpg" alt=""><b class="tr-n">2</b></span>
+      <span class="tr-tx"><span class="tr-cat">정책</span>
+        <span class="tr-t"><span>개인정보위가 유출 사건 처리 기한을 12개월·6개월·3개월로 나눴다는데, 지금은 얼마나 걸리고 있을까?</span></span><span class="pk-note">개인정보 유출 처리 기한을 다룬 글이라 알뜰폰 사업자의 점검 뒤에 어떤 처분 절차가 따르는지 보여줘요.</span></span></a></li><li><a class="tr-a c-environment" href="../article/climate-adaptation-act-ndc-20260926/">
+      <span class="tr-th"><img loading="lazy" src="../images/climate-adaptation-act-ndc-20260926-hero.jpg" alt=""><b class="tr-n">3</b></span>
+      <span class="tr-tx"><span class="tr-cat">환경</span>
+        <span class="tr-t"><span>온실가스 감축 목표를 2035년까지 53~61%로 올렸다는데, 왜 산업계도 환경단체도 반대할까?</span></span><span class="pk-note">2035년 감축 목표 53~61%를 다룬 글이라 오늘 보고서의 2018년 기준 숫자가 어느 목표로 이어지는지 알 수 있어요.</span></span></a></li></ol>
+  </section>
+<section class="pk-run">
+    <div class="pk-top"><span class="pk-date">2026. 12. 11</span></div>
+    <p class="pk-why">월급 계산, 전기 설비, 통신 요금이라는 오늘 세 글의 앞선 이야기를 이어서 볼 수 있어요.</p>
+    <ol class="tr-list pk-list"><li><a class="tr-a c-policy" href="../article/minimum-wage-inclusion-range/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0178.jpg" alt=""><b class="tr-n">1</b></span>
+      <span class="tr-tx"><span class="tr-cat">정책</span>
+        <span class="tr-t"><span>최저임금 산입범위 기준, 수당 중 최저임금에 들어가는 것</span></span><span class="pk-note">최저임금에 어떤 수당이 들어가는지 설명한 글이라 오늘 223만6300원 기준에 내 월급명세서를 맞춰볼 때 이어져요.</span></span></a></li><li><a class="tr-a c-environment" href="../article/honam-grid-connection-release-20260929/">
+      <span class="tr-th"><img loading="lazy" src="../images/honam-grid-connection-release-20260929-hero.jpg" alt=""><b class="tr-n">2</b></span>
+      <span class="tr-tx"><span class="tr-cat">환경</span>
+        <span class="tr-t"><span>호남에는 2034년까지 태양광을 못 붙인다더니, 10월 1일부터는 왜 접속을 풀까?</span></span><span class="pk-note">호남 태양광 접속을 푼 글이라 오늘 계약시장 전환 전에 전력망 입구가 어떻게 열렸는지 보여줘요.</span></span></a></li><li><a class="tr-a c-technology" href="../article/optimal-plan-annual-notice-20261205/">
+      <span class="tr-th"><img loading="lazy" src="../images/lib/0596.jpg" alt=""><b class="tr-n">3</b></span>
+      <span class="tr-tx"><span class="tr-cat">기술</span>
+        <span class="tr-t"><span>최적요금제 고지 12월 3일 시행, 첫 문자 뒤로는 1년마다 와요</span></span><span class="pk-note">최적요금제 문자가 오는 주기를 다룬 글이라 오늘 유지기간 종료 알림이 그 앞단에 붙는 순서를 알 수 있어요.</span></span></a></li></ol>
+  </section></div>
+  <nav class="pager"><span class="on">1</span><a href="../picks/page/2/">2</a><span class="gap">…</span><a href="../picks/page/15/">15</a><a href="../picks/page/2/" class="pv">다음 →</a></nav>
+</main><script>
+(function(){
+  var KEY = 'yomojomo.saved';
+  function read(){
+    try { var v = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(v) ? v : []; }
+    catch(e){ return []; }
+  }
+  function write(list){
+    try { localStorage.setItem(KEY, JSON.stringify(list.slice(0, 500))); return true; }
+    catch(e){ return false; }
+  }
+  var ON  = "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M6 3.6h12v16.8l-6-4.2-6 4.2z\"/></svg>";
+  var OFF = "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 3.6h12v16.8l-6-4.2-6 4.2z\"/></svg>";
+
+  function paintCount(){
+    var n = read().length;
+    var els = document.querySelectorAll('[data-saved-count]');
+    Array.prototype.forEach.call(els, function(el){
+      el.textContent = n ? String(n) : '';
+      el.hidden = !n;
+    });
+  }
+  function paintBtn(btn){
+    var on = read().indexOf(btn.getAttribute('data-slug')) >= 0;
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.classList.toggle('on', on);
+    var sp = btn.querySelector('span');
+    if (sp) sp.textContent = on ? '저장됨' : '나중에 읽기';
+    var svg = btn.querySelector('svg');
+    if (svg) svg.outerHTML = on ? ON : OFF;
+  }
+
+  var btns = document.querySelectorAll('[data-act="save"]');
+  Array.prototype.forEach.call(btns, function(btn){
+    paintBtn(btn);
+    btn.addEventListener('click', function(){
+      var slug = btn.getAttribute('data-slug');
+      var list = read(), i = list.indexOf(slug);
+      if (i >= 0) list.splice(i, 1); else list.unshift(slug);
+      if (!write(list)) { alert('이 브라우저에서는 저장이 막혀 있어요.'); return; }
+      Array.prototype.forEach.call(document.querySelectorAll('[data-act="save"][data-slug="' + slug + '"]'), paintBtn);
+      paintCount();
+    });
+  });
+  paintCount();
+
+  // 담아둔 글 목록 화면
+  var box = document.getElementById('savedlist');
+  if (box && window.YOMO_ALL) {
+    var draw = function(){
+      var keep = read();
+      var by = {}; window.YOMO_ALL.forEach(function(a){ by[a.s] = a; });
+      var rows = keep.map(function(sl){ return by[sl]; }).filter(Boolean);
+      document.getElementById('savedempty').hidden = rows.length > 0;
+      document.getElementById('savedtools').hidden = rows.length === 0;
+      box.innerHTML = rows.map(function(a){
+        return '<li class="svi"><a href="../article/' + a.s + '/">'
+          + '<span class="svcat">' + a.c + '</span>'
+          + '<span class="svt">' + a.t + '</span>'
+          + '<span class="svd">' + (a.d || '밑바탕') + '</span></a>'
+          + '<button class="svx" type="button" data-drop="' + a.s + '" aria-label="목록에서 빼기">빼기</button></li>';
+      }).join('');
+    };
+    box.addEventListener('click', function(e){
+      var el = e.target.closest ? e.target.closest('[data-drop]') : null;
+      if (!el) return;
+      var list = read(), i = list.indexOf(el.getAttribute('data-drop'));
+      if (i >= 0) { list.splice(i, 1); write(list); draw(); paintCount(); }
+    });
+    var clr = document.getElementById('savedclear');
+    if (clr) clr.addEventListener('click', function(){
+      if (!confirm('저장한 글을 모두 지울까요?')) return;
+      write([]); draw(); paintCount();
+    });
+    draw();
+  }
+})();
+</script><script>
+(function(){
+  var list = document.querySelectorAll('.hd-date');
+  if (!list.length) return;
+  var n = new Date(Date.now() + 9 * 3600 * 1000);
+  var d = ['일','월','화','수','목','금','토'];
+  var s = n.getUTCFullYear() + '년 ' + (n.getUTCMonth() + 1) + '월 '
+    + n.getUTCDate() + '일 ' + d[n.getUTCDay()] + '요일';
+  // 날짜 칸이 둘이다. 넓은 화면은 메뉴 오른쪽, 좁은 화면은 로고 오른쪽. 둘 다 고친다.
+  Array.prototype.forEach.call(list, function(e){ e.textContent = s; });
+})();
+</script><button class="gotop" type="button" aria-label="맨 위로">
+  <svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16V5M5 10l5-5 5 5"/></svg>
+</button><script>
+(function(){
+  var b = document.querySelector('.gotop');
+  if (!b) return;
+  var tick = function(){
+    if (window.pageYOffset > 600) b.classList.add('on'); else b.classList.remove('on');
+  };
+  window.addEventListener('scroll', tick, { passive: true });
+  tick();
+  b.addEventListener('click', function(){
+    try { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+    catch (e) { window.scrollTo(0, 0); }   // 옛 브라우저
+  });
+})();
+</script><footer class="site-foot"><div class="wrap">
+  <div class="foot-top">
+    <div class="fcol brand">
+      <div class="flogo"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M16 3 28.5 10.2 16 17.4 3.5 10.2Z" fill="currentColor"/>
+  <path d="M3.5 10.2 16 17.4V29L3.5 21.8Z" fill="currentColor" opacity=".38"/>
+  <path d="M28.5 10.2 16 17.4V29l12.5-7.2Z" fill="var(--accent)"/>
+</svg><span class="name">요모조모</span><span class="dot">.</span></div>
+      <p class="fsub">오늘 뉴스, 요모조모 따져봅니다</p>
+      <p class="fsub2">시사 해설 · 밑바탕부터 차근차근</p>
+      <a class="fnav" href="https://www.youtube.com/@yomojomo_news" target="_blank" rel="noopener"><span>유튜브 1분 쇼츠</span><span class="fnav-go">↗</span></a>
+    </div>
+    <div class="fcol">
+      <h4>안내</h4>
+      <ul>
+        <li><a href="../about/">요모조모 소개</a></li>
+        <li><a href="../notes/">편집 노트</a></li>
+        <li><a href="../corrections/">정정 기록</a></li>
+        <li><a href="../terms/">이용약관</a></li>
+        <li><a href="../privacy/">개인정보 처리방침</a></li>
+        <li><a href="../sitemap.xml">사이트맵</a></li>
+      </ul>
+    </div>
+    <div class="fcol wide">
+      <h4>읽기 전에</h4>
+      <p class="fnote fj">요모조모는 언론사가 아닙니다. 글과 사진은 인공지능이 만들며, 날짜와 수치는 작성 시점의 것입니다. 중요한 판단 전에는 원 출처를 함께 확인해 주세요.</p>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 요모조모. 이해를 위한 한 걸음.</span>
+    <span class="fmail">문의 yomojomo.news@gmail.com</span>
+  </div>
+</div></footer>
+</body></html>

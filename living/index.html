@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>생활 해설 | 요모조모</title>
+<meta name="description" content="생활 분야 뉴스 해설">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:site_name" content="요모조모">
+<meta property="og:title" content="생활 해설 | 요모조모">
+<meta property="og:description" content="생활 분야 뉴스 해설">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yomojomo.kr/living/">
+<meta property="og:image" content="https://yomojomo.kr/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="생활 해설 | 요모조모">
+<meta name="twitter:description" content="생활 분야 뉴스 해설">
+<meta name="twitter:image" content="https://yomojomo.kr/og-default.jpg">
+<link rel="canonical" href="https://yomojomo.kr/living/">
+
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="요모조모" href="https://yomojomo.kr/rss.xml">
+<meta name="naver-site-verification" content="a7f985461a40c8fa5ad31ad3ad4d30b965d0a402">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SEPS0W390M"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+// 관리실 열쇠가 든 브라우저(=운영자 본인)는 세지 않는다. 고치느라 오래 머문 시간이 숫자를 부풀린다.
+if (!(function () { try { return localStorage.getItem('yomo-gh'); } catch (e) { return null; } })()) {
+  gtag('config', 'G-SEPS0W390M', { anonymize_ip: true });
+}
+// 글 끝 배너를 누르면 따로 센다. 관리실 「배너 누름」이 이걸 읽는다.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a.bnr-item');
+  if (a) gtag('event', 'banner_click', { link_url: a.href, banner_slot: (a.parentNode.className || '').replace('bnr ', ''), transport_type: 'beacon' });
+});
+</script>
+
+<style>/* 글이 짧아 스크롤바가 없는 쪽(저장한 글 등)에서 화면이 옆으로 밀리지 않게, 스크롤바 자리를 늘 비워 둔다. */
+html{scrollbar-gutter:stable}
+</style>
+<style>/* 2026-09-30 이름 손질: 지표 띠 왼쪽 「오늘 시장」 이름표, 광고 배너 이름표, 저장한 글 안내 */
+.mkwrap{display:flex;align-items:center;gap:18px}
+.mkwrap .mkrow{flex:1;min-width:0}
+.mktag{flex:none;font-size:11.5px;font-weight:800;letter-spacing:.02em;color:#0f1319;background:#fff;padding:4px 8px;border-radius:5px;line-height:1}
+@media (max-width:760px){.mkband .wrap.mkwrap{position:relative;display:block}.mkwrap::before{content:'';position:absolute;left:0;top:0;bottom:0;width:96px;z-index:1;background:#0f1319;box-shadow:8px 0 10px -2px #0f1319}.mktag{position:absolute;left:16px;top:50%;transform:translateY(-50%);z-index:2}.mkwrap .mkrow{padding-left:108px}}
+.bnr-ad{display:block;margin:0 0 -6px;color:var(--muted);font-size:11.5px;font-weight:700;letter-spacing:.02em}
+.svhere{display:inline-block;margin-top:6px;font-size:.88em;color:var(--muted)}
+/* 2026-10-02 우리 것 안내 카드(절세BIZ)에 표식을 달아 광고 사이에서도 눈에 들어오게 */
+.bnr-house{display:flex;align-items:center;gap:18px}
+.bnr-house .bc-body{display:block;min-width:0;flex:1}
+.bc-mark{flex:none;width:64px;height:64px;border-radius:14px;background:#1f3a5f;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;letter-spacing:-.02em}
+.bc-mark b{font-size:19px;font-weight:800}
+.bc-mark i{font-style:normal;font-size:15px;font-weight:800;color:#ffcc33;margin-top:3px}
+.bnr-house.bnr-icon{border-left:4px solid #1f3a5f}
+.bnr-house.bnr-band{background:#1f3a5f;border-color:#1f3a5f;color:#fff;padding:22px 24px}
+.bnr-house.bnr-band .bc-mark{width:80px;height:80px;background:#fff;color:#1f3a5f;border-radius:16px}
+.bnr-house.bnr-band .bc-mark i{color:#c58a00}
+.bnr-house.bnr-band .bc-label{background:rgba(255,255,255,.14);color:#dbe4f0}
+.bnr-house.bnr-band .bc-title{color:#fff;font-size:19px}
+.bnr-house.bnr-band .bc-desc{color:#c9d4e3}
+.bnr-house.bnr-band .bc-go{display:inline-block;margin-top:10px;background:#ffcc33;color:#1f2a3b;border:0;border-radius:999px;padding:7px 14px;font-weight:800}
+.bnr-house.bnr-band:hover{background:#17304f}
+/* 'tint' — 흰 카드와 남색 띠의 중간. 옅은 남색 바탕에 남색 글자, 테두리 단추. 광고를 덮지 않으면서 묻히지도 않게. */
+.bnr-house.bnr-tint{background:#e9eff8;border-color:#c8d5e8;border-left:4px solid #1f3a5f;padding:20px 22px}
+.bnr-house.bnr-tint .bc-label{background:#d7e2f2;color:#1f3a5f}
+.bnr-house.bnr-tint .bc-title{color:#1f3a5f;font-size:18px}
+.bnr-house.bnr-tint .bc-desc{color:#3d4a5c}
+.bnr-house.bnr-tint .bc-go{display:inline-block;margin-top:10px;background:#fff;color:#1f3a5f;border:1.5px solid #1f3a5f;border-radius:999px;padding:6px 14px;font-weight:800}
+.bnr-house.bnr-tint:hover{background:#dfe8f5;border-color:#1f3a5f}
+.bnr-house.bnr-tint:hover .bc-go{background:#1f3a5f;color:#fff}
+/* 휴대폰: 광고보다 커지지 않게 한 줄짜리로 줄인다 (설명·이름표 빼고 표식 작게, 단추는 오른쪽 글자로) */
+@media (max-width:640px){
+  .bnr-house.bnr-tint{align-items:center;gap:12px;padding:12px 14px}
+  .bnr-house.bnr-tint .bc-mark{width:44px;height:44px;border-radius:10px}
+  .bnr-house.bnr-tint .bc-mark b{font-size:14px}.bnr-house.bnr-tint .bc-mark i{font-size:11px;margin-top:2px}
+  .bnr-house.bnr-tint .bc-label,.bnr-house.bnr-tint .bc-desc{display:none}
+  .bnr-house.bnr-tint .bc-body{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .bnr-house.bnr-tint .bc-title{font-size:15px;margin:0}
+  .bnr-house.bnr-tint .bc-go{margin:0;padding:5px 10px;font-size:12.5px;white-space:nowrap;flex:none}
+}
+/* 바닥글 「읽기 전에」 — 줄을 손으로 끊지 않고 양끝 맞춤. 줄 끝이 글 칸(기사 카드) 오른쪽 선에 붙는다. (2026-10-02)
+   네이버 블로그(로고 칸 아래 알약): 저장소 images/naver-logotype.svg(네이버 공식 브랜드 리소스, 손대지 않은 원본)가 있으면
+   「NAVER 블로그」로, 없으면 「네이버 블로그 ↗」 글자로. 네이버 가이드: 모양·색·비율을 바꾸지 않는다. */
+@media (min-width:1001px){.fnote.fj{text-align:justify;text-justify:inter-character}}
+.fnav{display:inline-flex;align-items:center;gap:7px;margin-top:16px;height:34px;padding:0 14px;border:1px solid rgba(255,255,255,.16);border-radius:999px;color:#c9d1db;font-size:13.5px;line-height:1;white-space:nowrap;text-decoration:none}
+.fnav > span{display:block;line-height:1}
+/* 넓은 화면: 로고 칸을 글 폭만큼만 잡고, 알약을 그 폭(=한 줄 소개 폭)으로 펴서 안의 글을 가운데에.
+   좁은 화면: 칸이 좁아 소개가 줄바꿈되므로 알약은 제 크기로, 화살표는 뺀다. */
+@media (min-width:1001px){
+  .site-foot .fcol.brand{width:max-content;max-width:100%}
+  .fcol.brand .fnav{display:flex;justify-content:center;width:100%;box-sizing:border-box}
+}
+.fnav:hover{border-color:rgba(255,255,255,.5);color:#fff}
+.fnv{display:block;width:57px;height:11px}
+.fnav-go{color:#8d97a3;font-size:13px}
+@media (max-width:640px){.fnav{height:32px;padding:0 12px;gap:6px;font-size:13px}.fnav > .fnav-go{display:none}}
+@media (max-width:640px){.bnr-house{gap:14px;align-items:flex-start}.bc-mark{width:52px;height:52px;border-radius:12px}.bc-mark b{font-size:16px}.bc-mark i{font-size:12.5px}.bnr-house.bnr-band .bc-mark{width:60px;height:60px}}
+</style>
+<style>/* 머리 메뉴에 「이어 읽기」가 하나 늘어서, 좁은 화면에서만 칸 사이를 조금 줄인다.
+   넓은 화면은 그대로다. 줄 수와 머리 높이는 늘기 전과 같게 맞췄다. */
+@media (min-width:761px) and (max-width:1180px){.nav a.nv-side{padding-left:10px;padding-right:10px}.nav a.nv-side + a.nv-side{margin-left:2px}}
+@media (min-width:761px) and (max-width:1080px){.nav a.nv-side{padding-left:7px;padding-right:7px;margin-left:12px}.nav a.nv-side + a.nv-side{margin-left:0}}
+/* 같이 읽기 고유색: 연두(사이트 대표색). 편집 노트 띠는 대신 노랑 막대를 쓴다(2026-09-29 맞바꿈). */
+:root{--pk:#8ed600;--pk-bg:#f3f8e8;--pk-chip:#edf6dc;--pk-line:#dcebc3;--pk-ink:#2f5500;--pk-on:#111418}
+.enote:not(.cnote){border-left-color:#ffcc1a}
+/* 밑바탕 고유색: 모래. (같이 읽기가 연두를 가져가면서 회청에서 바꿨다. 2026-09-29)
+   카드 모양은 style.css 에 있어서 여기서 덮어쓴다. */
+.card.basic{background:#f6f0e4;border-color:#e6d9c0}
+.card.basic .thumb{background:#ece0c8}
+.card.basic .p{color:#6b5a44}
+/* 휴대폰: 첫 줄 홈·담아둔 글·같이 읽기·밑바탕·용어 사전, 둘째 줄 분야 여섯.
+   첫 줄은 알약 모양. 같이 읽기는 연두, 밑바탕은 회청 바탕으로 홈 두 칸의 색과 맞춘다.
+   분야는 글자와 밑줄을 그 분야 색으로 칠한다. */
+@media (max-width:760px){
+  /* 윗줄 알약은 양 끝을 아랫줄 분야 탭 양 끝에 맞춘다(홈 왼쪽 = 경제 왼쪽, 용어 사전 오른쪽 = 환경 오른쪽). */
+  .nav{justify-content:space-between;column-gap:4px;row-gap:8px;padding-bottom:0}
+  .nav .nv-home{order:0}
+  .nav .nv-side{order:3}
+  .nav a.nv-saved{order:1}
+  .nav .nv-cats{order:5}
+  .nav a.nv-home,.nav a.nv-side{padding:6px 10px;border-radius:99px;background:#f1f3f6;border:0;font-size:14px;font-weight:700;color:var(--ink-2)}
+  .nav a.nv-picks{background:var(--pk-chip);color:var(--pk-ink)}
+  .nav a.nv-basics{background:#efe3c9;color:#5c4424}
+  .nav a.nv-home.on,.nav a.nv-side.on{background:var(--ink);color:#fff}
+  /* 분야는 폴더 탭. 회색 칸 머리에 분야 색 선, 들어와 있는 분야만 그 색으로 꽉 채운다.
+     탭 아래는 바로 지표 띠라서 서랍 손잡이처럼 붙는다. */
+  .nav .nv-cats{gap:0 3px;margin-top:4px;justify-content:space-between}
+  .nav .nv-cats > a.nv{flex:1 1 0;text-align:center;padding:8px 0 6px;border:0;border-radius:9px 9px 0 0;
+    background:#f4f6f9;color:var(--ink-2);font-weight:700;font-size:14px;box-shadow:inset 0 3px 0 var(--tone)}
+  .nav .nv-cats > a.nv::before,.nav .nv-cats > a.nv::after{display:none}
+  .nav .nv-cats > a.nv.on{background:var(--tone);color:#fff;box-shadow:none}
+}
+@media (max-width:413px){
+  .nav{column-gap:4px}
+  .nav a.nv-home,.nav a.nv-side{padding:6px 8px;font-size:13.5px}
+}
+@media (max-width:359px){
+  .nav a.nv-home,.nav a.nv-side{padding:5px 6px;font-size:12.5px}
+}
+@media (max-width:339px){
+  .nav{column-gap:3px}
+  .nav a.nv-home,.nav a.nv-side{padding:5px 5px;font-size:12px;letter-spacing:-.02em}
+}
+</style>
+<script>(function(){try{
+  var q = location.search.indexOf('edit=1') >= 0;
+  if (q) localStorage.setItem('yomo-edit','1');
+  if (!q && localStorage.getItem('yomo-edit') !== '1') return;
+  var s = document.createElement('script');
+  s.src = '../assets/edit.js'; s.defer = true;
+  document.head.appendChild(s);
+}catch(e){}})();</script>
+</head>
+<body><div class="topfix"><header class="site-head"><div class="wrap">
+  <div class="head-row">
+    <a href="../" class="logo"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M16 3 28.5 10.2 16 17.4 3.5 10.2Z" fill="currentColor"/>
+  <path d="M3.5 10.2 16 17.4V29L3.5 21.8Z" fill="currentColor" opacity=".38"/>
+  <path d="M28.5 10.2 16 17.4V29l12.5-7.2Z" fill="var(--accent)"/>
+</svg><span class="name">요모조모</span><span class="dot">.</span></a>
+    <span class="hd-date hd-when">2026년 12월 21일 월요일</span>
+    <div class="head-sub">오늘 뉴스, 요모조모 따져봅니다</div>
+    <form class="search" action="../search/" method="get" role="search">
+      <button class="sgo" type="submit" aria-label="찾기">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13.5 13.5 L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <input type="search" name="q" placeholder="해설 찾기" aria-label="해설 찾기">
+    </form>
+  </div>
+  <nav class="nav"><a href="../" class="nv nv-home">홈</a><a href="../picks/" class="nv nv-side nv-picks">이어 읽기</a><a href="../basics/" class="nv nv-side nv-basics">밑바탕</a><a href="../words/" class="nv nv-side">용어 사전</a><a href="../saved/" class="nv nv-side nv-saved">저장한 글<b class="svcount" data-saved-count hidden></b></a><span class="nv-cats"><a href="../economy/" class="nv c-economy">경제</a><a href="../society/" class="nv c-society">사회</a><a href="../living/" class="nv c-living on">생활</a><a href="../policy/" class="nv c-policy">정책</a><a href="../technology/" class="nv c-technology">기술</a><a href="../environment/" class="nv c-environment">환경</a></span>
+    <span class="nav-right"><span class="hd-date">2026년 12월 21일 월요일</span></span>
+  </nav>
+</div><div class="head-line"></div></header><a class="mkband" href="../market/"><div class="wrap mkwrap"><span class="mktag">오늘 시장</span><div class="mkrow"><span class="mkset"><span class="mk flat" data-k="usdkrw"><b>원/달러</b><i>1,345.1원</i><u>· 0.00%</u></span><span class="mk flat" data-k="kospi"><b>코스피</b><i>5,150.48</i><u>· 0.00%</u></span><span class="mk flat" data-k="wti"><b>유가</b><i>80.69달러</i><u>· 0.00%</u></span><span class="mk flat" data-k="gold"><b>금</b><i>3,677.9달러</i><u>· 0.00%</u></span></span><span class="mkset mkdup" aria-hidden="true"><span class="mk flat" data-k="usdkrw"><b>원/달러</b><i>1,345.1원</i><u>· 0.00%</u></span><span class="mk flat" data-k="kospi"><b>코스피</b><i>5,150.48</i><u>· 0.00%</u></span><span class="mk flat" data-k="wti"><b>유가</b><i>80.69달러</i><u>· 0.00%</u></span><span class="mk flat" data-k="gold"><b>금</b><i>3,677.9달러</i><u>· 0.00%</u></span></span><span class="mkat">2026-12-20 18:32 기준 · 흐름 보기 ↗</span></div></div></a></div><main>
+  
+  <div class="wrap">
+    
+    
+    <div class="tagline"><span class="lead-label">오늘의 머리 해설</span></div>
+    <div class="carousel c-hero" data-auto="7000">
+  <div class="viewport"><div class="track"><div class="slide"><a class="hero c-living" href="../article/health-insurance-2027-freeze-implant-20261205/">
+  <img src="../images/lib/0105.jpg" alt="밤거리에서 여성이 걸어가는 모습">
+  <span class="shade"></span>
+  <span class="inner">
+    <span class="chips hchips"><span class="badge">생활 뉴스의 요모조모</span></span>
+    <span class="h1">2027년 건강보험료율 7.19% 동결, 임플란트 지원은 1월부터</span>
+    <span class="p">보건복지부가 2027년 건강보험료율을 올해와 같은 7.19%로 정했어요. 보험료는 그대로인데 치아가 없는 어르신의 임플란트와 소아 충치 치료 지원은 넓어져요.</span>
+    <span class="meta-row light"><span class="date">2026. 12. 05</span></span>
+    <span class="more">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="hero c-living" href="../article/cold-illness-er-surveillance-20261201/">
+  <img src="../images/lib/0268.jpg" alt="카페에서 앞치마 두른 사람이 영수증을 정리하는 모습">
+  <span class="shade"></span>
+  <span class="inner">
+    <span class="chips hchips"><span class="badge">생활 뉴스의 요모조모</span></span>
+    <span class="h1">한랭질환 응급실감시체계, 12월 1일 시작 지난겨울 환자 364명</span>
+    <span class="p">부모님이 새벽에 밖에 나가시는 집이라면 올겨울 추위가 마음에 걸려요. 질병관리청이 12월 1일부터 2월 28일까지 한랭질환 응급실감시체계를 운영하고, 지난겨울 환자는 364명이었어요.</span>
+    <span class="meta-row light"><span class="date">2026. 12. 01</span></span>
+    <span class="more">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="hero c-living" href="../article/rice-final-output-3508-20261115/">
+  <img src="../images/lib/0078.jpg" alt="헬스장에서 남성이 운동기구를 점검하는 모습">
+  <span class="shade"></span>
+  <span class="inner">
+    <span class="chips hchips"><span class="badge">생활 뉴스의 요모조모</span></span>
+    <span class="h1">쌀 최종 생산량 350만8천 톤, 예상보다 1만 톤 줄어든 뒤 쌀값은</span>
+    <span class="p">국가데이터처가 11월 13일 낸 2026년 쌀 생산량조사에서 올해 쌀은 350만8천 톤으로 확정됐어요. 10월 예상치보다 1만 톤 적지만, 산지 쌀값은 1년 전과 비슷한 흐름이에요.</span>
+    <span class="meta-row light"><span class="date">2026. 11. 15</span></span>
+    <span class="more">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="hero c-living" href="../article/oil-price-cap-12th-freeze-20261114/">
+  <img src="../images/lib/0190.jpg" alt="빨래방에서 남성이 서류를 보며 서 있는 모습">
+  <span class="shade"></span>
+  <span class="inner">
+    <span class="chips hchips"><span class="badge">생활 뉴스의 요모조모</span></span>
+    <span class="h1">석유 최고가격 12차도 동결, 휘발유 1784원이 다섯 번째 그대로</span>
+    <span class="p">국제유가가 내렸는데 주유소 기름값은 왜 그대로일까 싶었다면, 정부가 정한 위쪽 한계선이 움직이지 않았기 때문이에요. 산업통상부는 11월 13일 12차 최고가격을 11차와 같은 값으로 묶었다고 밝혔어요.</span>
+    <span class="meta-row light"><span class="date">2026. 11. 14</span></span>
+    <span class="more">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="hero c-living" href="../article/card-point-local-currency-20261113/">
+  <img src="../images/lib/0105.jpg" alt="밤거리에서 여성이 걸어가는 모습">
+  <span class="shade"></span>
+  <span class="inner">
+    <span class="chips hchips"><span class="badge">생활 뉴스의 요모조모</span></span>
+    <span class="h1">카드포인트 지역화폐 전환, 2027년 5월부터 잔액 2조1000억원 대상</span>
+    <span class="p">카드 앱에 쓰지 않은 포인트가 몇천 원씩 남아 있다면 곧 지역화폐로 바꿔 써요. 국무조정실이 11월 13일 국가정책조정회의에 전환 추진방안을 보고했어요.</span>
+    <span class="meta-row light"><span class="date">2026. 11. 13</span></span>
+    <span class="more">본문 읽기 ↗</span>
+  </span>
+</a></div></div></div>
+  <button class="cnav prev" aria-label="이전">‹</button>
+  <button class="cnav next" aria-label="다음">›</button>
+  <div class="dots"><button class="dot on" data-i="0" aria-label="1번째"></button><button class="dot" data-i="1" aria-label="2번째"></button><button class="dot" data-i="2" aria-label="3번째"></button><button class="dot" data-i="3" aria-label="4번째"></button><button class="dot" data-i="4" aria-label="5번째"></button></div>
+</div>
+    
+  </div>
+  
+  <div class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title">생활 해설</h2>
+      </div>
+      <style>
+.mmore{display:none}
+@media (max-width:760px){
+  html.mfold .card.mh{display:none}
+  html.mfold .mmore{display:flex;justify-content:center;align-items:center;gap:6px;width:100%;margin:18px 0 6px;padding:14px 16px;
+    border:1px solid var(--line);border-radius:12px;background:#fff;font:inherit;font-size:15px;font-weight:800;color:var(--ink);cursor:pointer}
+  html.mfold .mmore:active{background:var(--soft)}
+}
+</style><script>document.documentElement.classList.add('mfold');</script>
+      <div class="grid"><a class="card c-living" href="../article/health-insurance-2027-freeze-implant-20261205/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0105.jpg" alt="밤거리에서 여성이 걸어가는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">2027년 건강보험료율 7.19% 동결, 임플란트 지원은 1월부터</span>
+    <span class="p">보건복지부가 2027년 건강보험료율을 올해와 같은 7.19%로 정했어요. 보험료는 그대로인데 치아가 없는 어르신의 임플란트와 소아 충치 치료 지원은 넓어져요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 05</span></span>
+  </span>
+</a><a class="card c-living" href="../article/cold-illness-er-surveillance-20261201/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0268.jpg" alt="카페에서 앞치마 두른 사람이 영수증을 정리하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">한랭질환 응급실감시체계, 12월 1일 시작 지난겨울 환자 364명</span>
+    <span class="p">부모님이 새벽에 밖에 나가시는 집이라면 올겨울 추위가 마음에 걸려요. 질병관리청이 12월 1일부터 2월 28일까지 한랭질환 응급실감시체계를 운영하고, 지난겨울 환자는 364명이었어요.</span>
+    <span class="meta-row"><span class="date">2026. 12. 01</span></span>
+  </span>
+</a><a class="card c-living" href="../article/rice-final-output-3508-20261115/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0078.jpg" alt="헬스장에서 남성이 운동기구를 점검하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">쌀 최종 생산량 350만8천 톤, 예상보다 1만 톤 줄어든 뒤 쌀값은</span>
+    <span class="p">국가데이터처가 11월 13일 낸 2026년 쌀 생산량조사에서 올해 쌀은 350만8천 톤으로 확정됐어요. 10월 예상치보다 1만 톤 적지만, 산지 쌀값은 1년 전과 비슷한 흐름이에요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 15</span></span>
+  </span>
+</a><a class="card c-living" href="../article/oil-price-cap-12th-freeze-20261114/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0190.jpg" alt="빨래방에서 남성이 서류를 보며 서 있는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">석유 최고가격 12차도 동결, 휘발유 1784원이 다섯 번째 그대로</span>
+    <span class="p">국제유가가 내렸는데 주유소 기름값은 왜 그대로일까 싶었다면, 정부가 정한 위쪽 한계선이 움직이지 않았기 때문이에요. 산업통상부는 11월 13일 12차 최고가격을 11차와 같은 값으로 묶었다고 밝혔어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 14</span></span>
+  </span>
+</a><a class="card c-living" href="../article/card-point-local-currency-20261113/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0105.jpg" alt="밤거리에서 여성이 걸어가는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">카드포인트 지역화폐 전환, 2027년 5월부터 잔액 2조1000억원 대상</span>
+    <span class="p">카드 앱에 쓰지 않은 포인트가 몇천 원씩 남아 있다면 곧 지역화폐로 바꿔 써요. 국무조정실이 11월 13일 국가정책조정회의에 전환 추진방안을 보고했어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 13</span></span>
+  </span>
+</a><a class="card c-living" href="../article/jeonse-fraud-minimum-guarantee-start-20261112/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0612.jpg" alt="저녁 시간 식당 내부의 냉장 진열대와 테이블 전경"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">전세사기 최소보장제 11월 13일 시행, 신청은 어디서 어떻게 하나</span>
+    <span class="p">국토교통부가 11월 9일, 전세사기 피해자의 최소보장제를 13일부터 시행한다고 알렸어요. 온라인 사전 신청은 이미 10일부터 한국토지주택공사(LH)에서 받고 있어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 12</span></span>
+  </span>
+</a></div>
+      <div class="carousel c-feat" data-auto="7000">
+  <div class="viewport"><div class="track"><div class="slide"><a class="feature c-living" href="../article/jeonwolse-trust-first-recruit-20261106/">
+  <span class="fimg"><img loading="lazy" src="../images/lib/0364.jpg" alt="햇빛이 드는 사무실 복도와 서류 봉투의 모습"></span>
+  <span class="ftext">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">전월세 안심신탁 첫 모집 시작, 집주인 연 4.35%와 세입자 조건</span>
+    <span class="p">국토교통부와 주택도시보증공사(HUG)가 11월 4일 전월세 안심신탁의 첫 임대인 모집 공고를 냈어요. 집주인 약정수익률은 연 세전 4.35%이고, 입주는 2027년 1월부터 순차로 시작해요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 06</span></span>
+    <span class="more dark">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="feature c-living" href="../article/delivery-fee-cap-15pct-20261105/">
+  <span class="fimg"><img loading="lazy" src="../images/lib/0472.jpg" alt="상점가 거리를 걸어가는 여성"></span>
+  <span class="ftext">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">배달앱 수수료 15% 상한제, 배달비까지 넣으면 생기는 일</span>
+    <span class="p">국회에 배달앱 수수료를 15%로 묶는 법안이 올라와 있고, 배달비를 그 안에 넣느냐를 두고 논쟁이 이어지고 있어요. 2만원 주문에 배달비 3300원이면 배달비만으로 이미 16.5%예요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 05</span></span>
+    <span class="more dark">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="feature c-living" href="../article/cpi-october-oil-processed-food-20261104/">
+  <span class="fimg"><img loading="lazy" src="../images/lib/0666.jpg" alt="세탁소에서 남성이 영수증을 확인하는 모습"></span>
+  <span class="ftext">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">10월 소비자물가 2.8%, 석유류 14.9%가 끌어올렸다</span>
+    <span class="p">국가데이터처가 11월 3일 10월 소비자물가동향을 내놨어요. 전체는 2.8%로 두 달째 내려왔지만, 기름값과 가공식품은 올랐고 채소는 내렸어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 04</span></span>
+    <span class="more dark">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="feature c-living" href="../article/liquor-dui-warning-label-20261102/">
+  <span class="fimg"><img loading="lazy" src="../images/lib/0612.jpg" alt="저녁 시간 식당 내부의 냉장 진열대와 테이블 전경"></span>
+  <span class="ftext">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">주류 음주운전 경고그림 11월 9일 시행, 술병과 광고에서 달라지는 것</span>
+    <span class="p">11월 9일부터 주류 용기와 광고에 음주운전 금지 경고 문구와 그림이 더해지고 글자도 커져요. 이미 나온 병은 2027년 5월 8일까지 팔 수 있어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 02</span></span>
+    <span class="more dark">본문 읽기 ↗</span>
+  </span>
+</a></div><div class="slide"><a class="feature c-living" href="../article/rare-drugs-insurance-nov-20261101/">
+  <span class="fimg"><img loading="lazy" src="../images/lib/0603.jpg" alt="옷가게 진열대와 상자들이 있는 전경"></span>
+  <span class="ftext">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">희귀·난치 치료제 5종 건강보험 적용, 11월 1일부터 약값은</span>
+    <span class="p">보건복지부는 10월 29일 크리스비타주사액 등 희귀·난치 질환 치료제 5종에 11월 1일부터 건강보험을 적용한다고 밝혔어요. 지금까지는 환자가 약값을 전액 냈어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 01</span></span>
+    <span class="more dark">본문 읽기 ↗</span>
+  </span>
+</a></div></div></div>
+  <button class="cnav prev" aria-label="이전">‹</button>
+  <button class="cnav next" aria-label="다음">›</button>
+  <div class="dots"><button class="dot on" data-i="0" aria-label="1번째"></button><button class="dot" data-i="1" aria-label="2번째"></button><button class="dot" data-i="2" aria-label="3번째"></button><button class="dot" data-i="3" aria-label="4번째"></button><button class="dot" data-i="4" aria-label="5번째"></button></div>
+</div>
+      <div class="grid"><a class="card c-living" href="../article/cabbage-price-drop-shipment-halt-20261111/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0682.jpg" alt="재래시장에서 할머니가 클립보드를 확인하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">배추값 42% 하락, 김장철 출하정지와 수매비축이 나온 까닭</span>
+    <span class="p">김장 배추가 싸졌다니 반갑지만, 너무 싸면 농가가 버티기 어려워요. 농림축산식품부가 11월 11일 배추 도매가격이 1년 전보다 42% 내렸다며 출하정지와 추가 수매비축을 내놨어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 11</span></span>
+  </span>
+</a><a class="card c-living" href="../article/energy-voucher-find-service-20261110/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0515.jpg" alt="저녁 무렵 가게 앞에서 칠판 메뉴를 보는 두 사람"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">에너지바우처 지원 끊긴 2만5000가구, 상담원이 찾아 재신청 돕는다</span>
+    <span class="p">이사를 하거나 식구가 바뀌면 에너지바우처가 조용히 끊기는데, 끊긴 줄 모르고 겨울을 맞는 집이 있어요. 기후에너지환경부가 11월 10일 내놓은 겨울철 대책에서 지원이 중단된 약 2만5000가구를 상담원이 먼저 찾아 재신청을 돕기로 했어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 10</span></span>
+  </span>
+</a><a class="card c-living" href="../article/counterfeit-online-monitoring-phase2-20261109/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0297.jpg" alt="옷가게 진열대와 정리된 상품들의 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">온라인 위조상품 합동 단속, 11월부터 의류·신발과 해외직구 성수기로</span>
+    <span class="p">해외직구 성수기에 브랜드 의류나 신발을 정가보다 훨씬 싸게 발견하면 진품인지 먼저 의심이 들어요. 지식재산처가 10월 12일 시작한 온라인 위조상품 합동 단속은 11월부터 의류·패션잡화·신발을 겨냥한 2단계로 넘어갔어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 09</span></span>
+  </span>
+</a><a class="card c-living" href="../article/telehealth-rules-notice-20261108/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0338.jpg" alt="거리에서 남성이 택배차에서 상자를 내리는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">비대면진료 입법예고, 11월 9일 마감 앞두고 초진 7일 처방 기준</span>
+    <span class="p">동네 의원에서 진료받고 약은 앱으로 다시 받을 수 있을지 궁금한 사람이 많아요. 개정 의료법이 12월 24일 시행되는데, 세부 기준을 담은 시행규칙 개정안은 11월 9일 의견 접수가 끝나요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 08</span></span>
+  </span>
+</a><a class="card mh c-living" href="../article/chronic-disease-integrated-center-20261107/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0467.jpg" alt="꽃집에서 꽃을 다듬는 여성"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">만성질환 통합관리센터, 고혈압·당뇨 등록교육센터가 2028년 달라져요</span>
+    <span class="p">질병관리청이 11월 6일 고혈압·당뇨병 등록교육센터 19곳을 2028년부터 만성질환 통합관리센터로 바꾸고 전국으로 넓히는 일정을 내놨어요. 신규 지역은 2027년 7월에 문을 열어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 07</span></span>
+  </span>
+</a><a class="card mh c-living" href="../article/jeonwolse-trust-first-recruit-20261106/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0364.jpg" alt="햇빛이 드는 사무실 복도와 서류 봉투의 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">전월세 안심신탁 첫 모집 시작, 집주인 연 4.35%와 세입자 조건</span>
+    <span class="p">국토교통부와 주택도시보증공사(HUG)가 11월 4일 전월세 안심신탁의 첫 임대인 모집 공고를 냈어요. 집주인 약정수익률은 연 세전 4.35%이고, 입주는 2027년 1월부터 순차로 시작해요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 06</span></span>
+  </span>
+</a><a class="card mh c-living" href="../article/delivery-fee-cap-15pct-20261105/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0472.jpg" alt="상점가 거리를 걸어가는 여성"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">배달앱 수수료 15% 상한제, 배달비까지 넣으면 생기는 일</span>
+    <span class="p">국회에 배달앱 수수료를 15%로 묶는 법안이 올라와 있고, 배달비를 그 안에 넣느냐를 두고 논쟁이 이어지고 있어요. 2만원 주문에 배달비 3300원이면 배달비만으로 이미 16.5%예요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 05</span></span>
+  </span>
+</a><a class="card mh c-living" href="../article/cpi-october-oil-processed-food-20261104/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0666.jpg" alt="세탁소에서 남성이 영수증을 확인하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">10월 소비자물가 2.8%, 석유류 14.9%가 끌어올렸다</span>
+    <span class="p">국가데이터처가 11월 3일 10월 소비자물가동향을 내놨어요. 전체는 2.8%로 두 달째 내려왔지만, 기름값과 가공식품은 올랐고 채소는 내렸어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 04</span></span>
+  </span>
+</a><a class="card mh c-living" href="../article/liquor-dui-warning-label-20261102/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0612.jpg" alt="저녁 시간 식당 내부의 냉장 진열대와 테이블 전경"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">주류 음주운전 경고그림 11월 9일 시행, 술병과 광고에서 달라지는 것</span>
+    <span class="p">11월 9일부터 주류 용기와 광고에 음주운전 금지 경고 문구와 그림이 더해지고 글자도 커져요. 이미 나온 병은 2027년 5월 8일까지 팔 수 있어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 02</span></span>
+  </span>
+</a><a class="card mh c-living" href="../article/rare-drugs-insurance-nov-20261101/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0603.jpg" alt="옷가게 진열대와 상자들이 있는 전경"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">희귀·난치 치료제 5종 건강보험 적용, 11월 1일부터 약값은</span>
+    <span class="p">보건복지부는 10월 29일 크리스비타주사액 등 희귀·난치 질환 치료제 5종에 11월 1일부터 건강보험을 적용한다고 밝혔어요. 지금까지는 환자가 약값을 전액 냈어요.</span>
+    <span class="meta-row"><span class="date">2026. 11. 01</span></span>
+  </span>
+</a><a class="card mh c-living" href="../article/japan-tax-free-refund-20261031/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0631.jpg" alt="카페 계산대에서 남성이 영수증을 확인하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">일본 면세 11월 1일 개편, 계산대에서 세금까지 먼저 내요</span>
+    <span class="p">일본이 11월 1일 구입분부터 외국인 관광객 면세를 환급 방식으로 바꿔요. 계산대에서 세금을 빼 주던 방식이 끝나고, 세금을 낸 뒤 출국할 때 돌려받아요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 31</span></span>
+  </span>
+</a><a class="card mh c-living" href="../article/home-care-cap-increase-2027-20261030/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0219.jpg" alt="미용실에서 두 사람이 태블릿을 보는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">장기요양 재가급여 한도 인상, 1등급 월 289만1400원으로</span>
+    <span class="p">보건복지부가 10월 30일 장기요양위원회에서 2027년도 재가급여 월 한도액 인상을 의결했어요. 1등급은 251만2900원에서 289만1400원으로 15.1% 오르고, 3시간 방문요양은 월 44회에서 48회로 늘어요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 30</span></span>
+  </span>
+</a><a class="card mh c-living" href="../article/tobacco-harmful-ingredients-results-20261029/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0372.jpg" alt="공원 앞 푸드트럭 카운터에 놓인 태블릿"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">담배 유해성분 첫 공개, 전자담배도 1군 발암물질이 나왔어요</span>
+    <span class="p">식품의약품안전처와 보건복지부가 10월 29일 국내 판매 담배 465개 제품의 유해성분 검사 결과를 처음 공개했어요. 궐련형과 액상형 전자담배에서도 국제암연구소가 1군 발암물질로 분류한 포름알데히드가 나왔어요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 29</span></span>
+  </span>
+</a><a class="card mh c-living" href="../article/school-uniform-bid-collusion-20261028/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0137.jpg" alt="정비소에서 정비공이 차 밑을 점검하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">교복 입찰담합 과징금 1억200만원, 교복값은 입찰에서 정해져요</span>
+    <span class="p">공정거래위원회가 10월 13일 용인·울산·영천의 교복대리점 10곳에 시정명령과 과징금 총 1억200만원을 부과했어요. 같은 시기 수원의 한 중학교 입찰에서는 낙찰가가 한 세트 48만원까지 오른 사례가 28일 알려졌어요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 28</span></span>
+  </span>
+</a><a class="card mh c-living" href="../article/korea-grand-festival-2nd-20261027/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0332.jpg" alt="미용실에서 두 사람이 태블릿을 보는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">코리아 그랜드 페스티벌 10월 29일 개막, 한우·김장재료 할인 언제까지</span>
+    <span class="p">정부가 10월 29일부터 11월 15일까지 18일간 제2회 코리아 그랜드 페스티벌을 열어요. 품목마다 시작일과 끝나는 날이 달라서, 장을 보거나 차와 가전을 살 계획이라면 날짜부터 챙겨야 해요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 27</span></span>
+  </span>
+</a><a class="card mh c-living" href="../article/ecommerce-customs-platform-open-20261026/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0338.jpg" alt="거리에서 남성이 택배차에서 상자를 내리는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">해외직구 통관 플랫폼 정식 개통, 일회용 인증번호로 달라지는 것</span>
+    <span class="p">관세청이 10월 26일 서울세관에서 전자상거래 전용 통관플랫폼 개통식을 열었어요. 직구 주문 때 개인통관고유부호만 적던 방식에 일회용 인증번호가 더해지는데, 언제부터 누구에게 적용되는지는 사람마다 달라요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 26</span></span>
+  </span>
+</a><a class="card mh c-living" href="../article/winter-flight-schedule-20261025/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0058.jpg" alt="푸드트럭에서 남성이 음식을 준비하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">동계 정기 항공편 국제선 주 5353회로 늘고, 중국 직항 6개 생겨요</span>
+    <span class="p">국토교통부가 10월 25일부터 내년 3월 27일까지 적용되는 겨울철 정기 항공편 일정을 확정했어요. 국제선은 44개국 264개 노선에서 최대 주 5353회 운항해요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 25</span></span>
+  </span>
+</a><a class="card mh c-living" href="../article/happy-housing-28000-public-sites-20261024/">
+  <span class="thumb"><img loading="lazy" src="../images/lib/0244.jpg" alt="주방에서 두 사람이 함께 요리하는 모습"></span>
+  <span class="body">
+    <span class="chips"><span class="cat">생활</span></span>
+    <span class="h3">행복주택 수도권 2만8000호, 노후 공공청사와 국유지에서 나온다</span>
+    <span class="p">재정경제부가 10월 23일 영등포 행복주택 현장 방문 자료에서 수도권에 노후 공공청사와 유휴 국유지를 활용해 2만8000호를 공급하는 계획을 추진 중이라고 밝혔어요. 지역별 물량과 시기는 아직 나와 있지 않아요.</span>
+    <span class="meta-row"><span class="date">2026. 10. 24</span></span>
+  </span>
+</a></div>
+      <button type="button" class="mmore" onclick="document.documentElement.classList.remove('mfold')">생활 해설 14편 더 보기 <span aria-hidden="true">↓</span></button>
+      <nav class="pager"><span class="on">1</span><a href="../living/page/2/">2</a><a href="../living/page/3/">3</a><a href="../living/page/2/" class="pv">다음 →</a></nav>
+    </div>
+  </div>
+  
+</main><script>
+(function(){
+  document.querySelectorAll('.carousel').forEach(function(c){
+    var track=c.querySelector('.track'), slides=c.querySelectorAll('.slide'),
+        dots=c.querySelectorAll('.dot'), i=0, n=slides.length, timer=null;
+    function go(k){
+      i=(k+n)%n;
+      track.style.transform='translateX('+(-i*100)+'%)';
+      dots.forEach(function(d,j){ d.classList.toggle('on', j===i); });
+    }
+    c.querySelector('.prev').addEventListener('click',function(e){e.preventDefault();go(i-1);rest();});
+    c.querySelector('.next').addEventListener('click',function(e){e.preventDefault();go(i+1);rest();});
+    dots.forEach(function(d){ d.addEventListener('click',function(e){e.preventDefault();go(+d.dataset.i);rest();}); });
+    function start(){ var ms=+c.dataset.auto||0; if(ms) timer=setInterval(function(){go(i+1);},ms); }
+    function rest(){ clearInterval(timer); start(); }
+    c.addEventListener('mouseenter',function(){clearInterval(timer);});
+    c.addEventListener('mouseleave',start);
+    var x0=null;
+    c.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+    c.addEventListener('touchend',function(e){
+      if(x0===null)return; var dx=e.changedTouches[0].clientX-x0;
+      if(Math.abs(dx)>40){ go(dx<0?i+1:i-1); rest(); } x0=null;
+    },{passive:true});
+    start();
+  });
+})();
+</script><script>
+(function(){
+  var KEY = 'yomojomo.saved';
+  function read(){
+    try { var v = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(v) ? v : []; }
+    catch(e){ return []; }
+  }
+  function write(list){
+    try { localStorage.setItem(KEY, JSON.stringify(list.slice(0, 500))); return true; }
+    catch(e){ return false; }
+  }
+  var ON  = "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M6 3.6h12v16.8l-6-4.2-6 4.2z\"/></svg>";
+  var OFF = "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 3.6h12v16.8l-6-4.2-6 4.2z\"/></svg>";
+
+  function paintCount(){
+    var n = read().length;
+    var els = document.querySelectorAll('[data-saved-count]');
+    Array.prototype.forEach.call(els, function(el){
+      el.textContent = n ? String(n) : '';
+      el.hidden = !n;
+    });
+  }
+  function paintBtn(btn){
+    var on = read().indexOf(btn.getAttribute('data-slug')) >= 0;
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.classList.toggle('on', on);
+    var sp = btn.querySelector('span');
+    if (sp) sp.textContent = on ? '저장됨' : '나중에 읽기';
+    var svg = btn.querySelector('svg');
+    if (svg) svg.outerHTML = on ? ON : OFF;
+  }
+
+  var btns = document.querySelectorAll('[data-act="save"]');
+  Array.prototype.forEach.call(btns, function(btn){
+    paintBtn(btn);
+    btn.addEventListener('click', function(){
+      var slug = btn.getAttribute('data-slug');
+      var list = read(), i = list.indexOf(slug);
+      if (i >= 0) list.splice(i, 1); else list.unshift(slug);
+      if (!write(list)) { alert('이 브라우저에서는 저장이 막혀 있어요.'); return; }
+      Array.prototype.forEach.call(document.querySelectorAll('[data-act="save"][data-slug="' + slug + '"]'), paintBtn);
+      paintCount();
+    });
+  });
+  paintCount();
+
+  // 담아둔 글 목록 화면
+  var box = document.getElementById('savedlist');
+  if (box && window.YOMO_ALL) {
+    var draw = function(){
+      var keep = read();
+      var by = {}; window.YOMO_ALL.forEach(function(a){ by[a.s] = a; });
+      var rows = keep.map(function(sl){ return by[sl]; }).filter(Boolean);
+      document.getElementById('savedempty').hidden = rows.length > 0;
+      document.getElementById('savedtools').hidden = rows.length === 0;
+      box.innerHTML = rows.map(function(a){
+        return '<li class="svi"><a href="../article/' + a.s + '/">'
+          + '<span class="svcat">' + a.c + '</span>'
+          + '<span class="svt">' + a.t + '</span>'
+          + '<span class="svd">' + (a.d || '밑바탕') + '</span></a>'
+          + '<button class="svx" type="button" data-drop="' + a.s + '" aria-label="목록에서 빼기">빼기</button></li>';
+      }).join('');
+    };
+    box.addEventListener('click', function(e){
+      var el = e.target.closest ? e.target.closest('[data-drop]') : null;
+      if (!el) return;
+      var list = read(), i = list.indexOf(el.getAttribute('data-drop'));
+      if (i >= 0) { list.splice(i, 1); write(list); draw(); paintCount(); }
+    });
+    var clr = document.getElementById('savedclear');
+    if (clr) clr.addEventListener('click', function(){
+      if (!confirm('저장한 글을 모두 지울까요?')) return;
+      write([]); draw(); paintCount();
+    });
+    draw();
+  }
+})();
+</script><script>
+(function(){
+  var list = document.querySelectorAll('.hd-date');
+  if (!list.length) return;
+  var n = new Date(Date.now() + 9 * 3600 * 1000);
+  var d = ['일','월','화','수','목','금','토'];
+  var s = n.getUTCFullYear() + '년 ' + (n.getUTCMonth() + 1) + '월 '
+    + n.getUTCDate() + '일 ' + d[n.getUTCDay()] + '요일';
+  // 날짜 칸이 둘이다. 넓은 화면은 메뉴 오른쪽, 좁은 화면은 로고 오른쪽. 둘 다 고친다.
+  Array.prototype.forEach.call(list, function(e){ e.textContent = s; });
+})();
+</script><button class="gotop" type="button" aria-label="맨 위로">
+  <svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16V5M5 10l5-5 5 5"/></svg>
+</button><script>
+(function(){
+  var b = document.querySelector('.gotop');
+  if (!b) return;
+  var tick = function(){
+    if (window.pageYOffset > 600) b.classList.add('on'); else b.classList.remove('on');
+  };
+  window.addEventListener('scroll', tick, { passive: true });
+  tick();
+  b.addEventListener('click', function(){
+    try { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+    catch (e) { window.scrollTo(0, 0); }   // 옛 브라우저
+  });
+})();
+</script><footer class="site-foot"><div class="wrap">
+  <div class="foot-top">
+    <div class="fcol brand">
+      <div class="flogo"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M16 3 28.5 10.2 16 17.4 3.5 10.2Z" fill="currentColor"/>
+  <path d="M3.5 10.2 16 17.4V29L3.5 21.8Z" fill="currentColor" opacity=".38"/>
+  <path d="M28.5 10.2 16 17.4V29l12.5-7.2Z" fill="var(--accent)"/>
+</svg><span class="name">요모조모</span><span class="dot">.</span></div>
+      <p class="fsub">오늘 뉴스, 요모조모 따져봅니다</p>
+      <p class="fsub2">시사 해설 · 밑바탕부터 차근차근</p>
+      <a class="fnav" href="https://www.youtube.com/@yomojomo_news" target="_blank" rel="noopener"><span>유튜브 1분 쇼츠</span><span class="fnav-go">↗</span></a>
+    </div>
+    <div class="fcol">
+      <h4>안내</h4>
+      <ul>
+        <li><a href="../about/">요모조모 소개</a></li>
+        <li><a href="../notes/">편집 노트</a></li>
+        <li><a href="../corrections/">정정 기록</a></li>
+        <li><a href="../terms/">이용약관</a></li>
+        <li><a href="../privacy/">개인정보 처리방침</a></li>
+        <li><a href="../sitemap.xml">사이트맵</a></li>
+      </ul>
+    </div>
+    <div class="fcol wide">
+      <h4>읽기 전에</h4>
+      <p class="fnote fj">요모조모는 언론사가 아닙니다. 글과 사진은 인공지능이 만들며, 날짜와 수치는 작성 시점의 것입니다. 중요한 판단 전에는 원 출처를 함께 확인해 주세요.</p>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 요모조모. 이해를 위한 한 걸음.</span>
+    <span class="fmail">문의 yomojomo.news@gmail.com</span>
+  </div>
+</div></footer>
+</body></html>

@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>정정 기록 | 요모조모</title>
+<meta name="description" content="틀린 곳을 고칠 때마다 언제 무엇을 왜 고쳤는지 남깁니다.">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:site_name" content="요모조모">
+<meta property="og:title" content="정정 기록 | 요모조모">
+<meta property="og:description" content="틀린 곳을 고칠 때마다 언제 무엇을 왜 고쳤는지 남깁니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yomojomo.kr/corrections/">
+<meta property="og:image" content="https://yomojomo.kr/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="정정 기록 | 요모조모">
+<meta name="twitter:description" content="틀린 곳을 고칠 때마다 언제 무엇을 왜 고쳤는지 남깁니다.">
+<meta name="twitter:image" content="https://yomojomo.kr/og-default.jpg">
+<link rel="canonical" href="https://yomojomo.kr/corrections/">
+
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="요모조모" href="https://yomojomo.kr/rss.xml">
+<meta name="naver-site-verification" content="a7f985461a40c8fa5ad31ad3ad4d30b965d0a402">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SEPS0W390M"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+// 관리실 열쇠가 든 브라우저(=운영자 본인)는 세지 않는다. 고치느라 오래 머문 시간이 숫자를 부풀린다.
+if (!(function () { try { return localStorage.getItem('yomo-gh'); } catch (e) { return null; } })()) {
+  gtag('config', 'G-SEPS0W390M', { anonymize_ip: true });
+}
+// 글 끝 배너를 누르면 따로 센다. 관리실 「배너 누름」이 이걸 읽는다.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a.bnr-item');
+  if (a) gtag('event', 'banner_click', { link_url: a.href, banner_slot: (a.parentNode.className || '').replace('bnr ', ''), transport_type: 'beacon' });
+});
+</script>
+
+<style>/* 글이 짧아 스크롤바가 없는 쪽(저장한 글 등)에서 화면이 옆으로 밀리지 않게, 스크롤바 자리를 늘 비워 둔다. */
+html{scrollbar-gutter:stable}
+</style>
+<style>/* 2026-09-30 이름 손질: 지표 띠 왼쪽 「오늘 시장」 이름표, 광고 배너 이름표, 저장한 글 안내 */
+.mkwrap{display:flex;align-items:center;gap:18px}
+.mkwrap .mkrow{flex:1;min-width:0}
+.mktag{flex:none;font-size:11.5px;font-weight:800;letter-spacing:.02em;color:#0f1319;background:#fff;padding:4px 8px;border-radius:5px;line-height:1}
+@media (max-width:760px){.mkband .wrap.mkwrap{position:relative;display:block}.mkwrap::before{content:'';position:absolute;left:0;top:0;bottom:0;width:96px;z-index:1;background:#0f1319;box-shadow:8px 0 10px -2px #0f1319}.mktag{position:absolute;left:16px;top:50%;transform:translateY(-50%);z-index:2}.mkwrap .mkrow{padding-left:108px}}
+.bnr-ad{display:block;margin:0 0 -6px;color:var(--muted);font-size:11.5px;font-weight:700;letter-spacing:.02em}
+.svhere{display:inline-block;margin-top:6px;font-size:.88em;color:var(--muted)}
+/* 2026-10-02 우리 것 안내 카드(절세BIZ)에 표식을 달아 광고 사이에서도 눈에 들어오게 */
+.bnr-house{display:flex;align-items:center;gap:18px}
+.bnr-house .bc-body{display:block;min-width:0;flex:1}
+.bc-mark{flex:none;width:64px;height:64px;border-radius:14px;background:#1f3a5f;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;letter-spacing:-.02em}
+.bc-mark b{font-size:19px;font-weight:800}
+.bc-mark i{font-style:normal;font-size:15px;font-weight:800;color:#ffcc33;margin-top:3px}
+.bnr-house.bnr-icon{border-left:4px solid #1f3a5f}
+.bnr-house.bnr-band{background:#1f3a5f;border-color:#1f3a5f;color:#fff;padding:22px 24px}
+.bnr-house.bnr-band .bc-mark{width:80px;height:80px;background:#fff;color:#1f3a5f;border-radius:16px}
+.bnr-house.bnr-band .bc-mark i{color:#c58a00}
+.bnr-house.bnr-band .bc-label{background:rgba(255,255,255,.14);color:#dbe4f0}
+.bnr-house.bnr-band .bc-title{color:#fff;font-size:19px}
+.bnr-house.bnr-band .bc-desc{color:#c9d4e3}
+.bnr-house.bnr-band .bc-go{display:inline-block;margin-top:10px;background:#ffcc33;color:#1f2a3b;border:0;border-radius:999px;padding:7px 14px;font-weight:800}
+.bnr-house.bnr-band:hover{background:#17304f}
+/* 'tint' — 흰 카드와 남색 띠의 중간. 옅은 남색 바탕에 남색 글자, 테두리 단추. 광고를 덮지 않으면서 묻히지도 않게. */
+.bnr-house.bnr-tint{background:#e9eff8;border-color:#c8d5e8;border-left:4px solid #1f3a5f;padding:20px 22px}
+.bnr-house.bnr-tint .bc-label{background:#d7e2f2;color:#1f3a5f}
+.bnr-house.bnr-tint .bc-title{color:#1f3a5f;font-size:18px}
+.bnr-house.bnr-tint .bc-desc{color:#3d4a5c}
+.bnr-house.bnr-tint .bc-go{display:inline-block;margin-top:10px;background:#fff;color:#1f3a5f;border:1.5px solid #1f3a5f;border-radius:999px;padding:6px 14px;font-weight:800}
+.bnr-house.bnr-tint:hover{background:#dfe8f5;border-color:#1f3a5f}
+.bnr-house.bnr-tint:hover .bc-go{background:#1f3a5f;color:#fff}
+/* 휴대폰: 광고보다 커지지 않게 한 줄짜리로 줄인다 (설명·이름표 빼고 표식 작게, 단추는 오른쪽 글자로) */
+@media (max-width:640px){
+  .bnr-house.bnr-tint{align-items:center;gap:12px;padding:12px 14px}
+  .bnr-house.bnr-tint .bc-mark{width:44px;height:44px;border-radius:10px}
+  .bnr-house.bnr-tint .bc-mark b{font-size:14px}.bnr-house.bnr-tint .bc-mark i{font-size:11px;margin-top:2px}
+  .bnr-house.bnr-tint .bc-label,.bnr-house.bnr-tint .bc-desc{display:none}
+  .bnr-house.bnr-tint .bc-body{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .bnr-house.bnr-tint .bc-title{font-size:15px;margin:0}
+  .bnr-house.bnr-tint .bc-go{margin:0;padding:5px 10px;font-size:12.5px;white-space:nowrap;flex:none}
+}
+/* 바닥글 「읽기 전에」 — 줄을 손으로 끊지 않고 양끝 맞춤. 줄 끝이 글 칸(기사 카드) 오른쪽 선에 붙는다. (2026-10-02)
+   네이버 블로그(로고 칸 아래 알약): 저장소 images/naver-logotype.svg(네이버 공식 브랜드 리소스, 손대지 않은 원본)가 있으면
+   「NAVER 블로그」로, 없으면 「네이버 블로그 ↗」 글자로. 네이버 가이드: 모양·색·비율을 바꾸지 않는다. */
+@media (min-width:1001px){.fnote.fj{text-align:justify;text-justify:inter-character}}
+.fnav{display:inline-flex;align-items:center;gap:7px;margin-top:16px;height:34px;padding:0 14px;border:1px solid rgba(255,255,255,.16);border-radius:999px;color:#c9d1db;font-size:13.5px;line-height:1;white-space:nowrap;text-decoration:none}
+.fnav > span{display:block;line-height:1}
+/* 넓은 화면: 로고 칸을 글 폭만큼만 잡고, 알약을 그 폭(=한 줄 소개 폭)으로 펴서 안의 글을 가운데에.
+   좁은 화면: 칸이 좁아 소개가 줄바꿈되므로 알약은 제 크기로, 화살표는 뺀다. */
+@media (min-width:1001px){
+  .site-foot .fcol.brand{width:max-content;max-width:100%}
+  .fcol.brand .fnav{display:flex;justify-content:center;width:100%;box-sizing:border-box}
+}
+.fnav:hover{border-color:rgba(255,255,255,.5);color:#fff}
+.fnv{display:block;width:57px;height:11px}
+.fnav-go{color:#8d97a3;font-size:13px}
+@media (max-width:640px){.fnav{height:32px;padding:0 12px;gap:6px;font-size:13px}.fnav > .fnav-go{display:none}}
+@media (max-width:640px){.bnr-house{gap:14px;align-items:flex-start}.bc-mark{width:52px;height:52px;border-radius:12px}.bc-mark b{font-size:16px}.bc-mark i{font-size:12.5px}.bnr-house.bnr-band .bc-mark{width:60px;height:60px}}
+</style>
+<style>/* 머리 메뉴에 「이어 읽기」가 하나 늘어서, 좁은 화면에서만 칸 사이를 조금 줄인다.
+   넓은 화면은 그대로다. 줄 수와 머리 높이는 늘기 전과 같게 맞췄다. */
+@media (min-width:761px) and (max-width:1180px){.nav a.nv-side{padding-left:10px;padding-right:10px}.nav a.nv-side + a.nv-side{margin-left:2px}}
+@media (min-width:761px) and (max-width:1080px){.nav a.nv-side{padding-left:7px;padding-right:7px;margin-left:12px}.nav a.nv-side + a.nv-side{margin-left:0}}
+/* 같이 읽기 고유색: 연두(사이트 대표색). 편집 노트 띠는 대신 노랑 막대를 쓴다(2026-09-29 맞바꿈). */
+:root{--pk:#8ed600;--pk-bg:#f3f8e8;--pk-chip:#edf6dc;--pk-line:#dcebc3;--pk-ink:#2f5500;--pk-on:#111418}
+.enote:not(.cnote){border-left-color:#ffcc1a}
+/* 밑바탕 고유색: 모래. (같이 읽기가 연두를 가져가면서 회청에서 바꿨다. 2026-09-29)
+   카드 모양은 style.css 에 있어서 여기서 덮어쓴다. */
+.card.basic{background:#f6f0e4;border-color:#e6d9c0}
+.card.basic .thumb{background:#ece0c8}
+.card.basic .p{color:#6b5a44}
+/* 휴대폰: 첫 줄 홈·담아둔 글·같이 읽기·밑바탕·용어 사전, 둘째 줄 분야 여섯.
+   첫 줄은 알약 모양. 같이 읽기는 연두, 밑바탕은 회청 바탕으로 홈 두 칸의 색과 맞춘다.
+   분야는 글자와 밑줄을 그 분야 색으로 칠한다. */
+@media (max-width:760px){
+  /* 윗줄 알약은 양 끝을 아랫줄 분야 탭 양 끝에 맞춘다(홈 왼쪽 = 경제 왼쪽, 용어 사전 오른쪽 = 환경 오른쪽). */
+  .nav{justify-content:space-between;column-gap:4px;row-gap:8px;padding-bottom:0}
+  .nav .nv-home{order:0}
+  .nav .nv-side{order:3}
+  .nav a.nv-saved{order:1}
+  .nav .nv-cats{order:5}
+  .nav a.nv-home,.nav a.nv-side{padding:6px 10px;border-radius:99px;background:#f1f3f6;border:0;font-size:14px;font-weight:700;color:var(--ink-2)}
+  .nav a.nv-picks{background:var(--pk-chip);color:var(--pk-ink)}
+  .nav a.nv-basics{background:#efe3c9;color:#5c4424}
+  .nav a.nv-home.on,.nav a.nv-side.on{background:var(--ink);color:#fff}
+  /* 분야는 폴더 탭. 회색 칸 머리에 분야 색 선, 들어와 있는 분야만 그 색으로 꽉 채운다.
+     탭 아래는 바로 지표 띠라서 서랍 손잡이처럼 붙는다. */
+  .nav .nv-cats{gap:0 3px;margin-top:4px;justify-content:space-between}
+  .nav .nv-cats > a.nv{flex:1 1 0;text-align:center;padding:8px 0 6px;border:0;border-radius:9px 9px 0 0;
+    background:#f4f6f9;color:var(--ink-2);font-weight:700;font-size:14px;box-shadow:inset 0 3px 0 var(--tone)}
+  .nav .nv-cats > a.nv::before,.nav .nv-cats > a.nv::after{display:none}
+  .nav .nv-cats > a.nv.on{background:var(--tone);color:#fff;box-shadow:none}
+}
+@media (max-width:413px){
+  .nav{column-gap:4px}
+  .nav a.nv-home,.nav a.nv-side{padding:6px 8px;font-size:13.5px}
+}
+@media (max-width:359px){
+  .nav a.nv-home,.nav a.nv-side{padding:5px 6px;font-size:12.5px}
+}
+@media (max-width:339px){
+  .nav{column-gap:3px}
+  .nav a.nv-home,.nav a.nv-side{padding:5px 5px;font-size:12px;letter-spacing:-.02em}
+}
+</style>
+<script>(function(){try{
+  var q = location.search.indexOf('edit=1') >= 0;
+  if (q) localStorage.setItem('yomo-edit','1');
+  if (!q && localStorage.getItem('yomo-edit') !== '1') return;
+  var s = document.createElement('script');
+  s.src = '../assets/edit.js'; s.defer = true;
+  document.head.appendChild(s);
+}catch(e){}})();</script>
+</head>
+<body><div class="topfix"><header class="site-head"><div class="wrap">
+  <div class="head-row">
+    <a href="../" class="logo"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M16 3 28.5 10.2 16 17.4 3.5 10.2Z" fill="currentColor"/>
+  <path d="M3.5 10.2 16 17.4V29L3.5 21.8Z" fill="currentColor" opacity=".38"/>
+  <path d="M28.5 10.2 16 17.4V29l12.5-7.2Z" fill="var(--accent)"/>
+</svg><span class="name">요모조모</span><span class="dot">.</span></a>
+    <span class="hd-date hd-when">2026년 12월 21일 월요일</span>
+    <div class="head-sub">오늘 뉴스, 요모조모 따져봅니다</div>
+    <form class="search" action="../search/" method="get" role="search">
+      <button class="sgo" type="submit" aria-label="찾기">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13.5 13.5 L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <input type="search" name="q" placeholder="해설 찾기" aria-label="해설 찾기">
+    </form>
+  </div>
+  <nav class="nav"><a href="../" class="nv nv-home">홈</a><a href="../picks/" class="nv nv-side nv-picks">이어 읽기</a><a href="../basics/" class="nv nv-side nv-basics">밑바탕</a><a href="../words/" class="nv nv-side">용어 사전</a><a href="../saved/" class="nv nv-side nv-saved">저장한 글<b class="svcount" data-saved-count hidden></b></a><span class="nv-cats"><a href="../economy/" class="nv c-economy">경제</a><a href="../society/" class="nv c-society">사회</a><a href="../living/" class="nv c-living">생활</a><a href="../policy/" class="nv c-policy">정책</a><a href="../technology/" class="nv c-technology">기술</a><a href="../environment/" class="nv c-environment">환경</a></span>
+    <span class="nav-right"><span class="hd-date">2026년 12월 21일 월요일</span></span>
+  </nav>
+</div><div class="head-line"></div></header><a class="mkband" href="../market/"><div class="wrap mkwrap"><span class="mktag">오늘 시장</span><div class="mkrow"><span class="mkset"><span class="mk flat" data-k="usdkrw"><b>원/달러</b><i>1,345.1원</i><u>· 0.00%</u></span><span class="mk flat" data-k="kospi"><b>코스피</b><i>5,150.48</i><u>· 0.00%</u></span><span class="mk flat" data-k="wti"><b>유가</b><i>80.69달러</i><u>· 0.00%</u></span><span class="mk flat" data-k="gold"><b>금</b><i>3,677.9달러</i><u>· 0.00%</u></span></span><span class="mkset mkdup" aria-hidden="true"><span class="mk flat" data-k="usdkrw"><b>원/달러</b><i>1,345.1원</i><u>· 0.00%</u></span><span class="mk flat" data-k="kospi"><b>코스피</b><i>5,150.48</i><u>· 0.00%</u></span><span class="mk flat" data-k="wti"><b>유가</b><i>80.69달러</i><u>· 0.00%</u></span><span class="mk flat" data-k="gold"><b>금</b><i>3,677.9달러</i><u>· 0.00%</u></span></span><span class="mkat">2026-12-20 18:32 기준 · 흐름 보기 ↗</span></div></div></a></div><main class="wrap"><article class="article plain corrpage">
+  <div class="art-head">
+    <h1>정정 기록</h1>
+    <p class="lead">조용히 바꾸지 않고 무엇을 왜 고쳤는지 남깁니다.</p>
+  </div>
+  <dl class="corrlist"><div class="corr-item">
+  <dt><span class="cdate">2026. 11. 29</span>
+      <a class="clink" href="../article/job-deliberation-30-citizens-20261115/">일자리 공론화 30인 시민회의, 64개 방안이 시민제안서로 간다</a></dt>
+  <dd><span class="nlx">3단계 시민회의 참여 인원을 30명에서 34명으로, 2단계 참여 인원을 100명에서 104명으로 고치고, 1단계 참여단 277명 대비 비중을 약 11%에서 약 12%로 고쳤습니다.</span><span class="cwhy">경제사회노동위원회 11월 13일 보도자료에 시민대표단이 2단계 참여자 104명 중 34명(일반시민 24명, 사안특성반영 일반시민 10명)으로 구성된다고 나와 있습니다. &quot;30인&quot;은 회의 이름이었고 실제 인원이 아니었습니다.</span></dd>
+</div><div class="corr-item">
+  <dt><span class="cdate">2026. 11. 22</span>
+      <a class="clink" href="../article/counterfeit-online-monitoring-phase2-20261109/">온라인 위조상품 합동 단속, 11월부터 의류·신발과 해외직구 성수기로</a></dt>
+  <dd><span class="nlx">지난해 위조상품 차단 11만4826건(2021년 2,150건, 하루 평균 약 315건)을 온라인 전체 차단 건수처럼 적었던 것을 네이버 밴드 한 곳의 건수로 고치고, 이번 캠페인 결과와 곧바로 견줄 수 있다는 문장은 집계 범위가 달라 견주기 어렵다고 고쳤습니다.</span><span class="cwhy">주간경향(2026년 9월 27일 보도)에 따르면 11만4826건은 지식재산처 자료 중 네이버 밴드 한 곳의 2025년 차단 건수이고, 2021년 2,150건도 밴드의 값이었습니다. 지식재산처 10월 11일 보도자료에는 이 수치가 없습니다.</span></dd>
+</div><div class="corr-item">
+  <dt><span class="cdate">2026. 11. 08</span>
+      <a class="clink" href="../article/retirement-severance-external-reserve-20261029/">퇴직급여 사외적립 의무화, 2028년 100인 이상 사업장부터</a></dt>
+  <dd><span class="nlx">2025년 말 퇴직연금 적립금이 한 해 전보다 늘어난 비율을 16.8%에서 16.1%로 고쳤습니다.</span><span class="cwhy">고용노동부·금융감독원의 2025년 퇴직연금 투자 백서(2026년 5월 20일 발표)는 적립금이 431조7000억원에서 501조원대로 약 16.1% 늘었다고 밝혔고(뉴시스 2026년 5월 20일 보도). 431.7조원에서 501.4조원으로 계산해도 16.1%여서 16.8%는 틀린 값이었습니다.</span></dd>
+</div><div class="corr-item">
+  <dt><span class="cdate">2026. 10. 11</span>
+      <a class="clink" href="../article/unemployment-benefit-6day-reform-20260927/">실업급여 지급 기준이 22년 만에 주 7일에서 6일로 바뀐다는데, 내 통장엔 뭐가 달라질까?</a></dt>
+  <dd><span class="nlx">하루 하한액 6만6048원을 나누는 최저시급 1만320원을 「2027년」 최저시급이라 적었던 것을 「2026년」 최저시급으로 고쳤습니다.</span><span class="cwhy">1만320원은 올해(2026년) 최저시급이고, 2027년 최저임금은 1만700원입니다(아시아경제 2026년 9월 1일, 머니투데이방송 9월 2일 보도).</span></dd>
+</div><div class="corr-item">
+  <dt><span class="cdate">2026. 10. 06</span>
+      <a class="clink" href="../article/supplementary-budget/">추가경정예산이 뭐길래, 정해둔 예산을 한 해에도 다시 짤까?</a></dt>
+  <dd><span class="nlx">2026년 제1회 추경 설명을 「3월 31일 국무회의 의결, 4월 10일 국회에서 26조2000억원 규모로 확정」으로 정리하고, 끼어든 확인 메모를 걷어냈습니다.</span><span class="cwhy">4조8125억원은 정부 전체 추경이 아니라 교육부 소관 몫이고, 전체 규모는 4월 10일 국회에서 확정된 26조2000억원입니다. 그 설명이 괄호째 겹쳐 들어가 문장이 깨져 있었습니다.</span></dd>
+</div><div class="corr-item">
+  <dt><span class="cdate">2026. 10. 06</span>
+      <a class="clink" href="../article/industrial-activity-triple-decline-20260930/">8월 생산·소비·투자가 한꺼번에 줄었다는데, 자동차 생산이 24.8%나 꺾인 까닭은 뭘까?</a></dt>
+  <dd><span class="nlx">설비투자 계산에 붙어 있던 확인 메모를 걷어내고 「약 약」 겹침을 고쳤습니다.</span><span class="cwhy">숫자는 수정된 7월 값(+8.0%)으로 맞게 고쳐졌지만, 사실 확인 단계가 남긴 설명이 괄호째 본문과 표 여러 곳에 들어가 있었습니다.</span></dd>
+</div><div class="corr-item">
+  <dt><span class="cdate">2026. 10. 06</span>
+      <a class="clink" href="../article/separated-families-genetic-record-20260925/">이산가족 상봉이 8년째 멈췄다는데, 유전자 정보부터 모으는 이유는 뭘까?</a></dt>
+  <dd><span class="nlx">이산가족의 날 참석 인원을 통일부 발표대로 약 400명으로 정리하고, 끼어든 확인 메모를 걷어냈습니다.</span><span class="cwhy">통일부는 전체 참석자를 약 400명으로 발표했습니다. 국내 약 350명과 해외 약 30명은 그 가운데 이산가족 인원입니다. 숫자 칸에 확인 메모가 그대로 들어가 있었습니다.</span></dd>
+</div><div class="corr-item">
+  <dt><span class="cdate">2026. 10. 06</span>
+      <a class="clink" href="../article/sept-2026-low-rain-20261004/">9월 강수량이 평년의 17%였다는데, 역대 두 번째로 적은 비는 얼마나 적은 걸까?</a></dt>
+  <dd><span class="nlx">9월 평균기온 순위 표에 붙어 있던 확인 메모를 걷어냈습니다.</span><span class="cwhy">숫자는 맞았지만 사실 확인 단계가 남긴 설명이 표 칸에 그대로 들어가 있었습니다.</span></dd>
+</div><div class="corr-item">
+  <dt><span class="cdate">2026. 10. 06</span>
+      <a class="clink" href="../article/autumn-power-oversupply-20260925/">가을엔 전기가 남아돈다는데, 왜 정부가 오히려 비상 대책까지 세울까?</a></dt>
+  <dd><span class="nlx">추석 당일 전력수요 전망치 49.4GW 뒤에 붙어 있던 확인 메모를 걷어내고, 막대그래프 값도 49.4GW로 맞췄습니다.</span><span class="cwhy">숫자는 49.4GW로 고쳐졌지만, 사실 확인 단계가 남긴 설명이 괄호째 본문 여러 곳에 들어가 있었고, 그래프 막대만 옛 전망치 47.3GW로 남아 있었습니다.</span></dd>
+</div><div class="corr-item">
+  <dt><span class="cdate">2026. 10. 06</span>
+      <a class="clink" href="../article/unemployment-benefit/">실업급여, 회사를 그만두면 누구나 받을 수 있을까?</a></dt>
+  <dd><span class="nlx">실업급여 부정수급 형사처벌을 혼자 한 경우와 사업주와 짠 경우로 나눠 바로잡고, 끼어든 확인 메모를 걷어냈습니다.</span><span class="cwhy">고용보험법 제116조는 사업주와 공모한 부정수급을 5년 이하 징역 또는 5천만원 이하 벌금, 그 밖의 부정수급을 3년 이하 징역 또는 3천만원 이하 벌금으로 정합니다. 그 자리에 확인 메모가 그대로 들어가 문장이 깨져 있었습니다.</span></dd>
+</div><div class="corr-item">
+  <dt><span class="cdate">2026. 10. 06</span>
+      <a class="clink" href="../article/living-price-perception-gap-20260924/">체감 물가와 실제 물가 격차가 거의 사라졌다는데, 살림살이가 나아진 걸까?</a></dt>
+  <dd><span class="nlx">체감 물가 연구를 설명하는 문장 속에 끼어든 확인 메모를 걷어냈습니다.</span><span class="cwhy">사실 확인 단계가 남긴 설명 문장이 숫자 자리에 그대로 들어가 문장이 깨져 있었습니다. 분석 자료의 기간과 건수는 보도마다 달라 숫자를 뺐습니다.</span></dd>
+</div><div class="corr-item">
+  <dt><span class="cdate">2026. 10. 06</span>
+      <a class="clink" href="../article/nuri-5th-launch-cluster-satellite-20260926/">누리호가 위성 15기를 한 번에 쏘아 올린다는데, 뭐가 '역대 최다'라는 걸까?</a></dt>
+  <dd><span class="nlx">큐브위성 입고 시점을 실제대로 바로잡고, 끼어든 확인 메모를 걷어냈습니다.</span><span class="cwhy">큐브위성 10기는 8월 31일과 9월 3일 두 차례에 나눠 들어와 9월 3일에 위성 15기 입고가 모두 끝났는데, 본문에는 앞으로 들어올 예정처럼 적혀 있었고 그 자리에 확인 메모가 그대로 들어가 있었습니다.</span></dd>
+</div><div class="corr-item">
+  <dt><span class="cdate">2026. 10. 06</span>
+      <a class="clink" href="../article/apartment-floor-noise-plan-20260926/">아파트 층간소음 검사를 2%에서 5%로 늘린다는데, 이번엔 정말 조용해질까?</a></dt>
+  <dd><span class="nlx">층간소음관리위원회 의무 설치 대상을 「지금 700세대 이상, 2027년까지 500세대 이상으로 확대」로 바로잡고, 끼어든 확인 메모와 보도마다 엇갈리는 울산 사례 숫자를 걷어냈습니다.</span><span class="cwhy">사실 확인 단계가 남긴 설명 문장이 숫자 자리에 그대로 들어가 있었습니다. 위원회 의무 설치 대상은 현재(2024년 10월 25일 시행) 700세대 이상이고, 이번 계획이 이를 2027년까지 500세대 이상으로 낮춥니다. 울산 매트 지원사업 신청 건수는 보도마다 달라 숫자를 뺐습니다.</span></dd>
+</div><div class="corr-item">
+  <dt><span class="cdate">2026. 10. 06</span>
+      <a class="clink" href="../article/developmental-rehab-voucher-gap-20260926/">발달장애 자녀 재활치료에 정부가 월 최대 26만원을 준다는데, 이 돈으로 충분할까?</a></dt>
+  <dd><span class="nlx">발달장애 비중을 2025년 등록장애인 통계(2026년 4월 발표) 기준으로 바꾸고, 문장 속에 끼어든 확인 메모를 걷어냈습니다.</span><span class="cwhy">사실 확인 단계가 남긴 설명 문장이 숫자 자리에 그대로 들어가 여러 문장이 깨져 있었습니다. 2023년 통계 대신 최신인 2025년 통계(전체 중 약 11.0%, 65세 미만 중 약 24.0%, 65세 이상 비율 56.9%)로 고쳤고, 서로 다른 해의 숫자를 이어 붙인 등록장애인 감소 설명은 2024년 말 263만1356명, 1년 전보다 1906명 감소로 바로잡았습니다.</span></dd>
+</div><div class="corr-item">
+  <dt><span class="cdate">2026. 10. 06</span>
+      <a class="clink" href="../article/wage-theft-penalty-five-years-20261006/">임금체불 처벌이 10월 8일부터 징역 5년까지 올라간다는데, 체불당한 사람에게는 무엇이 달라질까?</a></dt>
+  <dd><span class="nlx">간이대지급금 상한 설명 사이에 끼어든 확인 메모를 걷어내고, 임금 상한 700만원(퇴직급여를 합치면 1000만원)으로 문장을 바로잡았습니다.</span><span class="cwhy">사실 확인 단계가 남긴 설명 문장이 숫자 자리에 그대로 들어가 문장이 깨져 있었습니다. 간이대지급금 상한은 임금 700만원, 퇴직급여 700만원, 합계 1000만원이어서 체불임금 900만원은 전액이 아니라 700만원까지 먼저 받을 수 있습니다.</span></dd>
+</div><div class="corr-item">
+  <dt><span class="cdate">2026. 10. 04</span>
+      <a class="clink" href="../article/chuseok-table-cost-drop-20260922/">차례상 비용이 9년 만에 내렸다는데, 장바구니 물가는 정말 가벼워졌을까?</a></dt>
+  <dd><span class="nlx">지난해보다 차례상 비용이 약 7,370원 덜 들었다는 금액을 7,281원으로 고쳤습니다.</span><span class="cwhy">한국소비자단체협의회 조사에서 지난해 첫 조사 비용은 32만370원이고 올해는 31만3089원이어서 차이가 7,281원입니다. 2.3%를 곱해 반올림한 값을 차액으로 적었던 것입니다(한국경제 2026년 9월 20일 보도).</span></dd>
+</div><div class="corr-item">
+  <dt><span class="cdate">2026. 09. 27</span>
+      <a class="clink" href="../article/quantum-20260914/">양자기술 뉴스, 컴퓨터 이야기만은 아닌가요?</a></dt>
+  <dd><span class="nlx">내년도 양자기술 예산 3,700억원과 12대 국가전략기술 전체 예산 8조6,000억원을 비교해 4.3%라고 쓴 대목을, 서로 다른 연도 예산을 견준 것이라 삭제하고 전년 대비 증가율로 바꿨습니다.</span><span class="cwhy">8조6,000억원은 올해(2026년) 국가전략기술 전체 R&amp;D 예산이고 3,700억원은 내년(2027년) 양자기술 예산이어서, 두 수치를 그대로 나눈 4.3%는 성립하지 않습니다. 2027년 국가전략기술 전체 예산은 '10조원대' 전망만 있을 뿐 확정치가 없어(뉴시스 등 2026년 9월 보도) 정확한 값으로 대체할 수 없었습니다.</span></dd>
+</div><div class="corr-item">
+  <dt><span class="cdate">2026. 09. 27</span>
+      <a class="clink" href="../article/software-supply-20260917/">앱에도 성분표가 필요할까? 소프트웨어 공급망 보안의 뜻</a></dt>
+  <dd><span class="nlx">2020년 SolarWinds 사건에서 악성 업데이트를 설치한 고객사 수를 '1만8,000곳이 넘었다'에서 '최대 1만8,000곳으로 추산됐다'로 고쳤습니다.</span><span class="cwhy">SolarWinds가 증권거래위원회(SEC)에 제출한 공시에서 실제 설치 고객사 수를 '1만8,000곳 미만(fewer than 18,000)'이라고 밝혀, 원래 표현과 방향이 반대였습니다.</span></dd>
+</div><div class="corr-item">
+  <dt><span class="cdate">2026. 09. 27</span>
+      <a class="clink" href="../article/household-loan-quota-20260919/">은행마다 대출 문턱이 다르다는데, '총량관리'가 뭐길래?</a></dt>
+  <dd><span class="nlx">8월 총량 목표 상향에 따른 5대 은행의 늘어난 대출 여력을, 발표 당시 산술적으로 계산한 '8조6,726억원'에서 이후 은행별 배분 협의를 거쳐 최종 확정된 '약 7조1,100억원'으로 고쳤습니다.</span><span class="cwhy">8조6,726억원은 8월13일 총량 목표를 1.5%에서 3.0%로 2배 올린 직후의 단순 계산치였고, 실제로는 8월 말 은행별 배분을 다시 협의하면서 약 7조1,100억원으로 조정됐습니다(머니투데이 2026.8.25, 더팩트 2026.9.17).</span></dd>
+</div><div class="corr-item">
+  <dt><span class="cdate">2026. 09. 27</span>
+      <a class="clink" href="../article/union-restructure-20260919/">회사 전체를 아우르던 노조가 '반도체 노조'로 좁아진다는 게 뭘까?</a></dt>
+  <dd><span class="nlx">특별경영성과급 1인당 약 6억원이 'DS부문 평균'이라고 쓴 대목을 '메모리사업부' 기준으로 바로잡고, 같은 DS부문의 비메모리(파운드리·시스템LSI) 사업부는 약 1억6천만원 수준이라는 내용을 추가했습니다.</span><span class="cwhy">특별경영성과급은 부문 40%·사업부 60%로 배분돼 사업부별로 금액이 갈리는데, 6억원은 메모리사업부 기준이고 파운드리·시스템LSI 등 비메모리 사업부는 약 1억6천만원으로 별도 보도됐습니다(통일경제뉴스 등).</span></dd>
+</div></dl>
+  <nav class="pager"><span class="on">1</span><a href="../corrections/page/2/">2</a><a href="../corrections/page/2/" class="pv">다음 →</a></nav>
+  <div class="corr-ask">
+    <b>틀린 곳을 보셨나요</b>
+    <p>어느 글의 어느 대목인지 적어 <a href="mailto:yomojomo.news@gmail.com">yomojomo.news@gmail.com</a> 으로 보내주세요.
+       확인해서 고치고, 고친 내용을 이 페이지에 남기겠습니다. 근거가 되는 자료 주소를 함께 주시면 더 빠릅니다.</p>
+  </div>
+</article></main><script>
+(function(){
+  var KEY = 'yomojomo.saved';
+  function read(){
+    try { var v = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(v) ? v : []; }
+    catch(e){ return []; }
+  }
+  function write(list){
+    try { localStorage.setItem(KEY, JSON.stringify(list.slice(0, 500))); return true; }
+    catch(e){ return false; }
+  }
+  var ON  = "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M6 3.6h12v16.8l-6-4.2-6 4.2z\"/></svg>";
+  var OFF = "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 3.6h12v16.8l-6-4.2-6 4.2z\"/></svg>";
+
+  function paintCount(){
+    var n = read().length;
+    var els = document.querySelectorAll('[data-saved-count]');
+    Array.prototype.forEach.call(els, function(el){
+      el.textContent = n ? String(n) : '';
+      el.hidden = !n;
+    });
+  }
+  function paintBtn(btn){
+    var on = read().indexOf(btn.getAttribute('data-slug')) >= 0;
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.classList.toggle('on', on);
+    var sp = btn.querySelector('span');
+    if (sp) sp.textContent = on ? '저장됨' : '나중에 읽기';
+    var svg = btn.querySelector('svg');
+    if (svg) svg.outerHTML = on ? ON : OFF;
+  }
+
+  var btns = document.querySelectorAll('[data-act="save"]');
+  Array.prototype.forEach.call(btns, function(btn){
+    paintBtn(btn);
+    btn.addEventListener('click', function(){
+      var slug = btn.getAttribute('data-slug');
+      var list = read(), i = list.indexOf(slug);
+      if (i >= 0) list.splice(i, 1); else list.unshift(slug);
+      if (!write(list)) { alert('이 브라우저에서는 저장이 막혀 있어요.'); return; }
+      Array.prototype.forEach.call(document.querySelectorAll('[data-act="save"][data-slug="' + slug + '"]'), paintBtn);
+      paintCount();
+    });
+  });
+  paintCount();
+
+  // 담아둔 글 목록 화면
+  var box = document.getElementById('savedlist');
+  if (box && window.YOMO_ALL) {
+    var draw = function(){
+      var keep = read();
+      var by = {}; window.YOMO_ALL.forEach(function(a){ by[a.s] = a; });
+      var rows = keep.map(function(sl){ return by[sl]; }).filter(Boolean);
+      document.getElementById('savedempty').hidden = rows.length > 0;
+      document.getElementById('savedtools').hidden = rows.length === 0;
+      box.innerHTML = rows.map(function(a){
+        return '<li class="svi"><a href="../article/' + a.s + '/">'
+          + '<span class="svcat">' + a.c + '</span>'
+          + '<span class="svt">' + a.t + '</span>'
+          + '<span class="svd">' + (a.d || '밑바탕') + '</span></a>'
+          + '<button class="svx" type="button" data-drop="' + a.s + '" aria-label="목록에서 빼기">빼기</button></li>';
+      }).join('');
+    };
+    box.addEventListener('click', function(e){
+      var el = e.target.closest ? e.target.closest('[data-drop]') : null;
+      if (!el) return;
+      var list = read(), i = list.indexOf(el.getAttribute('data-drop'));
+      if (i >= 0) { list.splice(i, 1); write(list); draw(); paintCount(); }
+    });
+    var clr = document.getElementById('savedclear');
+    if (clr) clr.addEventListener('click', function(){
+      if (!confirm('저장한 글을 모두 지울까요?')) return;
+      write([]); draw(); paintCount();
+    });
+    draw();
+  }
+})();
+</script><script>
+(function(){
+  var list = document.querySelectorAll('.hd-date');
+  if (!list.length) return;
+  var n = new Date(Date.now() + 9 * 3600 * 1000);
+  var d = ['일','월','화','수','목','금','토'];
+  var s = n.getUTCFullYear() + '년 ' + (n.getUTCMonth() + 1) + '월 '
+    + n.getUTCDate() + '일 ' + d[n.getUTCDay()] + '요일';
+  // 날짜 칸이 둘이다. 넓은 화면은 메뉴 오른쪽, 좁은 화면은 로고 오른쪽. 둘 다 고친다.
+  Array.prototype.forEach.call(list, function(e){ e.textContent = s; });
+})();
+</script><button class="gotop" type="button" aria-label="맨 위로">
+  <svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16V5M5 10l5-5 5 5"/></svg>
+</button><script>
+(function(){
+  var b = document.querySelector('.gotop');
+  if (!b) return;
+  var tick = function(){
+    if (window.pageYOffset > 600) b.classList.add('on'); else b.classList.remove('on');
+  };
+  window.addEventListener('scroll', tick, { passive: true });
+  tick();
+  b.addEventListener('click', function(){
+    try { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+    catch (e) { window.scrollTo(0, 0); }   // 옛 브라우저
+  });
+})();
+</script><footer class="site-foot"><div class="wrap">
+  <div class="foot-top">
+    <div class="fcol brand">
+      <div class="flogo"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+  <path d="M16 3 28.5 10.2 16 17.4 3.5 10.2Z" fill="currentColor"/>
+  <path d="M3.5 10.2 16 17.4V29L3.5 21.8Z" fill="currentColor" opacity=".38"/>
+  <path d="M28.5 10.2 16 17.4V29l12.5-7.2Z" fill="var(--accent)"/>
+</svg><span class="name">요모조모</span><span class="dot">.</span></div>
+      <p class="fsub">오늘 뉴스, 요모조모 따져봅니다</p>
+      <p class="fsub2">시사 해설 · 밑바탕부터 차근차근</p>
+      <a class="fnav" href="https://www.youtube.com/@yomojomo_news" target="_blank" rel="noopener"><span>유튜브 1분 쇼츠</span><span class="fnav-go">↗</span></a>
+    </div>
+    <div class="fcol">
+      <h4>안내</h4>
+      <ul>
+        <li><a href="../about/">요모조모 소개</a></li>
+        <li><a href="../notes/">편집 노트</a></li>
+        <li><a href="../corrections/">정정 기록</a></li>
+        <li><a href="../terms/">이용약관</a></li>
+        <li><a href="../privacy/">개인정보 처리방침</a></li>
+        <li><a href="../sitemap.xml">사이트맵</a></li>
+      </ul>
+    </div>
+    <div class="fcol wide">
+      <h4>읽기 전에</h4>
+      <p class="fnote fj">요모조모는 언론사가 아닙니다. 글과 사진은 인공지능이 만들며, 날짜와 수치는 작성 시점의 것입니다. 중요한 판단 전에는 원 출처를 함께 확인해 주세요.</p>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 요모조모. 이해를 위한 한 걸음.</span>
+    <span class="fmail">문의 yomojomo.news@gmail.com</span>
+  </div>
+</div></footer>
+</body></html>

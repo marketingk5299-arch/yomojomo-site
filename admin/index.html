@@ -1,0 +1,1775 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>요모조모 관리실</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+  :root{--ink:#111418;--ink2:#3d4650;--muted:#6b7684;--line:#e6e9ee;--soft:#f4f6f9;--accent:#8ed600}
+  *{box-sizing:border-box}
+  body{margin:0;background:#e9edf2;color:var(--ink);padding:28px 16px 80px;
+       font:400 15px/1.7 Pretendard,-apple-system,'Malgun Gothic',sans-serif}
+  .card{max-width:760px;margin:0 auto;background:#fff;border-radius:16px;padding:28px 26px;
+        box-shadow:0 2px 14px rgba(0,0,0,.08)}
+  h1{margin:0 0 4px;font-size:21px;letter-spacing:-.02em}
+  p.sub{margin:0 0 20px;color:var(--muted);font-size:14px}
+  label{display:block;font-weight:700;font-size:13.5px;margin-bottom:6px}
+  input{width:100%;font:inherit;padding:12px 13px;border:1px solid var(--line);border-radius:10px}
+  input:focus{outline:0;border-color:var(--ink)}
+  button{font:inherit;font-weight:700;border:0;border-radius:10px;padding:12px 18px;cursor:pointer;
+         background:var(--ink);color:#fff;margin-top:12px}
+  button:hover{background:#000}
+  button.ghost{background:#fff;color:var(--ink2);border:1px solid var(--line);padding:9px 14px;font-size:14px}
+  button.ghost:hover{border-color:var(--ink);color:var(--ink)}
+  .msg{margin-top:14px;font-size:13.5px;color:var(--muted);white-space:pre-wrap}
+  .msg.err{color:#c2410c;font-weight:700}
+  .grid{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 22px}
+  .grid a{display:inline-block;padding:10px 15px;border:1px solid var(--line);border-radius:10px;
+          text-decoration:none;color:var(--ink);font-weight:700;font-size:14px;background:var(--soft)}
+  .grid a:hover{border-color:var(--ink)}
+  h2{font-size:14px;margin:22px 0 8px;color:var(--muted);letter-spacing:.02em}
+  ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+  li a{display:block;padding:11px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+  li a:hover{background:var(--soft)}
+  li .d{font-size:12.5px;color:var(--muted);font-weight:700;margin-right:9px}
+  .how{margin-top:26px;font-size:13px;color:var(--muted);line-height:1.9}
+  .how b{color:var(--ink2)}
+  /* 이 기사 어때 — 편집장이 기사를 넣어두는 자리 */
+  .inbox{margin:2px 0 24px;padding:18px 18px 16px;background:var(--soft);border-radius:12px}
+  .inbox h2{margin:0 0 4px;color:var(--ink);font-size:15px}
+  .inbox .ihint{margin:0 0 13px;font-size:13px;color:var(--muted);line-height:1.7}
+  .inbox input[type=url],.inbox input[type=text]{margin-bottom:8px;background:#fff}
+  .inbox .row{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:6px}
+  .inbox .chk{display:inline-flex;align-items:center;gap:7px;font-weight:400;
+              font-size:13.5px;color:var(--ink2);margin:0;cursor:pointer;white-space:nowrap}
+  .inbox .chk input{width:auto;padding:0;margin:0}
+  .inbox button{margin-top:0;flex:0 0 auto}
+  .iq{border-top:1px solid var(--line);margin-top:16px}
+  .iq li{padding:10px 2px;border-bottom:1px solid var(--line);font-size:13.5px;line-height:1.6}
+  .iq .st{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;
+          border-radius:99px;margin-right:7px;vertical-align:1px;white-space:nowrap}
+  .iq .st.w{background:#fff3cd;color:#8a6100}
+  .iq .st.d{background:#e2f5d8;color:#3f6b1f}
+  .iq .st.s{background:#e7ebf0;color:var(--muted)}
+  .iq .st.r{background:#dbeafe;color:#1d4a8a}
+  .iq .src{display:block;color:var(--muted);font-size:12px;margin-top:3px;word-break:break-all}
+  .iq b.soon{display:inline-block;background:#fde2e1;color:#a01b13;font-size:11.5px;
+             padding:2px 7px;border-radius:99px;margin-right:6px;vertical-align:1px}
+  .iq .u{color:var(--muted);font-size:12.5px;word-break:break-all;display:block;margin-top:2px}
+  /* 비어 있을 때 아무것도 안 그리면 「안 되는 것」과 구별이 안 된다. 한 줄이라도 적는다. */
+  .iq .none{color:var(--muted);font-size:13px;padding:12px 2px;border-bottom:0}
+  /* 아직 안 나간 것만 손댈 수 있다. 단추는 줄 아래 오른쪽에 둔다.
+     글줄 옆에 띄우면 좁은 화면에서 제목을 밀어낸다. */
+  .iq .ax{display:flex;gap:6px;align-items:center;justify-content:flex-end;margin-top:7px}
+  .iq .mini{width:auto;margin:0;padding:5px 11px;font-size:12px;border-radius:8px;
+            background:#fff;color:var(--ink2);border:1px solid var(--line)}
+  .iq .mini:hover{background:var(--soft);color:var(--ink);border-color:var(--ink)}
+  .iq .mini.danger{background:#b3261e;color:#fff;border-color:#b3261e}
+  .iq .mini.danger:hover{background:#8c1d18;color:#fff}
+  .iq .ask{font-size:12.5px;color:var(--ink2);margin-right:auto}
+  .iq .ed{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+  .iq .ed .ew{flex:1 1 180px;width:auto;margin:0;padding:8px 10px;font-size:13.5px;background:#fff}
+  .iq .ed .chk{display:inline-flex;align-items:center;gap:6px;font-weight:400;
+               font-size:13px;color:var(--ink2);margin:0;cursor:pointer;white-space:nowrap}
+  .iq .ed .chk input{width:auto;padding:0;margin:0}
+  .iq .ed .ax{margin-top:0}
+  .iq .ed .u{flex:1 1 100%;margin-top:2px}
+  .iq .r{color:var(--ink2);font-size:12.5px;display:block;margin-top:3px}
+  /* 위쪽 바로가기 목록의 li a 규칙(display:block)이 여기까지 먹어서
+     「글 보기」가 줄을 바꾸고 밑줄까지 그었다. 여기서는 글 속의 말로 되돌린다. */
+  .iq .r a{display:inline;padding:0;border:0;color:var(--ink);margin-left:5px;
+           text-decoration:underline}
+  .guide{margin-top:26px;padding-top:22px;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink2)}
+  .guide h3{margin:0 0 4px;font-size:15px;color:var(--ink)}
+  .guide h3 span{font-weight:500;font-size:13px;color:var(--muted)}
+  .guide a.mk{display:inline-block;margin:12px 0 4px;padding:11px 18px;border-radius:10px;
+              background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:14px}
+  .guide a.mk:hover{background:#000}
+  .guide ol{margin:14px 0 0;padding-left:20px;line-height:1.85}
+  .guide ol li{margin-bottom:12px}
+  .guide table{border-collapse:collapse;margin:8px 0 6px;font-size:13px;width:100%}
+  .guide td{border:1px solid var(--line);padding:7px 10px;vertical-align:top}
+  .guide td:first-child{width:38%;background:var(--soft);color:var(--muted);font-weight:700;white-space:nowrap}
+  .guide code{background:var(--soft);border:1px solid var(--line);border-radius:5px;
+              padding:1px 6px;font-size:12.5px;font-family:Consolas,monospace}
+  .guide p.warn{margin:12px 0 0;padding:10px 12px;background:#fff6f2;border-radius:9px;
+                color:#9a3412;font-size:12.5px;line-height:1.8}
+  @media (max-width:520px){ .guide td:first-child{width:auto;white-space:normal} }
+  /* 숫자 */
+  .stats{margin:2px 0 24px;padding:18px 18px 16px;background:var(--soft);border-radius:12px}
+  .stats .shead{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .stats h2{margin:0;color:var(--ink);font-size:15px;letter-spacing:0}
+  .stats h2 span{font-weight:500;font-size:12.5px;color:var(--muted)}
+  .stats .shead button{margin:0}
+  .stats .none{color:var(--muted);font-size:13px;margin:8px 0}
+  .stats .sbtns{display:flex;gap:6px;flex:none}
+  .ssum{margin-top:8px;font-size:13.5px;color:var(--ink2);line-height:1.7}
+  .ssum b{color:var(--ink);font-weight:800}
+  .ssum .e{color:#b3261e;font-weight:700}
+  #sfold{margin-top:6px}
+  .sig{list-style:none;margin:12px 0 12px;padding:0;border:0}
+  .sig li{padding:6px 0 6px 22px;position:relative;font-size:14px;border:0}
+  .sig li::before{content:"";position:absolute;left:4px;top:13px;width:9px;height:9px;border-radius:50%;background:#b8c0cc}
+  .sig li.ok::before{background:#5f9e00}.sig li.mid::before{background:#e3a008}.sig li.bad::before{background:#c2410c}
+  .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:4px 0 8px}
+  .tile{background:#fff;border-radius:10px;padding:10px 12px}
+  .tk{font-size:12px;color:var(--muted);font-weight:700}
+  .tv{font-size:20px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+  .ts{font-size:12px;color:var(--muted)}.ts.up{color:#3f6b1f}.ts.down{color:#b3261e}
+  .shint{font-size:12px;color:var(--muted);margin:6px 0 10px}
+  .chart{background:#fff;border-radius:10px;padding:10px 12px 6px;margin-bottom:8px}
+  .chart .ct{font-size:13px;font-weight:700;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .chart .ct span{font-weight:500;color:var(--muted);font-size:12px}
+  .chart svg{width:100%;height:110px;display:block;margin-top:6px;overflow:visible}
+  .chart .xa{display:flex;justify-content:space-between;font-size:11px;color:#8b939e;margin-top:2px}
+  .chart .bar{fill:#6b8f2e}.chart .bar:hover{fill:#111418}
+  .chart .ln{fill:none;stroke:#6b8f2e;stroke-width:2;vector-effect:non-scaling-stroke}
+  .chart .dot{fill:#6b8f2e}.chart .dot:hover{fill:#111418}
+  .chart .base{stroke:#d7dce4;stroke-width:1;vector-effect:non-scaling-stroke}
+  .chart .ax{font-size:11px;fill:#8b939e}
+  .slists{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:8px}
+  .slist{background:#fff;border-radius:10px;padding:10px 12px;min-width:0}
+  .slist.wide{margin-top:8px}
+  .slist h3{margin:0 0 6px;font-size:13px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .slist ol{margin:0;padding-left:18px;border:0;font-size:12.5px}
+  .slist li{padding:3px 0;border:0;display:flex;justify-content:space-between;gap:10px;min-width:0}
+  .slist li a,.slist li span{display:inline;padding:0;border:0;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .slist li b{flex:none;font-weight:600;color:var(--muted);font-size:12px;text-align:right}
+  .slist .mini{width:auto;margin:0;padding:4px 10px;font-size:12px;border-radius:8px;background:#fff;color:var(--ink2);border:1px solid var(--line)}
+  .serr{margin-top:10px;background:#fff6f2;border-radius:10px;padding:10px 12px;font-size:13px;color:#9a3412}
+  .serr ul{border:0;padding-left:18px;list-style:disc}.serr li{border:0;padding:2px 0}
+  .slinks{margin-top:12px;font-size:12.5px;color:var(--muted)}
+  .slinks a{color:var(--ink2);margin-left:8px}
+  @media (max-width:560px){ .tiles{grid-template-columns:1fr 1fr} .slists{grid-template-columns:minmax(0,1fr)}
+    .stats{padding:14px 12px} .stats .shead button{padding:7px 10px;font-size:12.5px}
+    .stats .shead{align-items:flex-start} .stats h2 span{display:block;margin-top:2px}
+    .slist.wide li{flex-wrap:wrap;gap:0 10px} .slist.wide li b{text-align:left} }
+  /* 블로그 올리기 창 */
+  .bp{position:fixed;inset:0;z-index:50;background:rgba(17,20,24,.45);display:flex;align-items:center;justify-content:center;padding:16px}
+  .bp[hidden]{display:none}
+  .bp-box{background:#fff;border-radius:14px;width:100%;max-width:620px;max-height:calc(100vh - 32px);overflow:auto;padding:18px 20px 16px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+  .bp-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+  .bp-h b{font-size:16px}
+  .bp-x{margin:0;background:none;color:var(--muted);padding:4px 8px;font-size:16px}
+  #p-runs > footer{flex-wrap:wrap}
+  .up-l{font-size:13px;color:var(--ink2);margin:0 0 10px;line-height:1.6}
+  .up-k{display:block;font-size:12.5px;font-weight:700;color:var(--ink2);margin:10px 0 4px}
+  #blBox input{margin:0;padding:8px 10px;font-size:13.5px;background:#fff}
+  #upF{margin:0;padding:8px 10px;font-size:13px;background:var(--soft)}
+  .up-list{list-style:none;margin:10px 0 0;padding:0;border:0}
+  .up-list li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) auto;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid #eef1f4;font-size:13px}
+  .up-list li input{margin:0;padding:6px 8px;font-size:12.5px;background:#fff}
+  .up-list .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .up-list .nm small{color:var(--muted);font-size:11.5px}
+  .up-list .st{font-size:12px;color:var(--muted);white-space:nowrap;max-width:200px;overflow:hidden;text-overflow:ellipsis}
+  .up-list .st.ok{color:#3f6b1f}.up-list .st.err{color:#b3261e}
+  .up-list li.skip{opacity:.6}
+  .up-r{display:flex;align-items:center;gap:10px;margin-top:12px;flex-wrap:wrap}
+  .up-r button{margin:0}
+  .up-r .msg:empty{display:none}
+  .bp-x:hover{background:var(--soft);color:var(--ink)}
+  .bp-steps{list-style:none;margin:0;padding:0;border:0}
+  .bp-steps > li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:start;padding:12px 0;border-bottom:1px solid #eef1f4}
+  .bp-steps > li[hidden]{display:none}
+  .bp-n{width:24px;height:24px;border-radius:50%;background:#03c75a;color:#fff;font-weight:800;font-size:13px;display:grid;place-items:center;margin-top:2px}
+  .bp-l{font-size:13px;color:var(--ink2);margin-bottom:5px}
+  .bp-v{font-size:13.5px;background:var(--soft);border-radius:8px;padding:7px 10px;white-space:pre-wrap;word-break:break-all;line-height:1.6}
+  .bp-body{max-height:130px;overflow:auto;font-size:12.5px}
+  #bpI{display:block;max-width:100%;max-height:140px;border-radius:8px;border:1px solid var(--line)}
+  .bp-steps button{margin:0;padding:8px 14px;font-size:13px;background:#03c75a;color:#fff;border-radius:8px;white-space:nowrap}
+  .bp-steps button:hover{background:#02a84b}
+  .bp-steps button.ok{background:#111418}
+  .bp-steps button.sub{background:#fff;color:var(--ink2);border:1px solid var(--line)}
+  .bp-2{display:flex;flex-direction:column;gap:6px}
+  .bp-2[hidden],.bp-steps button[hidden],#bpI[hidden]{display:none}
+  .bp-f{margin:12px 0 0;font-size:12.5px;color:var(--muted);line-height:1.7}
+  @media (max-width:560px){ .bp-steps > li{grid-template-columns:24px minmax(0,1fr)} .bp-steps > li > button,.bp-2{grid-column:2} }
+  /* ════ 관리실 작업판 (열쇠를 넣은 뒤) ════ */
+  body.in{padding:0;background:#eef1f5}
+  body.in .card{max-width:none;margin:0;padding:0;border-radius:0;background:transparent;box-shadow:none}
+  body.in .card > h1,body.in .card > p.sub{display:none}
+  .tb{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:14px;
+      height:54px;padding:0 18px;background:#111418;color:#fff}
+  .tb-l,.tb-r{display:flex;align-items:center;gap:12px;min-width:0}
+  .tb-t{font-size:15.5px;letter-spacing:-.01em;white-space:nowrap}
+  .tb-t::before{content:"";display:inline-block;width:9px;height:9px;border-radius:3px;background:#8ed600;margin-right:8px;vertical-align:1px}
+  .tb-clock{font-size:13px;color:#aab3bf;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .pill{font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:99px;background:#2a3038;color:#cfd6df;white-space:nowrap;
+        overflow:hidden;text-overflow:ellipsis;min-width:0}
+  .pill.ok{background:#27410a;color:#c8f080}.pill.mid{background:#4a3a0a;color:#ffd666}.pill.bad{background:#4d1712;color:#ffb4a8}
+  .tb-r a{color:#cfd6df;text-decoration:none;font-size:13px;font-weight:600;white-space:nowrap}
+  .tb-r a:hover{color:#fff}
+  .tb-r button{margin:0;padding:6px 11px;font-size:12.5px;background:#2a3038;color:#cfd6df;border-radius:8px}
+  .tb-r button:hover{background:#3a414b;color:#fff}
+
+  .wrap{display:grid;grid-template-rows:auto minmax(290px,.92fr) minmax(300px,1fr);gap:12px;
+        height:calc(100vh - 54px);min-height:760px;padding:12px 14px 14px}
+  .kbar{background:#fff;border:1px solid #e1e6ec;border-radius:12px;padding:10px 12px 12px}
+  .kbar-h{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+  .kbar-h h2,.pn h2{margin:0;font-size:14px;color:var(--ink);letter-spacing:0;white-space:nowrap}
+  .kbar-h h2 span{font-weight:500;font-size:12px;color:var(--muted);margin-left:4px}
+  .kbar-a{display:flex;align-items:center;gap:10px;min-width:0}
+  .kbar-a .msg,.pn .msg{margin:0;font-size:12.5px}
+  button.sm{margin:0;padding:6px 12px;font-size:12.5px;border-radius:8px;background:#fff;color:var(--ink2);border:1px solid var(--line);flex:none}
+  button.sm:hover{border-color:var(--ink);color:var(--ink);background:#fff}
+  button.sm:disabled{opacity:.5;cursor:default}
+  .kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+  .kp{background:var(--soft);border-radius:10px;padding:9px 11px 8px;min-width:0;position:relative}
+  .kp .k{font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .kp .v{font-size:22px;font-weight:800;letter-spacing:-.02em;line-height:1.25;margin-top:1px;white-space:nowrap}
+  .kp .v small{font-size:13px;font-weight:700;color:var(--muted);margin-left:2px}
+  .kp .s{font-size:11.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .kp .s.up{color:#3f6b1f}.kp .s.down{color:#b3261e}
+  .kp svg{position:absolute;right:10px;top:12px;width:64px;height:22px;overflow:visible}
+  .kp svg polyline{fill:none;stroke:#8ed600;stroke-width:2;vector-effect:non-scaling-stroke}
+  .kbar .none{margin:4px 0;color:var(--muted);font-size:13px}
+
+  .ra{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,1fr);gap:12px;min-height:0}
+  .rb{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1.2fr);gap:12px;min-height:0}
+  .pn{background:#fff;border:1px solid #e1e6ec;border-radius:12px;display:flex;flex-direction:column;min-height:0;min-width:0;overflow:hidden}
+  .pn > header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 14px 9px;border-bottom:1px solid #eef1f4;flex:none}
+  .pn .ph{font-size:12px;color:var(--muted);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+  .pn .bd{flex:1;min-height:0;overflow:auto;padding:8px 14px 10px}
+  .pn > footer{display:flex;align-items:center;gap:10px;padding:8px 14px;border-top:1px solid #eef1f4;flex:none}
+  .pn > footer .fl{margin-left:auto;font-size:12.5px;color:var(--ink2);white-space:nowrap}
+  .pn .none{color:var(--muted);font-size:13px;padding:8px 0;border:0}
+  .pn ul{border:0}
+
+  .runs li{display:grid;grid-template-columns:12px 64px minmax(0,1fr);gap:4px 8px;align-items:baseline;padding:7px 0;border-bottom:1px solid #f0f2f5;font-size:13px}
+  .runs li:last-child{border-bottom:0}
+  .runs .dt{width:9px;height:9px;border-radius:50%;background:#c3cad3;align-self:center}
+  .runs .dt.ok{background:#5f9e00}.runs .dt.bad{background:#c2410c}.runs .dt.run{background:#2f6fd6;box-shadow:0 0 0 3px #d6e4fb}
+  .runs .dt.wait{background:#fff;border:2px solid #c3cad3}
+  .runs .tm{font-weight:800;font-variant-numeric:tabular-nums}
+  .runs .nm b{font-weight:700}
+  .runs .nm span{display:block;color:var(--muted);font-size:12px}
+  .runs .nm a{color:inherit}
+
+  .inbox .iform input{margin:0 0 6px;padding:9px 11px;font-size:14px;background:#fff}
+  .inbox .row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .inbox .chk{display:inline-flex;align-items:center;gap:6px;font-weight:400;font-size:13px;color:var(--ink2);margin:0;cursor:pointer;white-space:nowrap}
+  .inbox .chk input{width:auto;padding:0;margin:0}
+  .inbox #isend{margin:0;padding:8px 18px;font-size:13.5px}
+  .inbox #im{margin-top:6px}
+  .inbox #im:empty{display:none}
+  .dash-in .iq,.pn .iq{border-top:1px solid var(--line);margin-top:10px}
+  .pn .iq li{padding:8px 2px;font-size:13px}
+
+  .todo li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #f0f2f5;font-size:13.5px;line-height:1.55}
+  .todo li:last-child{border-bottom:0}
+  .todo .ic{flex:none;width:22px;height:22px;border-radius:7px;display:grid;place-items:center;font-size:12px;font-weight:800;margin-top:1px}
+  .todo .ic.bad{background:#fde2e1;color:#a01b13}.todo .ic.mid{background:#fff3cd;color:#8a6100}
+  .todo .ic.ok{background:#e2f5d8;color:#3f6b1f}.todo .ic.info{background:#e7ebf0;color:var(--ink2)}
+  .todo .tx{flex:1;min-width:0}
+  .todo .tx span{display:block;color:var(--muted);font-size:12px}
+  .todo .ta{display:flex;gap:6px;flex-wrap:wrap;margin-top:5px}
+  .todo .ta a,.todo .ta button{margin:0;padding:4px 10px;font-size:12px;border-radius:7px;background:#fff;color:var(--ink2);
+        border:1px solid var(--line);text-decoration:none;font-weight:700;display:inline-block}
+  .todo .ta a:hover,.todo .ta button:hover{border-color:var(--ink);color:var(--ink);background:#fff}
+  .todo .gq{list-style:none;margin:2px 0 4px;padding:0;width:100%;min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:4px}
+  .todo .gq li{min-width:0;display:flex;align-items:center;gap:8px;padding:5px 8px;border:1px solid #eef0f3;border-radius:8px;background:#fafbfc;font-size:12.5px;line-height:1.4}
+  .todo .gq li b{flex:none;width:18px;color:var(--muted);font-weight:700;text-align:right}
+  .todo .gq li span{flex:1;min-width:0;display:block;color:var(--ink);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .todo .gq li button{flex:none}
+  .todo .gq li.on{background:#f1f8ec;border-color:#dcebcf}
+  .todo .gq li.on span{color:var(--muted)}
+  .todo .gq li.on button{color:#3f6b1f;border-color:#cfe3bf}
+
+  .tabs{display:flex;gap:4px;flex-wrap:nowrap;overflow-x:auto;min-width:0}
+  .tabs button{margin:0;padding:4px 10px;font-size:12px;border-radius:99px;background:transparent;color:var(--muted);border:1px solid transparent;white-space:nowrap;font-weight:700}
+  .tabs button:hover{background:var(--soft);color:var(--ink)}
+  .tabs button.on{background:#111418;color:#fff}
+  #trend .chart{background:none;padding:4px 0 0;margin:0}
+  #trend .chart svg{height:calc(100% - 44px);min-height:120px}
+  #trend{display:flex;flex-direction:column}
+  #trend .chart{flex:1;display:flex;flex-direction:column}
+  #trend .note{font-size:11.5px;color:var(--muted);margin:6px 0 0}
+  #tops ol{margin:0;padding-left:20px;font-size:13px;border:0}
+  #tops li{padding:5px 0;border-bottom:1px solid #f0f2f5;display:flex;justify-content:space-between;gap:10px;min-width:0}
+  #tops li a,#tops li span{display:inline;padding:0;border:0;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-decoration:none}
+  #tops li a:hover{text-decoration:underline;background:none}
+  #tops li b{flex:none;font-weight:600;color:var(--muted);font-size:12px}
+
+  #p-list header input{width:auto;flex:1;max-width:200px;padding:6px 10px;font-size:13px}
+  .chips{display:flex;gap:5px;flex-wrap:wrap;padding:8px 14px 2px;flex:none}
+  .chips button{margin:0;padding:3px 9px;font-size:12px;border-radius:99px;background:var(--soft);color:var(--ink2);font-weight:700}
+  .chips button:hover{background:#e3e8ee;color:var(--ink)}
+  .chips button.on{background:#111418;color:#fff}
+  .chips button i{font-style:normal;font-weight:500;opacity:.7;margin-left:3px}
+  .al li{display:grid;grid-template-columns:62px minmax(0,1fr) auto;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid #f0f2f5;font-size:13px}
+  .al li.none{display:block}
+  .al .d{font-size:12px;color:var(--muted);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .al .t{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .al .t i{font-style:normal;display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:1px}
+  .al .x{display:flex;gap:4px}
+  .al .x a{display:inline-block;padding:2px 8px;font-size:12px;border:1px solid var(--line);border-radius:6px;color:var(--ink2);text-decoration:none;font-weight:700;border-bottom:1px solid var(--line)}
+  .al .x a:hover{border-color:var(--ink);color:var(--ink);background:#fff}
+  .al .x button.bl{margin:0;padding:2px 8px;font-size:12px;border:1px solid #03c75a;border-radius:6px;background:#fff;color:#03a14a;font-weight:700}
+  .al .x button.bl:hover{background:#03c75a;color:#fff}
+  .al .x button.bl.done{border-color:var(--line);color:#8b939e;background:#f4f6f9}
+  .al .x button.bl.done:hover{background:#e7ebf0;color:var(--ink)}
+  details.how{font-size:12.5px;color:var(--muted);line-height:1.8;margin:0}
+  details.how summary{cursor:pointer;font-weight:700;color:var(--ink2)}
+  .serr{background:#fff6f2;border-radius:8px;padding:8px 10px;font-size:12.5px;color:#9a3412;margin-top:8px}
+  .serr ul{border:0;padding-left:18px;list-style:disc;margin:4px 0 0}.serr li{border:0;padding:1px 0}
+
+  @media (max-width:1199px){
+    .wrap{height:auto;min-height:0;grid-template-rows:none}
+    .kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .ra,.rb{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+    .pn{max-height:440px}
+    #p-todo,#p-list{grid-column:1 / -1}
+    #p-trend .bd{min-height:220px}
+  }
+  @media (max-width:720px){
+    .tb{height:auto;flex-wrap:wrap;padding:10px 12px;gap:8px}
+    .tb-l{flex-wrap:wrap;gap:6px 10px}
+    .tb-r{width:100%;justify-content:space-between;gap:6px} .tb-r a{font-size:12.5px}
+    .wrap{padding:10px;gap:10px}
+    .kbar-h{flex-wrap:wrap}
+    .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .kp .v{font-size:19px}
+    .ra,.rb{grid-template-columns:minmax(0,1fr)}
+    #p-todo,#p-list{grid-column:auto}
+    .pn{max-height:none}
+    .pn .bd{max-height:360px}
+    #p-inbox{order:-1}
+  }
+  .pn > .tabs{padding:8px 12px 0;flex-wrap:wrap;gap:4px;flex:none;overflow:visible}
+  #tops .tag{font-style:normal;display:inline-block;font-size:11px;font-weight:700;padding:1px 6px;border-radius:5px;background:var(--soft);color:var(--ink2);margin-right:6px;vertical-align:1px}
+  #tops .tag.b{background:#edf6dc;color:#2f5500}
+  #tops .hb{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:2px;align-items:end;height:90px;margin:8px 0 2px}
+  #tops .hb i{display:block;background:#8ed600;border-radius:2px 2px 0 0;min-height:2px}
+  #tops .hx{display:flex;justify-content:space-between;font-size:11px;color:#8b939e}
+  #tops .dv{display:grid;grid-template-columns:64px minmax(0,1fr) 48px;gap:8px;align-items:center;font-size:13px;padding:4px 0}
+  #tops .dv s{display:block;height:10px;border-radius:5px;background:#8ed600;text-decoration:none}
+  #tops .sub{font-size:12px;color:var(--muted);margin:12px 0 2px;font-weight:700}
+  #tops .note{font-size:12px;color:var(--muted);margin:8px 0 0;line-height:1.6}
+  .kpis{grid-template-columns:repeat(8,minmax(0,1fr))}
+  .kp .v{font-size:21px}
+  @media (max-width:1199px){ .kpis{grid-template-columns:repeat(4,minmax(0,1fr))} }
+  @media (max-width:720px){ .kpis{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  .pn.inbox{padding:0;margin:0;background:#fff}
+  .runs .dt{align-self:start;margin-top:7px}
+  .runs .nm a{display:inline;padding:0;border:0;color:var(--muted);text-decoration:underline}
+  .runs .nm a:hover{background:none;color:var(--ink)}
+  .pn > .tabs button{padding:3px 9px;font-size:12px}
+  /* 오늘 올릴 영상 — 맨 위 띠. 영상 하나와 받기·복사 단추, 지난 영상은 접어 둔다 */
+  .wrap{grid-template-rows:auto auto minmax(260px,.92fr) minmax(280px,1fr)}
+  #p-shorts .bd{padding:10px 14px;overflow:visible}
+  .sv{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center}
+  .sv-pic{position:relative;width:64px;aspect-ratio:9/16;border-radius:8px;overflow:hidden;background:#111;border:0;padding:0;margin:0;cursor:pointer}
+  .sv-pic img,.sv-pic video{width:100%;height:100%;object-fit:cover;display:block}
+  .sv-pic i{position:absolute;left:0;right:0;bottom:0;padding:3px 0;font-style:normal;font-size:11px;color:#fff;background:rgba(0,0,0,.6);text-align:center}
+  .sv-pic.big{width:220px}
+  .sv-meta{font-size:12.5px;color:var(--muted);margin:0 0 5px}
+  .sv-meta b{color:var(--ink)}
+  .sv-r{display:flex;align-items:flex-start;gap:10px;padding:6px 0;border-top:1px solid #f0f2f5}
+  .sv-r .k{flex:none;width:30px;font-size:12px;font-weight:700;color:var(--muted);padding-top:2px}
+  .sv-r .v{flex:1;min-width:0;font-size:13.5px;color:var(--ink);word-break:keep-all}
+  .sv-r .v.t{font-weight:700}
+  .sv-r .v.d{color:var(--ink2);white-space:pre-line;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+  .sv-r .v.d.open{display:block}
+  .sv-a{display:flex;flex-direction:column;gap:8px;align-items:stretch}
+  .sv-a button{margin:0;padding:10px 16px;font-size:13.5px;border-radius:9px;white-space:nowrap}
+  .sv-a button.done{background:#e8f5d0;color:#3f6212;border-color:#bfe08a}
+  .sv-a .msg{font-size:12px;max-width:150px}
+  .sv-more{margin-top:8px;font-size:13px}
+  .sv-more summary{cursor:pointer;color:var(--ink2);font-weight:700;font-size:12.5px}
+  .sv-old{list-style:none;margin:6px 0 0;padding:0;max-height:220px;overflow:auto}
+  .sv-old li{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:8px;align-items:center;padding:5px 0;border-bottom:1px dashed #eef1f4}
+  .sv-old .dt{color:var(--muted);font-size:12px}
+  .sv-old .tt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .sv-old .ok{color:#3f6212;font-size:12px;font-weight:700}
+  .sv-how{font-size:12.5px;color:var(--ink2)}
+  .sv-how ol{margin:6px 0 4px;padding-left:18px}
+  @media (max-width:1199px){ .wrap{grid-template-rows:none} }
+  @media (max-width:720px){
+    .sv{grid-template-columns:84px minmax(0,1fr);gap:12px;align-items:start}
+    .sv-pic{width:84px}
+    .sv-a{grid-column:1 / -1;flex-direction:row}
+    .sv-a button{flex:1}
+    .sv-a .msg{max-width:none}
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>요모조모 관리실</h1>
+  <p class="sub">고칠 쪽을 고르면, 사이트 화면 그대로 글을 손볼 수 있습니다.</p>
+
+  <div id="gate">
+    <!-- 브라우저 암호 관리자가 알아보고 저장하도록 제대로 된 form 으로 둔다.
+         그래야 엣지·크롬이 다른 기기로 옮겨줘서, 휴대폰에서 자동으로 채워진다. -->
+    <form id="f" autocomplete="on" action="#" method="post">
+      <input id="u" name="username" type="text" autocomplete="username"
+             value="yomojomo-admin" readonly
+             style="position:absolute;left:-9999px" tabindex="-1" aria-hidden="true">
+      <label for="k">열쇠</label>
+      <input id="k" name="password" type="password" autocomplete="current-password"
+             placeholder="열쇠를 붙여넣으세요">
+      <button id="go" type="submit">들어가기</button>
+    </form>
+    <div class="msg" id="m">열쇠는 이 브라우저 안에만 저장됩니다. 어디로도 보내지 않습니다.<br>
+      「암호를 저장할까요?」가 뜨면 <b>저장</b>을 누르세요. 휴대폰에서도 자동으로 채워집니다.</div>
+
+    <!-- 열쇠 만드는 법. 여기 안 적어두면 매번 다른 데서 찾아야 한다. -->
+    <div class="guide">
+      <h3>열쇠가 없으신가요? <span>— 처음 한 번, 5분</span></h3>
+      <p class="warn">먼저 깃헙에 <b>marketingk5299-arch</b> 계정으로 로그인돼 있어야 합니다.</p>
+      <a class="mk" href="https://github.com/settings/personal-access-tokens/new"
+         target="_blank" rel="noopener">깃헙에서 열쇠 만들기 ↗</a>
+      <ol>
+        <li>위 단추를 누르면 새 창이 열립니다.</li>
+        <li>이렇게 채웁니다.
+          <table>
+            <tr><td>Token name</td><td><code>yomojomo-admin</code></td></tr>
+            <tr><td>Expiration</td><td>1년 (또는 No expiration)</td></tr>
+            <tr><td>Repository access</td><td><b>Only select repositories</b></td></tr>
+          </table>
+        </li>
+        <li><b>Repository access</b> 에서 <b>[Select repositories ▾]</b> 를 눌러
+          <code>yomojomo</code> 를 고릅니다. 이걸 안 하면 다음으로 못 넘어갑니다.</li>
+        <li>아래 <b>Permissions</b> 에서 <b>[+ Add permissions]</b> 를 누릅니다.
+          목록이 길어서 눈으로 찾지 말고 <b>Search 칸에 쳐서</b> 찾으세요.
+          <table>
+            <tr><td><code>contents</code> 치고</td><td><b>Contents</b> 체크</td></tr>
+            <tr><td><code>actions</code> 치고</td><td><b>Actions</b> 체크</td></tr>
+          </table>
+          창을 닫으면 두 줄이 생깁니다. 각 줄 오른쪽을 <b>Read and write</b> 로 바꿉니다.
+          다른 건 아무것도 더하지 마세요.
+        </li>
+        <li>맨 아래 <b>Generate token</b> 을 누릅니다.</li>
+        <li><code>github_pat_</code> 로 시작하는 긴 글자가 나옵니다. 복사해서 <b>맨 위 열쇠 칸</b>에 붙여넣고 [들어가기].</li>
+      </ol>
+      <p class="warn">그 화면을 닫으면 열쇠를 다시 볼 수 없습니다. <b>만들자마자 바로 붙여넣으세요.</b><br>
+        이 글자는 비밀번호와 같습니다. 남에게 보내거나 캡처하지 마세요.</p>
+    </div>
+  </div>
+
+  <div id="bp" class="bp" hidden>
+    <div class="bp-box" role="dialog" aria-label="네이버 블로그에 올리기">
+      <div class="bp-h"><b>네이버 블로그에 올리기</b><button type="button" class="bp-x" aria-label="닫기">✕</button></div>
+      <ol class="bp-steps">
+        <li><span class="bp-n">1</span><div class="bp-c"><div class="bp-l">제목 → 블로그 <b>제목 칸</b>에 붙여넣기</div><div class="bp-v" id="bpT"></div></div><button type="button" data-c="t">제목 복사</button></li>
+        <li id="bpIw"><span class="bp-n">2</span><div class="bp-c"><div class="bp-l">사진 → 제목 아래 <b>본문 첫 줄</b>에 붙여넣기 (「대표」가 떠야 목록 썸네일이 돼요)</div><img id="bpI" alt=""></div>
+          <div class="bp-2"><button type="button" data-c="i">사진 복사</button><button type="button" class="sub" data-c="d">파일로 받기</button></div></li>
+        <li><span class="bp-n">3</span><div class="bp-c"><div class="bp-l">본문 → 사진 <b>바로 아래 줄</b>을 클릭하고 붙여넣기</div><div class="bp-v bp-body" id="bpB"></div></div><button type="button" data-c="b">본문 복사</button></li>
+        <li><span class="bp-n">4</span><div class="bp-c"><div class="bp-l">「발행」 누르면 뜨는 <b>태그 칸</b>에 붙여넣기</div><div class="bp-v" id="bpG"></div></div><button type="button" data-c="g">태그 복사</button></li>
+        <li><span class="bp-n">5</span><div class="bp-c"><div class="bp-l" id="bpDoneL"></div></div><button type="button" id="bpDone" data-c="done">블로그에 올렸어요 ✓</button></li>
+      </ol>
+      <p class="bp-f">붙여넣기는 모두 <b>Ctrl+V</b>. 사진 붙여넣기가 안 되면 「파일로 받기」 → 블로그 도구 줄 「사진」으로 넣으세요.</p>
+    </div>
+  </div>
+
+  <div id="up" class="bp" hidden>
+    <div class="bp-box" role="dialog" aria-label="저장소에 파일 올리기">
+      <div class="bp-h"><b>저장소에 파일 올리기</b><button type="button" class="bp-x" data-x="up" aria-label="닫기">✕</button></div>
+      <p class="up-l">올릴것 폴더에서 파일을 고르면 이름을 보고 저장소 안 자리를 정합니다. 자리가 틀리면 그 칸에서 고치세요.
+        다 올린 뒤 <b>「사이트 다시 짓기」</b>를 눌러야 사이트에 반영됩니다. (깃허브 웹에 올리는 것과 같은 일입니다)</p>
+      <input type="file" id="upF" multiple>
+      <ul class="up-list" id="upL"></ul>
+      <div class="up-r"><button type="button" id="upGo" disabled>올리기</button><button type="button" class="sub" id="upRb" hidden>사이트 다시 짓기</button><span class="msg" id="upM"></span></div>
+      <p class="bp-f">articles.json · corrections.json · terms.json · inbox.json · editor.json · editor-log.json · market-history.json 은 손으로 올리지 않습니다. 자동 작업이 적는 파일(market.json · stats.json · images.json 등)도 마찬가지입니다. 골라도 건너뜁니다.</p>
+    </div>
+  </div>
+
+  <div id="bl" class="bp" hidden>
+    <div class="bp-box" role="dialog" aria-label="배너 링크">
+      <div class="bp-h"><b>배너 링크</b><button type="button" class="bp-x" data-x="bl" aria-label="닫기">✕</button></div>
+      <p class="up-l">글 속 배너를 눌렀을 때 가는 주소입니다. 비워 두면 그 배너는 글에 안 들어갑니다.
+        저장한 뒤 <b>「사이트 다시 짓기」</b>를 눌러야 글에 반영됩니다.</p>
+      <div id="blBox"></div>
+      <div class="up-r"><button type="button" id="blGo">저장</button><button type="button" class="sub" id="blRb" hidden>사이트 다시 짓기</button><span class="msg" id="blM"></span></div>
+    </div>
+  </div>
+
+  <div id="room" hidden>
+    <header class="tb">
+      <div class="tb-l">
+        <b class="tb-t">요모조모 관리실</b>
+        <span class="tb-clock" id="clock"></span>
+        <span class="pill" id="busy">작업 상태를 보는 중…</span>
+      </div>
+      <nav class="tb-r">
+        <a href="/" target="_blank" rel="noopener">사이트 ↗</a>
+        <a href="/?edit=1">홈 고치기</a>
+        <a href="/notes/?edit=1">편집 노트</a>
+        <a href="/corrections/?edit=1">정정 기록</a>
+        <button type="button" id="out">나가기</button>
+      </nav>
+    </header>
+
+    <main class="wrap">
+      <section class="kbar">
+        <div class="kbar-h">
+          <h2>오늘의 숫자 <span id="sat"></span></h2>
+          <div class="kbar-a"><span class="msg" id="sm"></span><button type="button" class="sm" id="sgo">숫자 새로 받기</button></div>
+        </div>
+        <div class="kpis" id="kpi"><p class="none">숫자를 불러오는 중…</p></div>
+      </section>
+
+      <div class="rv">
+        <section class="pn" id="p-shorts">
+          <header><h2>오늘 올릴 영상</h2><span class="ph" id="svn">매일 아침 10시 40분에 1편</span></header>
+          <div class="bd" id="sv"><p class="none">영상을 불러오는 중…</p></div>
+          <footer>
+            <details class="how sv-how"><summary>유튜브에 올리는 법</summary>
+              <ol>
+                <li><b>[영상 받기]</b>를 누릅니다. 휴대폰이면 사진첩이나 파일에 저장됩니다.</li>
+                <li>유튜브 앱에서 <b>+</b> 를 누르고 <b>쇼츠</b>로 그 영상을 고릅니다.</li>
+                <li>여기서 <b>[복사]</b> 한 제목을 제목 칸에, 설명을 설명 칸에 붙여 넣습니다.</li>
+                <li>공개 설정에서 <b>예약</b>을 고르면 정한 시각에 공개됩니다. 처음 몰아 올릴 때는 하루 2~3편씩 풀리게 하세요.</li>
+                <li>올린 뒤 여기서 <b>[올렸어요]</b>를 누르면 다음 영상이 맨 위로 올라옵니다.</li>
+              </ol>
+              설명에는 영상에서 읽은 말이 그대로 들어 있습니다. 검색은 영상 속 소리 대신 이 글을 읽습니다.
+            </details>
+            <a class="fl" href="https://github.com/marketingk5299-arch/yomojomo/actions/workflows/shorts-daily.yml" target="_blank" rel="noopener">만드는 작업 ↗</a>
+          </footer>
+        </section>
+      </div>
+
+      <div class="ra">
+        <section class="pn" id="p-runs">
+          <header><h2>자동 작업</h2><span class="ph" id="nextrun"></span></header>
+          <div class="bd"><ul class="runs" id="runs"><li class="none">작업 기록을 불러오는 중…</li></ul></div>
+          <footer>
+            <button type="button" class="sm" id="rb">사이트 다시 짓기</button>
+            <button type="button" class="sm" id="upB">파일 올리기</button>
+            <button type="button" class="sm" id="blB">배너 링크</button>
+            <span class="msg" id="rbm"></span>
+            <a class="fl" href="https://github.com/marketingk5299-arch/yomojomo/actions" target="_blank" rel="noopener">전체 기록 ↗</a>
+          </footer>
+        </section>
+
+        <section class="pn inbox" id="p-inbox">
+          <header><h2>이 기사 어때</h2><span class="ph">몇 분 안에 판정 · 글은 다음 회차가</span></header>
+          <div class="bd">
+            <div class="iform">
+              <input id="iurl" type="url" placeholder="기사 주소를 붙여넣으세요" autocomplete="off">
+              <input id="iwhy" type="text" placeholder="뭐가 궁금하신가요 (안 적어도 됩니다)" autocomplete="off">
+              <div class="row">
+                <label class="chk"><input id="iurg" type="checkbox"> 이건 꼭</label>
+                <button id="isend" type="button">보내기</button>
+              </div>
+              <div class="msg" id="im"></div>
+            </div>
+            <ul class="iq" id="iqueue"></ul>
+          </div>
+        </section>
+
+        <section class="pn" id="p-todo">
+          <header><h2>오늘 할 일</h2><span class="ph" id="todon"></span></header>
+          <div class="bd"><ul class="todo" id="todo"><li class="none">불러오는 중…</li></ul></div>
+        </section>
+      </div>
+
+      <div class="rb">
+        <section class="pn" id="p-trend">
+          <header><h2>흐름 · 30일</h2><span class="ph" id="trendn"></span></header>
+          <div class="tabs" id="ttabs">
+            <button type="button" data-k="users" class="on">방문자</button>
+            <button type="button" data-k="posts">올린 글</button>
+            <button type="button" data-k="impressions">검색 노출</button>
+            <button type="button" data-k="clicks">검색 클릭</button>
+            <button type="button" data-k="indexed">색인</button>
+          </div>
+          <div class="bd" id="trend"></div>
+        </section>
+
+        <section class="pn" id="p-tops">
+          <header><h2>무엇이 읽히나</h2><span class="ph" id="topsn"></span></header>
+          <div class="tabs" id="otabs">
+            <button type="button" data-k="today" class="on">오늘 인기</button>
+            <button type="button" data-k="pages">7일 인기</button>
+            <button type="button" data-k="p28">30일 인기</button>
+            <button type="button" data-k="landing">첫 도착 쪽</button>
+            <button type="button" data-k="ways">들어온 길</button>
+            <button type="button" data-k="queries">검색어</button>
+            <button type="button" data-k="clicks">배너·링크</button>
+            <button type="button" data-k="devices">기기·시간</button>
+          </div>
+          <div class="bd" id="tops"></div>
+        </section>
+
+        <section class="pn" id="p-list">
+          <header><h2>글 <span class="ph" id="lcount"></span></h2>
+            <input id="lq" type="search" placeholder="제목으로 찾기" autocomplete="off">
+          </header>
+          <div class="chips" id="lcats"></div>
+          <div class="bd"><ul class="al" id="list"></ul></div>
+          <footer>
+            <details class="how"><summary>고치는 법</summary>
+              1. 글 오른쪽 「고치기」를 누르면 사이트 화면 그대로 열리고 글에 연두색 테두리가 생깁니다.<br>
+              2. 줄을 바꾸고 싶은 자리에 대고 <b>엔터</b>를 칩니다.<br>
+              3. 아래 검은 띠에서 <b>[저장하고 다시 짓기]</b>를 누릅니다.<br>
+              4. 1분쯤 뒤 <b>Ctrl+Shift+R</b> 하면 사이트에 그대로 보입니다.<br>
+              글자를 고치려면 <b>[글자도 고치기]</b>를 먼저 켜야 합니다. 그냥은 줄바꿈만 됩니다.
+            </details>
+          </footer>
+        </section>
+      </div>
+    </main>
+  </div>
+</div>
+
+<script>
+'use strict';
+var API = 'https://api.github.com/repos/marketingk5299-arch/yomojomo';
+var $ = function (i) { return document.getElementById(i); };
+function say(t, e) { $('m').textContent = t; $('m').className = 'msg' + (e ? ' err' : ''); }
+
+// 글 목록 — 오른쪽 아래 칸 안에서만 굴러간다. 분야 단추와 제목 찾기로 좁힌다.
+var ALL = [], LCAT = '';
+var BHREF = ["https://medicitax.com/","https://medicitax.com/","https://medicitax.com/","https://blog84174.tistory.com","https://www.coupang.com/vp/products/9207151371?itemId=27209395728&src=1139000&spec=10799999&addtag=400&ctag=9207151371&lptag=AF1206322&itime=20261002171259&pageType=PRODUCT&pageValue=9207151371&wPcid=17591950044520872394758&wRef=&wTime=20261002171259&redirect=landing&traceid=V0-101-707aa553d19e9d92&mcid=13a5f787edd946efb719d5c766986a46&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=","https://www.coupang.com/vp/products/9207151371?itemId=27209395728&src=1139000&spec=10799999&addtag=400&ctag=9207151371&lptag=AF1206322&itime=20261002171259&pageType=PRODUCT&pageValue=9207151371&wPcid=17591950044520872394758&wRef=&wTime=20261002171259&redirect=landing&traceid=V0-101-707aa553d19e9d92&mcid=13a5f787edd946efb719d5c766986a46&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam="];
+var BNG = [{"k":"세무","label":"세무 배너 (본문 2번째 절 뒤)","dflt":"https://medicitax.com/"},{"k":"제육","label":"제육 배너 (글 끝)","dflt":"https://www.coupang.com/vp/products/9207151371?itemId=27209395728&src=1139000&spec=10799999&addtag=400&ctag=9207151371&lptag=AF1206322&itime=20261002171259&pageType=PRODUCT&pageValue=9207151371&wPcid=17591950044520872394758&wRef=&wTime=20261002171259&redirect=landing&traceid=V0-101-707aa553d19e9d92&mcid=13a5f787edd946efb719d5c766986a46&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam="}];
+var CATK = { economy: ['경제', '#1668c7'], society: ['사회', '#6d4bd6'], living: ['생활', '#c2410c'],
+  policy: ['정책', '#9d2ba8'], technology: ['기술', '#0f8a63'], environment: ['환경', '#0a7f96'] };
+function isBasic(x) { return !x.p; }
+function drawCats() {
+  var n = { '': ALL.length, basic: 0 };
+  ALL.forEach(function (x) { if (isBasic(x)) n.basic++; else n[x.c] = (n[x.c] || 0) + 1; });
+  n.noblog = ALL.filter(function (x) { return !BLOG[x.s]; }).length;
+  var keys = [''].concat(Object.keys(CATK).filter(function (k) { return n[k]; }), n.basic ? ['basic'] : [], ['noblog']);
+  $('lcats').innerHTML = keys.map(function (k) {
+    var nm = k === '' ? '전체' : k === 'basic' ? '밑바탕' : k === 'noblog' ? '블로그 안 올린 것' : CATK[k][0];
+    return '<button type="button" data-k="' + k + '"' + (k === LCAT ? ' class="on"' : '') + '>' + nm + '<i>' + n[k] + '</i></button>';
+  }).join('');
+}
+function listNow(skipBlog) {
+  var q = ($('lq').value || '').trim().toLowerCase();
+  return ALL.filter(function (x) {
+    if (LCAT === 'noblog') { if (BLOG[x.s] && !skipBlog) return false; }
+    else if (LCAT === 'basic') { if (!isBasic(x)) return false; }
+    else if (LCAT && (isBasic(x) || x.c !== LCAT)) return false;
+    return !q || String(x.t || '').toLowerCase().indexOf(q) >= 0;
+  });
+}
+function drawList() {
+  var q = ($('lq').value || '').trim().toLowerCase();
+  var a = listNow();
+  $('lcount').textContent = (q || LCAT) ? a.length + ' / ' + ALL.length + '편' : ALL.length + '편';
+  $('list').innerHTML = a.length ? a.slice(0, 300).map(function (x) {
+    var ck = CATK[x.c], href = '/article/' + encodeURIComponent(x.s) + '/';
+    return '<li><span class="d">' + (x.p ? x.p.slice(6).replace('. ', '.') : '밑바탕') + '</span>'
+      + '<span class="t" title="' + esc0(x.t) + '"><i style="background:' + (ck ? ck[1] : '#9aa3ad') + '"></i>' + esc0(x.t) + '</span>'
+      + '<span class="x"><a href="' + href + '?edit=1">고치기</a><a href="' + href + '" target="_blank" rel="noopener">보기</a>'
+      + (BLOG[x.s]
+        ? '<button type="button" class="bl done" data-s="' + esc0(x.s) + '" title="' + esc0(BLOG[x.s]) + ' 블로그에 올림">✓ 올림</button>'
+        : '<button type="button" class="bl" data-s="' + esc0(x.s) + '" title="네이버 블로그에 올릴 것을 엽니다">블로그</button>')
+      + '</span></li>';
+  }).join('') : '<li class="none">맞는 글이 없습니다.</li>';
+}
+function todayP() { var d = kday(0); return d.slice(0, 4) + '. ' + d.slice(5, 7) + '. ' + d.slice(8, 10); }
+
+// ── 자동 작업 ─────────────────────────────────────────────
+// 깃허브에 남은 실행 기록을 그대로 읽는다. 짐작해서 채우지 않는다.
+var RUNS = null, RUNERR = '';
+// 예약은 정각을 피해 6분이다(2026-10-02). 해설은 30분 뒤 보험 실행이 한 번 더 뜨는데,
+// 앞 실행이 글을 썼으면 1분 안에 그냥 끝난다. 그건 여기 따로 적지 않는다(slotRun 이 가려낸다).
+var SLOTS = [
+  { h: 6, m: 6, f: 'daily.yml', nm: '해설 3편', sub: '아침 회차' },
+  { h: 8, m: 6, f: 'basics.yml', nm: '밑바탕 3편', sub: '아침 회차' },
+  { h: 9, m: 7, f: 'stats.yml', nm: '숫자 받기', sub: '방문자·검색·색인' },
+  { h: 18, m: 6, f: 'daily.yml', nm: '해설 3편', sub: '저녁 회차' },
+  { h: 20, m: 6, f: 'basics.yml', nm: '밑바탕 3편', sub: '저녁 회차' }
+];
+// 일요일에만 도는 것
+if (kst(Date.now()).getUTCDay() === 0) SLOTS.splice(3, 0, { h: 10, m: 17, f: 'recheck.yml', nm: '지난 주 글 다시 보기', sub: '일요일' });
+function kst(t) { return new Date(new Date(t).getTime() + 9 * 3600e3); }
+function hm(d) { return ('0' + d.getUTCHours()).slice(-2) + ':' + ('0' + d.getUTCMinutes()).slice(-2); }
+function wfOf(r) { return String(r.path || '').split('/').pop(); }
+function loadRuns() {
+  return gh('/actions/runs?per_page=60').then(function (j) {
+    RUNS = (j && j.workflow_runs) || []; RUNERR = '';
+  }).catch(function (e) { RUNS = RUNS || []; RUNERR = why(e); }).then(function () { drawRuns(); drawBusy(); drawTodo(); });
+}
+function slotRun(sl) {
+  // 오늘 그 회차 시각 이후에 시작된 그 작업의 실행 하나. 예약 실행은 5~20분 늦게 시작하는 것이 정상이다.
+  // 같은 회차에 실행이 둘이면(30분 뒤 보험 실행) 실제로 일한 쪽을 고른다:
+  // 도는 중인 것이 먼저, 그다음은 오래 돈 것. 보험 실행은 글이 이미 있으면 1분 안에 끝나므로 뒤로 밀린다.
+  var now = kst(Date.now()), today = now.toISOString().slice(0, 10);
+  var best = null, bestW = -1;
+  var weight = function (r) {
+    if (r.status !== 'completed') return 1e9;
+    return Math.max(0, new Date(r.updated_at || 0) - new Date(r.run_started_at || r.created_at));
+  };
+  (RUNS || []).forEach(function (r) {
+    if (wfOf(r) !== sl.f) return;
+    var t = kst(r.run_started_at || r.created_at);
+    if (t.toISOString().slice(0, 10) !== today) return;
+    var mins = t.getUTCHours() * 60 + t.getUTCMinutes(), at = sl.h * 60 + sl.m;
+    var nextAt = 24 * 60;
+    SLOTS.forEach(function (o) { if (o.f === sl.f && o.h * 60 + o.m > at) nextAt = Math.min(nextAt, o.h * 60 + o.m); });
+    if (mins < at - 5 || mins >= nextAt - 5) return;
+    var w = weight(r);
+    if (w > bestW) { best = r; bestW = w; }
+  });
+  return best;
+}
+function drawRuns() {
+  var now = kst(Date.now()), nowM = now.getUTCHours() * 60 + now.getUTCMinutes();
+  var h = SLOTS.map(function (sl) {
+    var at = sl.h * 60 + sl.m, r = slotRun(sl), cls = 'wait', txt = '';
+    if (r) {
+      var t = kst(r.run_started_at || r.created_at), dur = '';
+      if (r.status === 'completed' && r.updated_at) dur = ' · ' + Math.max(1, Math.round((new Date(r.updated_at) - new Date(r.run_started_at || r.created_at)) / 60000)) + '분';
+      if (r.status !== 'completed') { cls = 'run'; txt = hm(t) + '에 시작 · 도는 중'; }
+      else if (r.conclusion === 'success') { cls = 'ok'; txt = hm(t) + ' 시작 · 끝남' + dur; }
+      else { cls = 'bad'; txt = hm(t) + ' · ' + (r.conclusion === 'cancelled' ? '취소됨' : '실패') + dur; }
+      txt = '<a href="' + esc0(r.html_url) + '" target="_blank" rel="noopener">' + txt + '</a>';
+    } else if (nowM < at) { txt = '아직 (예정)'; }
+    else if (nowM < at + (sl.f === 'daily.yml' ? 45 : 30)) { cls = 'wait'; txt = '곧 시작 (예약은 5~20분 늦는 게 보통' + (sl.f === 'daily.yml' ? ' · 30분 뒤 보험 실행도 있음' : '') + ')'; }
+    else { cls = 'bad'; txt = '오늘 기록이 없습니다'; }
+    return '<li><i class="dt ' + cls + '"></i><span class="tm">' + ('0' + sl.h).slice(-2) + ':' + ('0' + sl.m).slice(-2) + '</span>'
+      + '<span class="nm"><b>' + sl.nm + '</b> · ' + sl.sub + '<span>' + txt + '</span></span></li>';
+  });
+  var rb = (RUNS || []).filter(function (r) { return wfOf(r) === 'rebuild.yml'; })[0];
+  if (rb) {
+    var t = kst(rb.run_started_at || rb.created_at), c = rb.status !== 'completed' ? 'run' : rb.conclusion === 'success' ? 'ok' : 'bad';
+    h.push('<li><i class="dt ' + c + '"></i><span class="tm">' + (t.toISOString().slice(0, 10) === now.toISOString().slice(0, 10) ? hm(t) : t.toISOString().slice(5, 10).replace('-', '.')) + '</span>'
+      + '<span class="nm"><b>사이트 다시 짓기</b> · 마지막<span><a href="' + esc0(rb.html_url) + '" target="_blank" rel="noopener">'
+      + (c === 'run' ? '도는 중' : c === 'ok' ? '끝남' : '실패') + '</a></span></span></li>');
+  }
+  $('runs').innerHTML = (RUNERR ? '<li class="none">작업 기록을 못 읽었습니다. ' + esc0(RUNERR) + '</li>' : '') + h.join('');
+  var nx = SLOTS.filter(function (sl) { return sl.h * 60 + sl.m > nowM; })[0] || SLOTS[0];
+  var left = ((nx.h * 60 + nx.m) - nowM + 1440) % 1440;
+  $('nextrun').textContent = '다음 ' + ('0' + nx.h).slice(-2) + ':' + ('0' + nx.m).slice(-2) + ' ' + nx.nm + ' · ' + (left >= 60 ? Math.floor(left / 60) + '시간 ' : '') + (left % 60) + '분 뒤';
+}
+// 글이 써지는 동안 고치면 겹친다. 실제로 도는 작업이 있는지, 곧 회차인지를 본다.
+function drawBusy() {
+  var p = $('busy'), now = kst(Date.now()), nowM = now.getUTCHours() * 60 + now.getUTCMinutes();
+  var running = (RUNS || []).filter(function (r) { return r.status !== 'completed' && /^(daily|basics|rebuild|fix|numfix)[.]yml$/.test(wfOf(r)); });
+  var soon = SLOTS.filter(function (sl) { var d = sl.h * 60 + sl.m - nowM; return sl.f !== 'stats.yml' && d > 0 && d <= 60; })[0];
+  if (running.length) { p.className = 'pill bad'; p.textContent = '지금 ' + (running[0].name || '작업') + ' 도는 중 · 끝난 뒤에 고치세요'; }
+  else if (soon) { p.className = 'pill mid'; p.textContent = ('0' + soon.h).slice(-2) + '시 ' + soon.nm + ' 곧 시작 · 고치면 겹칠 수 있어요'; }
+  else if (RUNS) { p.className = 'pill ok'; p.textContent = '지금 고쳐도 됩니다'; }
+}
+function tick() {
+  var d = kst(Date.now()), w = '일월화수목금토'.charAt(d.getUTCDay());
+  $('clock').textContent = (d.getUTCMonth() + 1) + '월 ' + d.getUTCDate() + '일 (' + w + ') ' + hm(d);
+}
+// 「사이트 다시 짓기」 — 어느 칸에서 누르든 같은 일. m 은 결과를 적을 자리, b 는 누른 단추.
+function rebuildNow(m, b) {
+  if (b) b.disabled = true; m.className = 'msg'; m.textContent = '깨우는 중…';
+  return gh('/actions/workflows/rebuild.yml/dispatches', { method: 'POST',
+    headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ref: 'main' }) })
+  .then(function () { m.textContent = '깨웠습니다. 1분쯤 뒤 Ctrl+Shift+R'; setTimeout(loadRuns, 8000); })
+  .catch(function (e) { m.className = 'msg err'; m.textContent = why(e); })
+  .then(function () { if (b) setTimeout(function () { b.disabled = false; }, 20000); });
+}
+$('rb').onclick = function () { rebuildNow($('rbm'), $('rb')); };
+
+// ── 파일 올리기 ──────────────────────────────────────────
+// 올릴것 폴더의 파일을 관리실에서 바로 저장소에 넣는다. 깃허브 웹에 올리는 것과 같다.
+// 열쇠는 이 브라우저에만 있다. 자동 글쓰기가 적는 파일(articles.json 등)은 손으로 올리지 않는다.
+var UPSKIP = { 'articles.json': 1, 'corrections.json': 1, 'terms.json': 1, 'inbox.json': 1,
+  'editor.json': 1, 'editor-log.json': 1, 'market-history.json': 1,
+  // 자동 작업이 적는 파일도 손으로 올리지 않는다
+  'market.json': 1, 'stats.json': 1, 'images.json': 1, 'indexnow-sent.json': 1, 'blog-posted.json': 1, 'banner-links.json': 1, 'stats-locked.json': 1 };
+// 파일 이름을 보고 저장소 안 자리를 정한다. 모르는 꼴이면 비워 둔다(안 올린다).
+function upDest(name) {
+  var n = String(name).toLowerCase();
+  if (UPSKIP[n]) return '';
+  if (n === 'build.mjs' || n === 'stats-page.html') return name;
+  if (/[.]ya?ml$/.test(n)) return '.github/workflows/' + name;
+  if (/[.](gif|jpe?g|png|webp|svg|ico)$/.test(n)) return 'images/' + name;
+  if (/[.](js|css)$/.test(n)) return 'assets/' + name;
+  if (/[.]mjs$/.test(n)) return 'tools/' + name;
+  if (/[.]json$/.test(n)) return name;
+  return '';
+}
+function kb(n) { return n >= 1048576 ? (n / 1048576).toFixed(1) + 'MB' : Math.max(1, Math.round(n / 1024)) + 'KB'; }
+var UPF = [];
+function upDraw() {
+  var ul = $('upL'); ul.innerHTML = '';
+  UPF.forEach(function (f, i) {
+    var d = upDest(f.name), li = document.createElement('li');
+    li.className = d ? '' : 'skip';
+    li.innerHTML = '<span class="nm" title="' + esc0(f.name) + '">' + esc0(f.name) + ' <small>' + kb(f.size) + '</small></span>'
+      + (d ? '<input type="text" value="' + esc0(d) + '" data-i="' + i + '" autocomplete="off" spellcheck="false">'
+           : '<span class="st">' + (UPSKIP[f.name.toLowerCase()] ? '손으로 올리지 않는 파일' : '어디에 둘지 모르는 파일') + '</span>')
+      + '<span class="st" id="ups' + i + '">' + (d ? '' : '건너뜀') + '</span>';
+    ul.appendChild(li);
+  });
+  $('upGo').disabled = !UPF.some(function (f) { return upDest(f.name); });
+  $('upM').textContent = ''; $('upRb').hidden = true;
+}
+function upRead(f) {
+  return new Promise(function (ok, no) {
+    var r = new FileReader();
+    r.onload = function () { ok(String(r.result).split(',')[1] || ''); };
+    r.onerror = function () { no(new Error('파일을 읽지 못했습니다')); };
+    r.readAsDataURL(f);
+  });
+}
+// 같은 자리에 파일이 있으면 그 sha 를 붙여 덮어쓴다. 없으면 새로 만든다.
+function upPut(dest, b64) {
+  return gh('/contents/' + dest + '?ref=main').then(function (j) {
+    var body = { message: '관리실에서 올림: ' + dest + ' [skip ci]', branch: 'main', content: b64 };
+    if (j && j.sha) body.sha = j.sha;
+    return gh('/contents/' + dest, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  }).then(function (j) {
+    // 제대로 들어갔으면 깃허브가 commit 을 돌려준다. 404 로 조용히 지나가면 안 올라간 것이다.
+    if (!j || !j.commit) throw new Error('저장소가 받지 않았습니다. 열쇠 권한이나 자리 이름을 확인하세요');
+    return j;
+  });
+}
+$('upB').onclick = function () { $('up').hidden = false; };
+$('upF').addEventListener('change', function () { UPF = Array.prototype.slice.call(this.files || []); upDraw(); });
+$('upGo').onclick = function () {
+  var rows = [];
+  Array.prototype.forEach.call($('upL').querySelectorAll('input[data-i]'), function (inp) {
+    var i = +inp.getAttribute('data-i'), d = inp.value.trim().replace(/^[/]+/, '').replace(/[/]+$/, '');
+    if (d && !UPSKIP[d.split('/').pop().toLowerCase()]) rows.push({ f: UPF[i], d: d, i: i });
+  });
+  if (!rows.length) return;
+  $('upGo').disabled = true; $('upF').disabled = true;
+  var k = 0, fail = 0;
+  (function next() {
+    if (k >= rows.length) {
+      $('upF').disabled = false; $('upGo').disabled = false;
+      $('upM').className = 'msg' + (fail ? ' err' : '');
+      $('upM').innerHTML = fail ? fail + '개는 못 올렸습니다. 줄 끝의 까닭을 보세요' : '다 올렸습니다. 이제 <b>「사이트 다시 짓기」</b>를 누르세요';
+      $('upRb').hidden = false;
+      return;
+    }
+    var r = rows[k], st = $('ups' + r.i);
+    $('upM').className = 'msg'; $('upM').textContent = (k + 1) + '/' + rows.length + ' 올리는 중: ' + r.d;
+    st.textContent = '올리는 중…'; st.className = 'st';
+    upRead(r.f).then(function (b64) { return upPut(r.d, b64); })
+      .then(function () { st.textContent = '올림 ✓'; st.className = 'st ok'; })
+      .catch(function (e) { fail++; st.textContent = why(e); st.className = 'st err'; })
+      .then(function () { k++; next(); });
+  })();
+};
+$('upRb').onclick = function () { rebuildNow($('upM'), $('upRb')); };
+
+// ── 배너 링크 ────────────────────────────────────────────
+// 글 속 배너가 눌렸을 때 가는 주소. 저장소 banner-links.json 에 { 묶음이름: 주소 } 로 적는다.
+// 사이트를 다시 지을 때 build.mjs 가 이 파일을 읽어 글에 넣는다. 비우면 그 묶음은 안 들어간다.
+var BLF = 'banner-links.json';
+function blOpen() {
+  $('bl').hidden = false; $('blM').textContent = ''; $('blM').className = 'msg'; $('blRb').hidden = true;
+  $('blBox').innerHTML = BNG.map(function (g, i) {
+    return '<label class="up-k" for="bl' + i + '">' + esc0(g.label) + '</label>'
+      + '<input type="url" id="bl' + i + '" placeholder="' + esc0(g.dflt || 'https://…') + '" autocomplete="off" spellcheck="false" disabled>';
+  }).join('');
+  gh('/contents/' + BLF + '?ref=main').then(function (j) {
+    var cur = {}; if (j) { try { cur = JSON.parse(b64dec(j.content)) || {}; } catch (e) { cur = {}; } }
+    BNG.forEach(function (g, i) {
+      var v = Object.prototype.hasOwnProperty.call(cur, g.k) ? String(cur[g.k] || '') : (g.dflt || '');
+      $('bl' + i).value = v; $('bl' + i).disabled = false;
+    });
+  }).catch(function (e) { $('blM').className = 'msg err'; $('blM').textContent = why(e); });
+}
+$('blB').onclick = blOpen;
+$('blGo').onclick = function () {
+  var cur = {}, bad = 0;
+  BNG.forEach(function (g, i) { var v = $('bl' + i).value.trim(); cur[g.k] = v; if (v && !/^https?:[/][/]/.test(v)) bad++; });
+  if (bad) { $('blM').className = 'msg err'; $('blM').textContent = 'https:// 로 시작하는 주소만 됩니다'; return; }
+  $('blGo').disabled = true; $('blM').className = 'msg'; $('blM').textContent = '저장 중…';
+  gh('/contents/' + BLF + '?ref=main').then(function (j) {
+    var body = { message: '배너 링크 [skip ci]', branch: 'main', content: b64enc(JSON.stringify(cur, null, 1) + String.fromCharCode(10)) };
+    if (j && j.sha) body.sha = j.sha;
+    return gh('/contents/' + BLF, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  }).then(function (j) {
+    if (!j || !j.commit) throw new Error('저장소가 받지 않았습니다. 열쇠 권한을 확인하세요');
+    $('blM').innerHTML = '저장했습니다. 이제 <b>「사이트 다시 짓기」</b>를 누르세요'; $('blRb').hidden = false;
+  })
+  .catch(function (e) { $('blM').className = 'msg err'; $('blM').textContent = why(e); })
+  .then(function () { $('blGo').disabled = false; });
+};
+$('blRb').onclick = function () { rebuildNow($('blM'), $('blRb')); };
+// 덮개 닫기: ✕ 또는 바깥 클릭, Esc
+['up', 'bl'].forEach(function (id) {
+  $(id).addEventListener('click', function (e) { if (e.target === $(id) || e.target.closest('.bp-x')) $(id).hidden = true; });
+});
+
+// ── 오늘 할 일 ─────────────────────────────────────────────
+// 모인 기록에서 나오는 것만 적는다. 기록이 없으면 없다고 적는다.
+function drawTodo() {
+  var it = [], s = LAST || {}, l = s.latest || {}, idx = l.index;
+  // 작업마다 「가장 최근에 끝난 실행」만 본다. 한 번 실패했어도 그 뒤에 다시 돌아 성공했으면 띄우지 않는다.
+  // (2026-10-06 새벽 깃허브 쪽 장애로 두 작업이 실패했지만 그 뒤 실행은 모두 성공했는데, 하루 종일 「실패」로 떠 있었다)
+  var latest = {};
+  (RUNS || []).forEach(function (r) {
+    if (r.status !== 'completed') return;
+    var k = wfOf(r);
+    if (!latest[k] || new Date(r.created_at) > new Date(latest[k].created_at)) latest[k] = r;
+  });
+  var failed = Object.keys(latest).map(function (k) { return latest[k]; }).filter(function (r) {
+    return r.conclusion === 'failure' && Date.now() - new Date(r.created_at) < 36 * 3600e3;
+  });
+  var seen = {};
+  failed.forEach(function (r) {
+    var k = wfOf(r); if (seen[k]) return; seen[k] = 1;
+    it.push(['bad', '!', '「' + esc0(r.name) + '」이 실패했습니다', kst(r.created_at).toISOString().slice(5, 16).replace('-', '.').replace('T', ' ') + ' 실행',
+      '<a href="' + esc0(r.html_url) + '" target="_blank" rel="noopener">기록 보기</a>']);
+  });
+  (l.errors || []).forEach(function (e) { it.push(['bad', '!', '숫자 받기에서 안 된 것', esc0(e), '']); });
+  var wq = (typeof QUEUE !== 'undefined' ? QUEUE : []).filter(function (x) { return x.status === 'waiting'; });
+  if (wq.length) it.push(['mid', wq.length, '판정을 기다리는 기사 ' + wq.length + '건', '다음 판정 때 결과가 가운데 칸에 붙습니다', '']);
+  // 구글 색인 요청은 일주일에 한 번, 열 개만. (매일 할 일이 아니다. 새 글은 사이트 지도로 구글이 알아서 찾아온다)
+  // 숫자 받기가 아침마다 확인한 「아직 안 들어간 쪽」에서 고른다. 2주 안에 복사한 주소는 뺀다
+  // (요청해도 들어가기까지 며칠 걸려서 한동안 계속 「안 들어감」으로 나오기 때문).
+  var gq = gPlan(idx);
+  if (gq && gq.due) {
+    it.push(['mid', 'G', (gq.late ? '이번 주 구글 색인 요청 ' + gq.list.length + '개 — 월요일 몫, 아직 안 함' : '오늘(월) 구글 색인 요청 ' + gq.list.length + '개'),
+      '「복사」 → 서치콘솔 맨 위 검색창에 붙여넣기 → 「색인 생성 요청」. 하나씩, 위에서부터. 「할당량 초과」가 뜨면 거기서 멈추세요',
+      '<ol class="gq">' + gq.list.map(function (x, i) {
+        return '<li' + (x.done ? ' class="on"' : '') + '><b>' + (i + 1) + '</b><span>' + esc0(x.t) + '</span>'
+          + '<button type="button" data-gp="' + esc0(x.p) + '">' + (x.done ? '✓ 복사함' : '복사') + '</button></li>';
+      }).join('') + '</ol>'
+      + '<a href="https://search.google.com/search-console?resource_id=sc-domain%3Ayomojomo.kr" target="_blank" rel="noopener">서치콘솔 ↗</a>'
+      + '<button type="button" id="gend">이번 주는 여기까지</button>']);
+  } else if (gq) {
+    it.push(['ok', 'G', '구글 색인 요청: 다음은 ' + gq.next, '매주 월요일에 10개씩 여기 뜹니다. 그 전엔 할 일 없음', '']);
+  } else if (idx) {
+    it.push(['ok', 'G', '구글 색인: 확인한 쪽은 전부 들어갔습니다', '', '']);
+  }
+  it.push(['ok', 'N', '네이버·빙: 새 글은 저절로 알립니다', '글이 올라가면 「네이버에 새 글 알리기」가 IndexNow 로 보냅니다. 손으로 할 일 없음', '']);
+  var tp = ALL.filter(function (x) { return x.p === todayP(); }).length;
+  var now = kst(Date.now()).getUTCHours();
+  if (ALL.length && now >= 8 && tp === 0) it.push(['bad', '0', '오늘 올라간 해설이 아직 없습니다', '아침 회차 기록을 확인하세요', '']);
+  var bad = it.filter(function (x) { return x[0] === 'bad' || x[0] === 'mid'; }).length;
+  $('todon').textContent = bad ? '살펴볼 것 ' + bad + '가지' : '급한 것 없음';
+  $('todo').innerHTML = it.map(function (x) {
+    return '<li><span class="ic ' + x[0] + '">' + x[1] + '</span><div class="tx">' + x[2]
+      + (x[3] ? '<span>' + x[3] + '</span>' : '') + (x[4] ? '<div class="ta">' + x[4] + '</div>' : '') + '</div></li>';
+  }).join('');
+  Array.prototype.forEach.call(document.querySelectorAll('#todo [data-gp]'), function (btn) {
+    btn.onclick = function () {
+      var p = btn.getAttribute('data-gp'), t = 'https://yomojomo.kr' + p;
+      (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () {
+        var g = gGet(); g.done = g.done || {}; g.done[p] = kday(0); gPut(g);
+        btn.textContent = '✓ 복사함'; btn.parentNode.className = 'on';
+        // 열 개를 다 복사했으면 이번 주는 끝
+        if (!document.querySelector('#todo .gq li:not(.on)')) { g.week = kday(0); gPut(g); setTimeout(drawTodo, 800); }
+      }).catch(function () { window.prompt('복사하세요', t); });
+    };
+  });
+  var ge = $('gend');
+  if (ge) ge.onclick = function () { var g = gGet(); g.week = kday(0); gPut(g); drawTodo(); };
+}
+
+// ── 구글 색인 요청 계획 ─────────────────────────────────────
+// 기록은 이 브라우저에만 둔다(무엇을 언제 복사했는지). 요청 자체는 구글에만 남아서 여기선 못 센다.
+var GKEY = 'yomo-gidx';
+function gGet() { try { var v = JSON.parse(localStorage.getItem(GKEY) || '{}'); return v && typeof v === 'object' ? v : {}; } catch (e) { return {}; } }
+function gPut(v) { try { localStorage.setItem(GKEY, JSON.stringify(v)); } catch (e) {} }
+function gDays(a, b) { return Math.round((Date.parse(b) - Date.parse(a)) / 86400e3); }
+var GNAME = { '/': '홈', '/basics/': '밑바탕 목록', '/picks/': '이어 읽기 목록', '/words/': '용어 사전', '/notes/': '편집 노트',
+  '/corrections/': '정정 기록', '/market/': '시장 숫자 흐름', '/economy/': '경제', '/society/': '사회', '/living/': '생활',
+  '/policy/': '정책', '/technology/': '기술', '/environment/': '환경' };
+function gPlan(idx) {
+  if (!idx || !idx.notIndexed || !idx.notIndexed.length) return null;
+  var g = gGet(), done = g.done || {}, today = kday(0);
+  // 정해진 날은 월요일. 월요일부터 그 주 안에 한 번 하면 된다. 안 하고 넘어가면 그 주 내내 떠 있고, 하면 다음 월요일까지 숨는다.
+  // 처음 켠 날은 이번 주 몫을 한 것으로 친다(첫날부터 떠 있으면 언제 하라는 건지 모른다).
+  var dow = new Date(today + 'T00:00:00Z').getUTCDay();          // 0 일 ~ 6 토
+  var mon = kday((dow + 6) % 7);                                  // 이번 주 월요일
+  if (!g.week) { g.week = today; gPut(g); }
+  var due = g.week < mon;
+  var nx = kday((dow + 6) % 7 - 7);                               // 다음 월요일
+  var next = (+nx.slice(5, 7)) + '월 ' + (+nx.slice(8, 10)) + '일 (월)';
+  var late = due && today !== mon;
+  // 구글이 「발견했는데 안 넣은」 쪽을 먼저, 그다음 아예 모르는 쪽. 같은 무리 안에서는 원래 순서(목록 → 최근 글).
+  var rank = function (w) { w = String(w || ''); return /발견됨|Discovered/i.test(w) ? 0 : /크롤링됨|Crawled/i.test(w) ? 1 : 2; };
+  var title = function (p) {
+    if (GNAME[p]) return GNAME[p];
+    // (이 스크립트는 build.mjs 의 글자판 안에 있어서 역슬래시를 쓰지 않는다)
+    var sl = p.indexOf('/article/') === 0 ? p.slice(9, -1) : '', a = sl && ALL.filter(function (x) { return x.s === sl; })[0];
+    return a ? a.t : p;
+  };
+  var pool = idx.notIndexed.map(function (x, i) { return { p: x.p, r: rank(x.why), i: i }; })
+    .filter(function (x) { var d = done[x.p]; return !d || d === today || gDays(d, today) >= 14; })
+    .sort(function (a, b) { return a.r - b.r || a.i - b.i; })
+    .slice(0, 10)
+    .map(function (x) { return { p: x.p, t: title(x.p), done: done[x.p] === today }; });
+  if (!pool.length) return { due: false, next: next, left: idx.notIndexed.length };
+  return { due: due, late: late, list: pool, next: next, left: idx.notIndexed.length };
+}
+
+// ── 오늘 올릴 영상 ───────────────────────────────────────────
+// 매일 아침 「매일 쇼츠 1편」 작업이 shorts 가지에 영상을 쌓는다. 여기서 받아 유튜브에 올린다.
+// 영상은 크기가 커서(5~10MB) 누를 때만 받는다. 올렸는지는 shorts 가지의 uploaded.json 에 적는다.
+var SV = [], SVUP = {}, SVSHA = '';
+function svRaw(p) {
+  return fetch(API + '/contents/' + p + '?ref=shorts&_=' + Date.now(), { cache: 'no-store',
+    headers: { Authorization: 'Bearer ' + tok(), Accept: 'application/vnd.github.raw' } })
+    .then(function (r) { if (r.status === 404) return null; if (!r.ok) throw new Error(r.status); return r.blob(); });
+}
+function svDay(d) { return String(d || '').slice(5, 10).replace('-', '.'); }
+// 자동으로 올린 것은 공개 예약 시각(한국시간)을 같이 보여준다
+function svPub(t) { if (!t) return ''; var d = new Date(Date.parse(t) + 9 * 3600e3);
+  return (d.getUTCMonth() + 1) + '.' + d.getUTCDate() + ' ' + ('0' + d.getUTCHours()).slice(-2) + ':' + ('0' + d.getUTCMinutes()).slice(-2) + ' 공개'; }
+function svCopy(t, b) {
+  var done = function () { var o = b.textContent; b.textContent = '복사했어요'; setTimeout(function () { b.textContent = o; }, 1500); };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(done, function () { svCopy2(t); done(); });
+  else { svCopy2(t); done(); }
+}
+function svCopy2(t) { var a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select();
+  try { document.execCommand('copy'); } catch (e) {} a.remove(); }
+function loadShorts() {
+  return Promise.all([
+    svRaw('list.json').then(function (b) { return b ? b.text() : '[]'; }),
+    gh('/contents/uploaded.json?ref=shorts')
+  ]).then(function (r) {
+    SV = JSON.parse(r[0] || '[]') || [];
+    SVSHA = r[1] ? r[1].sha : '';
+    try { SVUP = r[1] ? JSON.parse(b64dec(r[1].content)) : {}; } catch (e) { SVUP = {}; }
+    drawShorts();
+  }).catch(function (e) { $('sv').innerHTML = '<p class="none">영상을 불러오지 못했습니다. ' + esc0(why(e)) + '</p>'; });
+}
+function drawShorts() {
+  if (!SV.length) { $('sv').innerHTML = '<p class="none">아직 만든 영상이 없습니다. 매일 아침 10시 40분에 한 편씩 생깁니다.</p>'; return; }
+  // 안 올린 것부터 위로. 맨 위 하나를 크게 보여주고 나머지는 접어 둔다.
+  var rest = SV.filter(function (v) { return !SVUP[v.dir]; }), done = SV.filter(function (v) { return SVUP[v.dir]; });
+  var order = rest.concat(done);
+  if (SVPICK) order = [SVPICK].concat(order.filter(function (v) { return v.dir !== SVPICK.dir; }));
+  var x = order[0], up = SVUP[x.dir];
+  $('svn').textContent = rest.length ? '안 올린 영상 ' + rest.length + '편' : '모두 올렸습니다';
+  var h = '<div class="sv">'
+    + '<button type="button" class="sv-pic" id="svPic" aria-label="미리 보기"><img id="svImg" alt=""><i>▶ 보기</i></button>'
+    + '<div>'
+    + '<p class="sv-meta"><b>' + esc0(svDay(x.dir)) + '</b> 만든 영상 · ' + esc0(x.seconds) + '초 · <a href="' + esc0(x.url) + '" target="_blank" rel="noopener">글 보기 ↗</a>'
+    + (up && up.id ? ' · <a href="https://youtu.be/' + esc0(up.id) + '" target="_blank" rel="noopener">유튜브 ↗</a> ' + esc0(svPub(up.publishAt)) : '') + '</p>'
+    + '<div class="sv-r"><span class="k">제목</span><span class="v t">' + esc0(x.title) + '</span><button type="button" class="sm" id="svT">복사</button></div>'
+    + '<div class="sv-r"><span class="k">설명</span><span class="v d" id="svDesc" title="누르면 펼쳐집니다">' + esc0(x.desc) + '</span><button type="button" class="sm" id="svD">복사</button></div>'
+    + '</div>'
+    + '<div class="sv-a"><button type="button" id="svGet">영상 받기</button>'
+    + '<button type="button" class="sm' + (up ? ' done' : '') + '" id="svUp">' + (up && up.id ? '자동으로 올림 ✓' : up ? '올렸어요 ✓' : '올렸어요') + '</button>'
+    + '<span class="msg" id="svm"></span></div>'
+    + '</div>';
+  if (order.length > 1) h += '<details class="sv-more"' + (SVMORE ? ' open' : '') + '><summary>다른 영상 ' + (order.length - 1) + '편</summary><ul class="sv-old">'
+    + order.slice(1).map(function (v) {
+      return '<li><span class="dt">' + esc0(svDay(v.dir)) + '</span><span class="tt" title="' + esc0(v.article) + '">' + esc0(v.title) + '</span>'
+        + (SVUP[v.dir] ? '<span class="ok">올림 ✓</span>' : '<button type="button" class="sm" data-d="' + esc0(v.dir) + '">열기</button>') + '</li>';
+    }).join('') + '</ul></details>';
+  $('sv').innerHTML = h;
+  var more = document.querySelector('.sv-more'); if (more) more.ontoggle = function () { SVMORE = more.open; };
+  svRaw(x.dir + '/frame.png').then(function (b) { if (b && $('svImg')) $('svImg').src = URL.createObjectURL(b); }).catch(function () {});
+  $('svT').onclick = function () { svCopy(x.title, this); };
+  $('svD').onclick = function () { svCopy(x.desc, this); };
+  $('svDesc').onclick = function () { this.classList.toggle('open'); };
+  $('svPic').onclick = function () { svVideo(x, function (u) {
+    var p = $('svPic'); p.classList.add('big'); p.innerHTML = '<video src="' + u + '" controls autoplay playsinline></video>'; p.onclick = null; }); };
+  $('svGet').onclick = function () { svVideo(x, function (u) {
+    var a = document.createElement('a'); a.href = u; a.download = '요모조모-쇼츠-' + x.dir + '.mp4';
+    document.body.appendChild(a); a.click(); a.remove(); $('svm').className = 'msg'; $('svm').textContent = '받았습니다. 내려받은 파일에서 찾으세요.'; }); };
+  $('svUp').onclick = function () { svMark(x.dir); };
+  [].forEach.call(document.querySelectorAll('.sv-old button[data-d]'), function (b) {
+    b.onclick = function () { var d = b.getAttribute('data-d'); SVPICK = SV.filter(function (v) { return v.dir === d; })[0] || null; drawShorts(); window.scrollTo(0, 0); };
+  });
+}
+var SVPICK = null, SVMORE = false;
+var svURL = {};
+function svVideo(x, then) {
+  if (svURL[x.dir]) return then(svURL[x.dir]);
+  $('svm').className = 'msg'; $('svm').textContent = '영상을 받는 중… (몇 초 걸립니다)';
+  svRaw(x.dir + '/video.mp4').then(function (b) {
+    if (!b) throw new Error('404');
+    svURL[x.dir] = URL.createObjectURL(new Blob([b], { type: 'video/mp4' }));
+    $('svm').textContent = ''; then(svURL[x.dir]);
+  }).catch(function (e) { $('svm').className = 'msg err'; $('svm').textContent = why(e); });
+}
+function svMark(dir) {
+  var b = $('svUp'); b.disabled = true;
+  // 저장 직전에 다시 읽는다. 휴대폰과 컴퓨터에서 번갈아 눌러도 서로 지우지 않게.
+  gh('/contents/uploaded.json?ref=shorts').then(function (j) {
+    var cur = {}; try { cur = j ? JSON.parse(b64dec(j.content)) : {}; } catch (e) {}
+    // 자동으로 올라간 것은 표시를 지우면 다시 올라가 버린다. 지우지 않는다.
+    if (cur[dir] && cur[dir].id) { b.disabled = false; $('svm').className = 'msg'; $('svm').textContent = '자동으로 올라간 영상이라 표시를 지우지 않습니다. 유튜브 스튜디오에서 보세요.'; return; }
+    if (cur[dir]) delete cur[dir]; else cur[dir] = new Date().toISOString();
+    var body = { message: '쇼츠 올림 표시 ' + dir + ' [skip ci]', branch: 'shorts', content: b64enc(JSON.stringify(cur, null, 1)) };
+    if (j && j.sha) body.sha = j.sha;
+    return gh('/contents/uploaded.json', { method: 'PUT', body: JSON.stringify(body) }).then(function () { SVUP = cur; SVPICK = null; drawShorts(); });
+  }).catch(function (e) { b.disabled = false; $('svm').className = 'msg err'; $('svm').textContent = why(e); });
+}
+
+function open_() {
+  $('gate').hidden = true; $('room').hidden = false; document.body.classList.add('in');
+  fetch('/search.json').then(function (r) { return r.json(); }).then(function (a) {
+    ALL = a || []; drawCats(); drawList(); if (LAST) drawStats(LAST); else drawTodo();
+  }).catch(function () { $('list').innerHTML = '<li class="none">글 목록을 불러오지 못했습니다.</li>'; });
+  loadQueue();
+  loadBlog();
+  loadStats().then(function (sha) { statsSha = sha || ''; });
+  tick(); loadRuns(); loadShorts();
+  setInterval(function () { tick(); drawRuns(); drawBusy(); }, 30000);
+  setInterval(loadRuns, 120000);
+}
+
+// ── 이 기사 어때 ─────────────────────────────────────────────
+// 편집장이 기사 주소를 넣어두면 다음 회차가 읽고 판단한다.
+// 채팅은 길어지면 앞이 잘리지만 파일은 남는다. 그게 이 칸을 만든 까닭이다.
+// 고치는 파일이 하나뿐이라 Contents API 로 충분하다.
+var INBOX = 'inbox.json';
+var ST = { waiting: ['w', '기다리는 중'], ready: ['r', '쓸 만합니다'],
+           done: ['d', '글이 됐습니다'], skip: ['s', '안 썼습니다'] };
+var VK = { ok:   '쓸 만하다고 나왔습니다. 다음 회차가 글로 씁니다.',
+           no:   '못 쓴다고 나왔습니다. 아래에 이유가 적혔습니다.',
+           done: '이미 쓴 사안입니다. 아래에 그 글이 붙었습니다.' };
+
+function b64enc(s) { var b = new TextEncoder().encode(s), o = '';
+  for (var i = 0; i < b.length; i++) o += String.fromCharCode(b[i]); return btoa(o); }
+function b64dec(s) { var b = atob(String(s).replace(/\s/g, '')), a = new Uint8Array(b.length);
+  for (var i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); return new TextDecoder().decode(a); }
+function tok() { try { return localStorage.getItem('yomo-gh') || ''; } catch (e) { return ''; } }
+function esc0(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+  return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+function isay(t, e) { $('im').textContent = t; $('im').className = 'msg' + (e ? ' err' : ''); }
+
+// 깃허브 응답에는 Cache-Control: max-age=60 이 붙어 온다. 그대로 두면 브라우저가
+// 1분 동안 옛 답을 돌려준다. 그러면 두 가지가 한꺼번에 어긋난다.
+//  (1) 방금 넣은 것이 대기줄에 안 보인다.
+//  (2) 옛 sha 로 저장을 시도하게 되어 409(충돌)가 난다.
+// 그래서 읽을 때마다 캐시를 끄고 주소 끝에 시각을 붙인다.
+function gh(p, o) {
+  o = o || {};
+  o.cache = 'no-store';
+  o.headers = Object.assign({ Authorization: 'Bearer ' + tok(),
+    Accept: 'application/vnd.github+json' }, o.headers || {});
+  var get = !o.method || o.method === 'GET';
+  var url = API + p + (get ? (p.indexOf('?') < 0 ? '?' : '&') + '_=' + Date.now() : '');
+  return fetch(url, o).then(function (r) {
+    if (r.status === 404) return null;
+    if (!r.ok) throw new Error(r.status);
+    // 작업 깨우기(dispatch)는 204 로 답한다. 본문이 없으니 json() 을 부르면 터진다.
+    if (r.status === 204) return null;
+    return r.json();
+  });
+}
+
+// 숫자만 보여주면 무슨 일인지 알 길이 없다. 사람 말로 바꿔 적는다.
+function why(e) {
+  var m = String((e && e.message) || e);
+  if (m === '409') return '저장소가 그 사이 바뀌었습니다. 잠시 뒤 다시 눌러주세요.';
+  if (m === '401') return '열쇠가 만료됐습니다. 열쇠를 다시 넣어주세요.';
+  if (m === '403') return '열쇠에 그 권한이 없습니다.';
+  if (m === '422') return '깃허브가 내용을 받지 못했습니다.';
+  if (m === '404') return '저장소에서 파일을 찾지 못했습니다.';
+  if (/^[0-9]+$/.test(m)) return '깃허브가 ' + m + ' 을 돌려줬습니다.';
+  return m;
+}
+
+// 화면에 그려 둔 대기줄. 「고치기」·「빼기」가 어느 항목인지 여기서 찾는다.
+var QUEUE = [];
+// 같은 기사를 다른 날 또 넣을 수 있으니 주소만으로 묶으면 안 된다. 넣은 시각을 같이 본다.
+function keyOf(x) { return String(x && x.at) + '|' + String(x && x.url); }
+
+function drawQueue(list, msg) {
+  QUEUE = list || [];
+  setTimeout(drawTodo, 0);
+  if (msg) { $('iqueue').innerHTML = '<li class="none">' + esc0(msg) + '</li>'; return; }
+  if (!QUEUE.length) { $('iqueue').innerHTML = '<li class="none">아직 넣은 것이 없습니다.</li>'; return; }
+  // 기다리는 것이 맨 위로. 그 안에서는 「이건 꼭」이 먼저, 그다음 늦게 넣은 것부터.
+  // 급한 것 → 「이건 꼭」 → 나머지 기다리는 것 → 판정 끝난 것.
+  // 다음 회차가 가져가는 차례와 같게 보여준다. 화면과 실제가 다르면 안 된다.
+  var ord = function (x) {
+    if (x.status !== 'waiting') return 3;
+    if (x.soon) return 0;
+    return x.urgent ? 1 : 2;
+  };
+  var sorted = QUEUE.slice().sort(function (a, b) {
+    return ord(a) - ord(b) || String(b.at || '').localeCompare(String(a.at || ''));
+  });
+  $('iqueue').innerHTML = sorted.slice(0, 12).map(function (x) {
+    // 아직 글이 된 건 아니지만 판정은 끝난 것 — 「쓸 만합니다」로 따로 보여준다.
+    // 「기다리는 중」과 같은 딱지를 달면 판정이 났는지 안 났는지 알 수가 없다.
+    var s = (x.status === 'waiting' && x.verdict === 'ok') ? ST.ready : (ST[x.status] || ST.waiting);
+    var note = x.result || (x.status === 'waiting' ? (x.note || '') : '');
+    return '<li data-k="' + esc0(keyOf(x)) + '"><span class="st ' + s[0] + '">' + s[1] + '</span>'
+      + (x.soon && x.status === 'waiting' ? '<b class="soon">급함</b>' : '')
+      + (x.urgent && x.status === 'waiting' ? '<b>꼭 </b>' : '')
+      + esc0(x.why || '(한 줄 없음)')
+      + '<span class="u">' + esc0(x.url) + '</span>'
+      + (note ? '<span class="r">→ ' + esc0(note)
+          + (x.slug ? ' <a href="/article/' + encodeURIComponent(x.slug) + '/" target="_blank">글 보기</a>' : '')
+          + (x.soon && x.soonWhy ? '<span class="src">급한 까닭 · ' + esc0(x.soonWhy) + '</span>' : '')
+          + (x.src ? '<span class="src">원문 · ' + esc0(x.src) + '</span>' : '')
+          + '</span>' : '')
+      // 아직 안 나간 것만 손댈 수 있다. 처리가 끝난 줄은 기록이라 그대로 둔다.
+      // 왜 안 썼는지가 남아 있어야 같은 것을 또 묻지 않는다.
+      + (x.status === 'waiting'
+          ? '<span class="ax"><button type="button" class="mini" data-do="edit">고치기</button>'
+            + '<button type="button" class="mini" data-do="del">빼기</button></span>' : '')
+      + '</li>';
+  }).join('');
+}
+
+function loadQueue() {
+  gh('/contents/' + INBOX + '?ref=main').then(function (j) {
+    // 전에는 여기서 조용히 넘어갔다. 그러면 화면이 텅 빈 채로 남아
+    // 「비어 있는 것」인지 「못 불러온 것」인지 알 수가 없다.
+    if (!j) { drawQueue([], '대기줄 파일(inbox.json)이 저장소에 아직 없습니다.'); return; }
+    var a; try { a = JSON.parse(b64dec(j.content)); } catch (e) { a = []; }
+    drawQueue(Array.isArray(a) ? a : []);
+  }).catch(function (e) {
+    drawQueue([], '대기줄을 불러오지 못했습니다. ' + why(e));
+  });
+}
+
+// 새로 넣든, 한 줄을 고치든, 빼든 하는 일은 같다. 읽고 → 바꾸고 → 저장한다.
+// 그 사이 자동 글쓰기가 같은 파일을 고쳤으면 409 가 나니 새로 읽고 다시 한다.
+// 세 군데에 같은 코드를 두면 한 군데만 고치고 넘어가게 된다. 그래서 하나로 모았다.
+var busy = false;
+
+function writeInbox(ing, fail, change, after, tries) {
+  tries = tries || 0;
+  if (busy && !tries) return;
+  busy = true; $('isend').disabled = true;
+  isay(tries ? '저장소가 바뀌어서 다시 맞추는 중…' : ing + '…');
+  var kept = null;
+  gh('/contents/' + INBOX + '?ref=main').then(function (j) {
+    var cur = [], sha = null;
+    if (j) { sha = j.sha;
+      try { cur = JSON.parse(b64dec(j.content)); } catch (e) { cur = []; }
+      if (!Array.isArray(cur)) cur = []; }
+    kept = change(cur);
+    var stamp = new Date(Date.now() + 9 * 3600 * 1000).toISOString().replace('T', ' ').slice(0, 16);
+    var body = { message: '이 기사 어때 ' + ing + ' ' + stamp + ' [skip ci]', branch: 'main',
+      content: b64enc(JSON.stringify(kept, null, 2) + '\n') };
+    if (sha) body.sha = sha;
+    return gh('/contents/' + INBOX, { method: 'PUT',
+      headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  }).then(function () {
+    busy = false; $('isend').disabled = false;
+    // 방금 바꾼 것을 바로 그린다. 깃허브가 새 내용을 내주기까지 한 박자 걸린다.
+    drawQueue(kept || []);
+    if (after) after();
+    setTimeout(loadQueue, 2000);
+  }).catch(function (e) {
+    if (String(e.message) === '409' && tries < 3) {
+      setTimeout(function () { writeInbox(ing, fail, change, after, tries + 1); }, 700 * (tries + 1));
+      return;
+    }
+    busy = false; $('isend').disabled = false;
+    isay(fail + ' ' + why(e), 1);
+  });
+}
+
+// 대기줄에서 그 항목을 찾는다. 그 사이 회차가 돌아 판단이 끝났으면 손대지 않는다.
+function pick(cur, k) {
+  var t = null;
+  for (var i = 0; i < cur.length; i++) if (keyOf(cur[i]) === k) t = cur[i];
+  if (!t) throw new Error('그 사이 대기줄에서 없어졌습니다');
+  if (t.status !== 'waiting') throw new Error('이미 판단이 끝난 것은 손댈 수 없습니다');
+  return t;
+}
+
+// 붙여넣은 주소에 따라오는 추적 꼬리표를 뗀다.
+// 빙·MSN 에서 복사하면 ocid·cvid·ei 가 줄줄이 붙어 주소가 300자를 넘는다.
+// 그러면 (1) 판정하는 쪽이 그 쪽을 못 열어 헤매고 (2) 화면에서 그 한 줄이 목록을 다 덮는다.
+// 떼어내도 기사는 같은 기사다.
+var JUNK = ['ocid', 'cvid', 'cvpid', 'ei', 'msclkid', 'fbclid', 'gclid', 'igshid',
+            'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', '_gl', 'spm'];
+function tidy(u) {
+  try {
+    var x = new URL(u);
+    for (var i = 0; i < JUNK.length; i++) x.searchParams.delete(JUNK[i]);
+    return x.toString().replace(/\?$/, '');
+  } catch (e) { return u; }
+}
+
+function sendInbox() {
+  var url = tidy($('iurl').value.trim());
+  if (!/^https?:\/\//i.test(url)) { isay('기사 주소를 넣어주세요. http 로 시작해야 합니다.', 1); return; }
+  var w = $('iwhy').value.trim(), urg = $('iurg').checked;
+  var now = new Date(Date.now() + 9 * 3600 * 1000).toISOString().replace('T', ' ').slice(0, 16);
+  writeInbox('보내는 중', '보내지 못했습니다.', function (cur) {
+    if (cur.some(function (x) { return x.url === url && x.status === 'waiting'; }))
+      throw new Error('같은 주소가 이미 기다리고 있습니다');
+    cur.push({ at: now, url: url, why: w, urgent: urg, status: 'waiting', result: '', slug: '' });
+    return cur;
+  }, function () {
+    $('iurl').value = ''; $('iwhy').value = ''; $('iurg').checked = false;
+    // 적어두는 것으로 끝내면 반나절 뒤에야 될지 안 될지를 안다.
+    // 그래서 적자마자 판정 작업을 깨운다. 2~3분이면 답이 붙는다.
+    wake().then(function () {
+      isay('넣었습니다. 지금 읽어보는 중입니다… 기사 하나에 3~7분쯤 걸립니다.\n'
+        + '이 쪽을 열어두시면 다 됐을 때 아래 목록이 저절로 바뀝니다.');
+      watch(now + '|' + url);
+    }).catch(function (e) {
+      // 깨우지 못해도 넣은 것은 넣은 것이다. 다음 회차가 판단한다.
+      isay('넣었습니다. 다음 회차(아침 6시 · 저녁 6시)가 읽고 판단합니다.\n'
+        + '(바로 판정을 깨우지 못했습니다 — ' + why(e) + ')');
+    });
+  });
+}
+
+// 「이 기사 어때 — 바로 판정」 작업을 깨운다. 깃허브는 204(내용 없음)로 답한다.
+function wake() {
+  return gh('/actions/workflows/judge.yml/dispatches', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ ref: 'main' })
+  });
+}
+
+// 판정이 붙을 때까지 대기줄을 다시 읽어본다.
+// 기사 하나에 3~7분이 걸린다. 세 건이 밀려 있으면 더 걸린다.
+// 전에는 3분만 보고 조용히 그만뒀다. 그러면 4분 뒤에 판정이 붙어도
+// 화면은 그대로여서 「답이 안 온다」로 보인다. 십이 분까지 기다린다.
+var watchT = null;
+function watch(k) {
+  var n = 0;
+  clearInterval(watchT);
+  watchT = setInterval(function () {
+    if (++n > 48) {
+      clearInterval(watchT);
+      isay('아직 판정이 안 붙었습니다. 조금 뒤에 새로고침해 보세요. '
+        + '넣은 것은 그대로 있으니 사라지지 않습니다.');
+      return;
+    }
+    gh('/contents/' + INBOX + '?ref=main').then(function (j) {
+      if (!j) return;
+      var a; try { a = JSON.parse(b64dec(j.content)); } catch (e) { return; }
+      if (!Array.isArray(a)) return;
+      drawQueue(a);
+      var t = null;
+      for (var i = 0; i < a.length; i++) if (keyOf(a[i]) === k) t = a[i];
+      if (!t) { clearInterval(watchT); return; }
+      if (t.verdict) { clearInterval(watchT); isay(VK[t.verdict] || '판정이 나왔습니다.'); }
+    }).catch(function () {});
+  }, 12000);
+}
+
+// 그 줄을 그대로 고침 칸으로 바꾼다. 주소는 안 고친다.
+// 주소가 달라지면 그건 다른 기사이지 고친 게 아니다. 그건 새로 넣으면 된다.
+function openEdit(li, it) {
+  li.innerHTML = '<div class="ed">'
+    + '<input class="ew" type="text" placeholder="뭐가 궁금하신가요">'
+    + '<label class="chk"><input class="eu" type="checkbox"> 이건 꼭</label>'
+    + '<span class="ax"><button type="button" class="mini" data-do="save">저장</button>'
+    + '<button type="button" class="mini" data-do="cancel">그만</button></span>'
+    + '<span class="u">' + esc0(it.url) + '</span></div>';
+  var w = li.querySelector('.ew');
+  w.value = it.why || '';
+  li.querySelector('.eu').checked = !!it.urgent;
+  w.focus();
+  w.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') li.querySelector('[data-do=save]').click();
+    if (e.key === 'Escape') drawQueue(QUEUE);
+  });
+}
+
+$('iqueue').addEventListener('click', function (e) {
+  var b = e.target.closest ? e.target.closest('button[data-do]') : null;
+  if (!b) return;
+  var li = b.closest('li'), k = li.getAttribute('data-k'), act = b.getAttribute('data-do');
+  var it = null;
+  for (var i = 0; i < QUEUE.length; i++) if (keyOf(QUEUE[i]) === k) it = QUEUE[i];
+  if (!it && act !== 'cancel') { loadQueue(); return; }
+
+  if (act === 'cancel') { drawQueue(QUEUE); return; }
+
+  if (act === 'edit') { openEdit(li, it); return; }
+
+  // 한 번에 지우지 않는다. 잘못 눌러서 없어지면 무엇이 없어졌는지도 모른다.
+  if (act === 'del') {
+    li.querySelector('.ax').innerHTML = '<span class="ask">정말 뺄까요?</span>'
+      + '<button type="button" class="mini danger" data-do="delyes">빼기</button>'
+      + '<button type="button" class="mini" data-do="cancel">그냥 두기</button>';
+    return;
+  }
+
+  if (act === 'save') {
+    var w = li.querySelector('.ew').value.trim(), u = li.querySelector('.eu').checked;
+    writeInbox('고치는 중', '고치지 못했습니다.', function (cur) {
+      var t = pick(cur, k); t.why = w; t.urgent = u; return cur;
+    }, function () { isay('고쳤습니다.'); });
+    return;
+  }
+
+  if (act === 'delyes') {
+    writeInbox('빼는 중', '빼지 못했습니다.', function (cur) {
+      pick(cur, k);
+      return cur.filter(function (x) { return keyOf(x) !== k; });
+    }, function () { isay('뺐습니다. 이 기사는 다시 넣으실 수 있습니다.'); });
+  }
+});
+
+
+
+// ── 숫자 ─────────────────────────────────────────────────────
+// 「숫자 받기」 작업이 날마다 아침 9시쯤 stats.json 을 저장소에 적는다.
+// 사이트에는 안 올라가는 파일이라 열쇠로만 읽힌다. 남은 못 본다.
+var STATS = 'stats.json', statsSha = '';
+function n0(v) { return (v == null || isNaN(v)) ? '-' : Number(v).toLocaleString('ko-KR'); }
+function pct(a, b) { if (!b) return ''; var p = Math.round((a - b) / b * 100); return (p > 0 ? '▲ ' : p < 0 ? '▼ ' : '· ') + Math.abs(p) + '%'; }
+function kday(off) { return new Date(Date.now() + 9 * 3600e3 - off * 86400e3).toISOString().slice(0, 10); }
+function sum(days, key, sub, from, to) {
+  var t = 0, has = false;
+  for (var i = from; i <= to; i++) { var d = days[kday(i)]; if (d && d[key] && d[key][sub] != null) { t += d[key][sub]; has = true; } }
+  return has ? t : null;
+}
+function lastWith(days, key) {
+  var ks = Object.keys(days).sort();
+  for (var i = ks.length - 1; i >= 0; i--) if (days[ks[i]][key]) return { d: ks[i], v: days[ks[i]][key] };
+  return null;
+}
+
+// 막대 하나에 값 하나. 막대에 손을 올리면 날짜와 값이 뜬다. 가장 큰 날과 마지막 날만 숫자를 적는다.
+function bars(days, key, sub, label, unit, line) {
+  var xs = [], i;
+  for (i = 29; i >= 0; i--) { var d = kday(i), o = days[d]; xs.push({ d: d, v: o && o[key] && o[key][sub] != null ? o[key][sub] : null }); }
+  var vals = xs.filter(function (x) { return x.v != null; });
+  if (!vals.length) return '<div class="chart"><div class="ct">' + label + '</div><p class="none">아직 모인 숫자가 없습니다.</p></div>';
+  var max = Math.max.apply(null, vals.map(function (x) { return x.v; })) || 1;
+  var W = 600, H = 120, bw = W / 30, h = '';
+  xs.forEach(function (x, k) {
+    if (x.v == null) return;
+    var bh = Math.max(2, Math.round(x.v / max * (H - 22)));
+    var tip = x.d.slice(5).replace('-', '.') + '  ' + n0(x.v) + unit;
+    if (line) {
+      h += '<circle cx="' + (k * bw + bw / 2) + '" cy="' + (H - bh) + '" r="4" class="dot"><title>' + tip + '</title></circle>';
+    } else {
+      h += '<rect x="' + (k * bw + 2) + '" y="' + (H - bh) + '" width="' + (bw - 4) + '" height="' + bh + '" rx="3" class="bar"><title>' + tip + '</title></rect>';
+    }
+  });
+  if (line) {
+    var pts = xs.map(function (x, k) { return x.v == null ? null : (k * bw + bw / 2) + ',' + (H - Math.max(2, Math.round(x.v / max * (H - 22)))); }).filter(Boolean);
+    h = '<polyline points="' + pts.join(' ') + '" class="ln"/>' + h;
+  }
+  var last = vals[vals.length - 1];
+  return '<div class="chart"><div class="ct">' + label + '<span>가장 많은 날 ' + n0(max) + unit + ' · 마지막 ' + last.d.slice(5).replace('-', '.') + ' ' + n0(last.v) + unit + '</span></div>'
+    + '<svg viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="none" role="img" aria-label="' + label + ' 최근 30일">'
+    + '<line x1="0" y1="' + H + '" x2="' + W + '" y2="' + H + '" class="base"/>' + h + '</svg>'
+    + '<div class="xa"><span>' + xs[0].d.slice(5).replace('-', '.') + '</span><span>오늘</span></div></div>';
+}
+
+function tile(k, v, sub, good) {
+  return '<div class="tile"><div class="tk">' + k + '</div><div class="tv">' + v + '</div>'
+    + (sub ? '<div class="ts' + (good === true ? ' up' : good === false ? ' down' : '') + '">' + sub + '</div>' : '') + '</div>';
+}
+
+function rowsHtml(title, rows, fmt, empty) {
+  return '<div class="slist"><h3>' + title + '</h3>' + (rows && rows.length
+    ? '<ol>' + rows.map(fmt).join('') + '</ol>' : '<p class="none">' + (empty || '아직 없습니다.') + '</p>') + '</div>';
+}
+
+var CHN = { 'Organic Search': '검색', 'Direct': '주소 직접·즐겨찾기', 'Referral': '다른 사이트 링크',
+  'Organic Social': 'SNS', 'Unassigned': '알 수 없음', 'Paid Search': '검색 광고', 'Email': '메일' };
+
+var LAST = null, TREND = 'users', TOPS = 'today';
+function spark(days, key, sub) {
+  var pts = [], vals = [], i;
+  for (i = 13; i >= 0; i--) { var o = days[kday(i)]; vals.push(o && o[key] && o[key][sub] != null ? o[key][sub] : (key === 'posts' && o ? o.posts : null)); }
+  var got = vals.filter(function (v) { return v != null; });
+  if (got.length < 3) return '';
+  var mx = Math.max.apply(null, got) || 1, mn = Math.min.apply(null, got);
+  vals.forEach(function (v, k) { if (v != null) pts.push((k / 13 * 64).toFixed(1) + ',' + (22 - (mx === mn ? 11 : (v - mn) / (mx - mn) * 20) - 1).toFixed(1)); });
+  return '<svg viewBox="0 0 64 22" preserveAspectRatio="none" aria-hidden="true"><polyline points="' + pts.join(' ') + '"/></svg>';
+}
+function kp(k, v, unit, sub, good, sp) {
+  return '<div class="kp">' + (sp || '') + '<div class="k">' + k + '</div><div class="v">' + v + (unit && v !== '-' ? '<small>' + unit + '</small>' : '') + '</div>'
+    + '<div class="s' + (good === true ? ' up' : good === false ? ' down' : '') + '">' + (sub || '&nbsp;') + '</div></div>';
+}
+function mmss(sec) { if (sec == null) return '-'; var m = Math.floor(sec / 60), s = sec % 60; return m ? m + '분 ' + s + '초' : s + '초'; }
+function titleOf(path) {
+  var m = String(path || '').match(/^[/]article[/]([^/?#]+)/);
+  if (m) { var slug = decodeURIComponent(m[1]); for (var i = 0; i < ALL.length; i++) if (ALL[i].s === slug) return ALL[i].t; }
+  var named = { '/': '홈', '/picks/': '이어 읽기', '/basics/': '밑바탕', '/words/': '용어 사전', '/saved/': '저장한 글', '/notes/': '편집 노트',
+    '/corrections/': '정정 기록', '/market/': '시장 숫자', '/search/': '찾기', '/economy/': '경제', '/society/': '사회', '/living/': '생활',
+    '/policy/': '정책', '/technology/': '기술', '/environment/': '환경' };
+  return named[path] || path;
+}
+// 구글이 바깥 링크 누름을 스스로 센 것(click)과 우리가 심은 것(banner_click)은 한 번 누르면 둘 다 생긴다.
+// 둘을 더하면 두 번 센다. 역사가 긴 click 을 쓰고, click 이 없을 때만 banner_click 을 쓴다.
+function isBanner(u) { u = String(u || '').replace(/[/]$/, ''); return BHREF.some(function (h) { return u.indexOf(String(h).replace(/[/]$/, '')) === 0; }); }
+function outRows(rows) {
+  rows = rows || [];
+  var c = rows.filter(function (x) { return x.ev === 'click'; });
+  return c.length ? c : rows.filter(function (x) { return x.ev === 'banner_click'; });
+}
+function bannerRows(rows) { return outRows(rows).filter(function (x) { return x.ev === 'banner_click' || isBanner(x.url); }); }
+function drawStats(s) {
+  LAST = s;
+  var l = s.latest || {}, days = s.days || {}, g = l.ga || {};
+  var atHm = l.at ? l.at.slice(11, 16) : '';
+  $('sat').textContent = l.at ? '· ' + l.at + ' 기준' : '';
+  var td = days[kday(0)] || {}, ya = days[kday(1)] || {}, yb = days[kday(2)] || {};
+  var u7 = sum(days, 'ga', 'users', 0, 6), u7b = sum(days, 'ga', 'users', 7, 13);
+  var im7 = sum(days, 'sc', 'impressions', 0, 6), im7b = sum(days, 'sc', 'impressions', 7, 13);
+  var cl7 = sum(days, 'sc', 'clicks', 0, 6);
+  var ix = lastWith(days, 'idx');
+  var c = l.counts || {}, e = g.engage;
+  var tp = ALL.length ? ALL.filter(function (x) { return x.p === todayP(); }).length : (td.posts != null ? td.posts : null);
+  var bnRows = bannerRows(g.clicks), bn = bnRows.reduce(function (a, x) { return a + x.count; }, 0),
+      bnU = bnRows.reduce(function (a, x) { return a + x.users; }, 0);
+  $('kpi').innerHTML =
+      kp('오늘 방문자', td.ga ? n0(td.ga.users) : '-', '명', (atHm ? atHm + '까지' : '') + (g.realtime != null ? ' · 그때 접속 ' + g.realtime + '명' : ''), null, '')
+    + kp('어제 방문자', ya.ga ? n0(ya.ga.users) : '-', '명', ya.ga && yb.ga ? '그 전날 ' + n0(yb.ga.users) + '명' : '', ya.ga && yb.ga ? ya.ga.users >= yb.ga.users : null, spark(days, 'ga', 'users'))
+    + kp('7일 방문자', u7 != null ? n0(u7) : '-', '명', u7b ? '앞 7일보다 ' + pct(u7, u7b) : '', u7b ? u7 >= u7b : null, '')
+    + kp('머문 시간 · 7일', e ? mmss(e.sec) : '-', '', e ? '한 번에 ' + e.ppv + '쪽 · 참여 ' + e.rate + '%' : '', e && e.secPrev ? e.sec >= e.secPrev : null, '')
+    + kp('오늘 올린 글', tp != null ? n0(tp) : '-', '편', c.news != null ? '전체 해설 ' + n0(c.news) + ' · 밑바탕 ' + n0(c.basics) : '', null, spark(days, 'posts', ''))
+    + kp('배너 누름 · 30일', g.clicks ? n0(bn) : '-', '번', g.clicks ? n0(bnU) + '명이 눌렀습니다' : '', null, '')
+    + kp('검색 노출 · 7일', im7 != null ? n0(im7) : '-', '번', im7 != null ? '클릭 ' + n0(cl7) + '번' + (im7b ? ' · ' + pct(im7, im7b) : '') : '이틀 늦게 옵니다', im7b ? im7 >= im7b : null, spark(days, 'sc', 'impressions'))
+    + kp('구글 색인', ix ? n0(ix.v.indexed) : '-', ix ? '/ ' + ix.v.total : '', ix ? Math.round(ix.v.indexed / ix.v.total * 100) + '% · ' + ix.d.slice(5).replace('-', '.') + ' 검사' : '', null, spark(days, 'idx', 'indexed'));
+  drawTrend(); drawTops(); drawTodo();
+}
+function drawTrend() {
+  var s = LAST; if (!s) { $('trend').innerHTML = '<p class="none">아직 숫자가 없습니다.</p>'; return; }
+  var d = s.days || {};
+  if (TREND === 'posts') {
+    // 올린 글은 days[날짜].posts 에 편수로만 있다. bars 가 읽을 모양으로 잠깐 옮긴다.
+    var tmp = {}; Object.keys(d).forEach(function (k) { if (d[k].posts != null) tmp[k] = { p: { n: d[k].posts } }; });
+    var p7 = 0; for (var i = 0; i < 7; i++) { var o = d[kday(i)]; p7 += (o && o.posts) || 0; }
+    $('trendn').textContent = '지난 7일 ' + p7 + '편';
+    $('trend').innerHTML = bars(tmp, 'p', 'n', '하루에 올라간 글 (해설 + 밑바탕)', '편', false);
+    return;
+  }
+  var m = { users: ['ga', 'users', '방문자 (하루)', '명', false], impressions: ['sc', 'impressions', '구글 검색에 뜬 횟수 (하루)', '번', false],
+            clicks: ['sc', 'clicks', '구글 검색에서 눌린 횟수 (하루)', '번', false], indexed: ['idx', 'indexed', '구글에 들어간 쪽 수', '쪽', true] }[TREND];
+  var t30 = sum(d, m[0], m[1], 0, 29);
+  $('trendn').textContent = m[0] === 'idx' ? '' : t30 != null ? '30일 합 ' + n0(t30) + m[3] : '';
+  $('trend').innerHTML = bars(d, m[0], m[1], m[2], m[3], m[4])
+    + (m[0] === 'sc' ? '<p class="note">서치콘솔 숫자는 구글이 이틀쯤 늦게 줍니다. 최근 이틀이 비어 있는 건 정상입니다.</p>' : '');
+}
+function drawTops() {
+  var s = LAST, l = (s && s.latest) || {}, g = l.ga || {}, sc = l.sc || {}, h = '', n = '';
+  var ol = function (rows, fmt, empty) {
+    return rows && rows.length ? '<ol>' + rows.slice(0, 20).map(fmt).join('') + '</ol>' : '<p class="none">' + (empty || '아직 없습니다.') + '</p>';
+  };
+  var page = function (x) {
+    return '<li><a href="' + esc0(x.path) + '" target="_blank" title="' + esc0(x.path) + '">' + esc0(titleOf(x.path) !== x.path ? titleOf(x.path) : (x.title || x.path)) + '</a><b>' + n0(x.views) + '번 · ' + n0(x.users) + '명</b></li>';
+  };
+  if (TOPS === 'today') { h = ol(g.topToday, page, '오늘 기록이 아직 없습니다.'); n = l.at ? l.at.slice(11, 16) + '까지' : ''; }
+  if (TOPS === 'pages') { h = ol(g.topPages, page, '지난 7일 기록이 아직 없습니다.'); n = '조회 · 사람'; }
+  if (TOPS === 'p28') { h = ol(g.top28, page, '30일 기록이 아직 없습니다.'); n = '조회 · 사람'; }
+  if (TOPS === 'landing') {
+    n = '7일 · 들어온 횟수 · 머문 비율';
+    h = ol(g.landing, function (x) {
+      return '<li><a href="' + esc0(x.path) + '" target="_blank" title="' + esc0(x.path) + '">' + esc0(titleOf(x.path)) + '</a><b>' + n0(x.sessions) + '번 · ' + x.engaged + '%</b></li>'; })
+      + '<p class="note">사람들이 우리 사이트에 처음 발을 디딘 쪽입니다. 머문 비율은 10초 넘게 있었거나 두 쪽 이상 본 방문의 몫입니다.</p>';
+  }
+  if (TOPS === 'ways') {
+    n = '7일';
+    h = ol(g.channels, function (x) { return '<li><span>' + esc0(CHN[x.name] || x.name) + '</span><b>' + n0(x.sessions) + '번 방문</b></li>'; })
+      + (g.sources && g.sources.length ? '<p class="sub">어디서 왔나</p>' + ol(g.sources, function (x) {
+        return '<li><span>' + esc0(x.name === '(direct)' ? '주소 직접·즐겨찾기' : x.name) + '</span><b>' + n0(x.sessions) + '번</b></li>'; }) : '');
+  }
+  if (TOPS === 'queries') {
+    n = '28일';
+    h = ol(sc.queries, function (x) {
+      return '<li><span>' + esc0(x.q) + '</span><b>' + n0(x.impressions) + '번 뜸 · ' + n0(x.clicks) + '클릭 · ' + x.position + '위</b></li>'; },
+      '아직 검색어가 없습니다. 구글에 뜨기 시작하면 여기 쌓입니다.');
+  }
+  if (TOPS === 'clicks') {
+    n = '30일 · 누른 횟수 · 사람';
+    h = ol(outRows(g.clicks), function (x) {
+      var b = x.ev === 'banner_click' || isBanner(x.url);
+      return '<li><span><i class="tag' + (b ? ' b">배너' : '">바깥 링크') + '</i>' + esc0(String(x.url || '(주소 없음)').replace(/^https?:[/][/]/, '')) + '</span><b>' + n0(x.count) + '번 · ' + n0(x.users) + '명</b></li>'; },
+      '아직 누른 기록이 없습니다.')
+      + '<p class="note">우리 사이트 밖으로 나간 누름을 구글이 센 것입니다. 배너 주소로 나간 것에 「배너」를 붙였습니다. 관리실 열쇠가 든 브라우저의 누름은 9월 30일부터 빠집니다.</p>';
+  }
+  if (TOPS === 'devices') {
+    n = '7일';
+    var dv = g.devices || [], tot = dv.reduce(function (a, x) { return a + x.sessions; }, 0) || 1;
+    var DN = { mobile: '휴대폰', desktop: '컴퓨터', tablet: '태블릿', 'smart tv': 'TV' };
+    h = dv.length ? dv.map(function (x) {
+      var p = Math.round(x.sessions / tot * 100);
+      return '<div class="dv"><span>' + esc0(DN[x.name] || x.name) + '</span><s style="width:' + Math.max(2, p) + '%"></s><b>' + p + '%</b></div>';
+    }).join('') : '<p class="none">아직 없습니다.</p>';
+    var hs = g.hours || [];
+    if (hs.length) {
+      var by = []; for (var i = 0; i < 24; i++) by.push(0);
+      hs.forEach(function (x) { by[x.h] = x.users; });
+      var mx = Math.max.apply(null, by) || 1, top = by.indexOf(mx);
+      h += '<p class="sub">시간대 (한국 시각) · 가장 많은 때 ' + top + '시</p><div class="hb">' + by.map(function (v, k) {
+        return '<i style="height:' + Math.max(2, Math.round(v / mx * 100)) + '%" title="' + k + '시 ' + v + '명"></i>'; }).join('') + '</div>'
+        + '<div class="hx"><span>0시</span><span>6시</span><span>12시</span><span>18시</span><span>23시</span></div>';
+    }
+  }
+  $('topsn').textContent = n;
+  $('tops').innerHTML = h;
+}
+function tabs(id, set) {
+  $(id).addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    [].forEach.call($(id).querySelectorAll('button'), function (x) { x.classList.toggle('on', x === b); });
+    set(b.getAttribute('data-k'));
+  });
+}
+tabs('ttabs', function (k) { TREND = k; drawTrend(); });
+tabs('otabs', function (k) { TOPS = k; drawTops(); });
+$('lcats').addEventListener('click', function (e) {
+  var b = e.target.closest('button'); if (!b) return;
+  LCAT = b.getAttribute('data-k') || ''; drawCats(); drawList();
+});
+
+function loadStats(quiet) {
+  return gh('/contents/' + STATS + '?ref=main').then(function (j) {
+    if (!j) { $('kpi').innerHTML = '<p class="none">아직 숫자를 한 번도 안 받았습니다. 「숫자 새로 받기」를 눌러보세요.</p>'; drawTrend(); drawTops(); drawTodo(); return ''; }
+    var s; try { s = JSON.parse(b64dec(j.content)); } catch (e) { s = {}; }
+    drawStats(s);
+    return j.sha;
+  }).catch(function (e) {
+    if (!quiet) $('kpi').innerHTML = '<p class="none">숫자를 불러오지 못했습니다. ' + esc0(why(e)) + '</p>';
+    return '';
+  });
+}
+
+var sT = null;
+$('sgo').onclick = function () {
+  var b = $('sgo'); b.disabled = true;
+  $('sm').className = 'msg'; $('sm').textContent = '숫자 받기 작업을 깨우는 중…';
+  gh('/actions/workflows/stats.yml/dispatches', { method: 'POST',
+    headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ref: 'main' }) })
+  .then(function () {
+    $('sm').textContent = '받는 중 · 1분쯤. 끝나면 저절로 바뀝니다';
+    var n = 0, before = statsSha;
+    clearInterval(sT);
+    sT = setInterval(function () {
+      if (++n > 30) { clearInterval(sT); b.disabled = false; $('sm').textContent = '아직 안 끝났습니다. 조금 뒤에 새로고침해 보세요.'; return; }
+      loadStats(true).then(function (sha) {
+        if (sha && sha !== before) { statsSha = sha; clearInterval(sT); b.disabled = false; $('sm').className = 'msg'; $('sm').textContent = '새로 받았습니다'; loadRuns(); }
+      });
+    }, 15000);
+  }).catch(function (e) {
+    b.disabled = false; $('sm').className = 'msg err';
+    $('sm').textContent = '작업을 깨우지 못했습니다. ' + why(e) + (String(e.message) === '404' ? ' (stats.yml 이 아직 저장소에 없을 수 있습니다)' : '');
+  });
+};
+
+$('f').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var v = $('k').value.trim();
+  if (!v) { say('열쇠를 넣어주세요.', 1); return; }
+  say('확인하는 중…');
+  fetch(API, { headers: { Authorization: 'Bearer ' + v, Accept: 'application/vnd.github+json' } })
+    .then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      try { localStorage.setItem('yomo-gh', v); localStorage.setItem('yomo-edit', '1'); } catch (e2) {}
+      open_();   // 문을 감추면 브라우저가 「암호를 저장할까요?」를 띄운다
+    })
+    .catch(function (e2) { say('열쇠가 맞지 않습니다. (' + e2.message + ')', 1); });
+});
+$('isend').onclick = function () { sendInbox(0); };
+$('iurl').addEventListener('keydown', function (e) { if (e.key === 'Enter') sendInbox(0); });
+$('iwhy').addEventListener('keydown', function (e) { if (e.key === 'Enter') sendInbox(0); });
+$('lq').addEventListener('input', drawList);
+// 「블로그」 — 네이버 블로그에 올릴 것을 칸별로 나눠 한 창에 띄운다.
+// 사진과 본문을 한 번에 붙이는 단추를 시험했다가 뺐다(2026-10-03). 사진을 주소로 넣어도, 파일째 글에 담아도
+// 네이버가 사진을 자기 쪽에 올리지 않아 「대표」가 안 잡혔다. 사진은 따로(png 클립보드) 붙여야 「대표」가 된다.
+// 제목·본문·사진·태그를 따로 복사하게 해서, 붙여넣은 뒤 잘라 옮기는 일이 없게 한다.
+// 글 전체를 옮기면 중복 글이 되어 둘 다 손해다. 소개·3줄 요약·링크만.
+// 링크 끝의 utm 표시 덕에 관리실 「들어온 길」에 naver_blog 로 따로 잡힌다.
+var BP = { s: '', t: '', body: '', tags: '', img: '', name: '' };
+// 블로그에 올린 글 표시 — 저장소 blog-posted.json 에 { 글주소: 올린 날 } 로 남긴다.
+// 브라우저가 아니라 저장소에 두어야 휴대폰·컴퓨터 어디서 봐도 같다.
+var BLOGF = 'blog-posted.json', BLOG = {};
+function loadBlog() {
+  return gh('/contents/' + BLOGF + '?ref=main').then(function (j) {
+    BLOG = {}; if (j) { try { BLOG = JSON.parse(b64dec(j.content)) || {}; } catch (e) { BLOG = {}; } }
+    drawCats(); drawList();
+  }).catch(function () {});
+}
+function saveBlog(slug, on) {
+  // 저장 직전에 다시 읽는다. 다른 기기에서 그 사이 표시했을 수 있다.
+  return gh('/contents/' + BLOGF + '?ref=main').then(function (j) {
+    var cur = {}, sha = '';
+    if (j) { sha = j.sha; try { cur = JSON.parse(b64dec(j.content)) || {}; } catch (e) { cur = {}; } }
+    if (on) cur[slug] = kday(0); else delete cur[slug];
+    var body = { message: '블로그 올림 표시 [skip ci]', content: b64enc(JSON.stringify(cur, null, 1) + String.fromCharCode(10)), branch: 'main' };
+    if (sha) body.sha = sha;
+    return gh('/contents/' + BLOGF, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+      .then(function () { BLOG = cur; drawCats(); drawList(); });
+  });
+}
+function bpDoneBtn() {
+  var d = BLOG[BP.s];
+  $('bpDone').textContent = d ? '올린 표시 지우기' : '블로그에 올렸어요 ✓';
+  $('bpDone').className = d ? 'sub' : '';
+  $('bpDoneL').innerHTML = d ? '<b>' + esc0(d) + '</b>에 블로그에 올린 것으로 표시돼 있어요' : '발행까지 끝났으면 눌러 두세요. 목록에 <b>✓ 올림</b>으로 바뀌어요';
+}
+function bpCopy(btn, text) {
+  (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(function () {
+    var o = btn.textContent; btn.textContent = '복사됨 ✓'; btn.classList.add('ok');
+    setTimeout(function () { btn.textContent = o; btn.classList.remove('ok'); }, 1800);
+  }).catch(function () { window.prompt('복사하세요', text); });
+}
+function bpImg(btn) {
+  // 클립보드는 png 만 받는다. 사이트 사진(jpg)을 그려서 png 로 바꿔 넣는다.
+  var o = btn.textContent; btn.textContent = '준비 중…';
+  fetch(BP.img).then(function (r) { return r.blob(); }).then(function (bl) { return createImageBitmap(bl); }).then(function (bm) {
+    var c = document.createElement('canvas'); c.width = bm.width; c.height = bm.height;
+    c.getContext('2d').drawImage(bm, 0, 0);
+    return new Promise(function (res) { c.toBlob(res, 'image/png'); });
+  }).then(function (png) {
+    return navigator.clipboard.write([new ClipboardItem({ 'image/png': png })]);
+  }).then(function () {
+    btn.textContent = '복사됨 ✓'; btn.classList.add('ok');
+    setTimeout(function () { btn.textContent = o; btn.classList.remove('ok'); }, 1800);
+  }).catch(function () { btn.textContent = o; bpDown(); });
+}
+function bpDown() {
+  var a = document.createElement('a'); a.href = BP.img; a.download = BP.name; document.body.appendChild(a); a.click(); a.remove();
+}
+$('list').addEventListener('click', function (e) {
+  var b = e.target.closest('button.bl'); if (!b) return;
+  var x = null; for (var i = 0; i < ALL.length; i++) if (ALL[i].s === b.getAttribute('data-s')) x = ALL[i];
+  if (!x) return;
+  bpOpen(x, b);
+});
+function bpOpen(x, b) {
+  var N = String.fromCharCode(10), url = 'https://yomojomo.kr/article/' + encodeURIComponent(x.s) + '/', old = b.textContent;
+  b.disabled = true; b.textContent = '여는 중';
+  return fetch('/article/' + encodeURIComponent(x.s) + '/').then(function (r) { return r.text(); }).then(function (html) {
+    var d = new DOMParser().parseFromString(html, 'text/html'), pts = [];
+    [].forEach.call(d.querySelectorAll('h2'), function (h) {
+      if (h.textContent.trim() !== '3줄 요약') return;
+      var ul = h.nextElementSibling;
+      if (ul) [].forEach.call(ul.querySelectorAll('li'), function (li) { pts.push(li.textContent.replace(/[ ]+/g, ' ').trim()); });
+    });
+    var og = d.querySelector('meta[property="og:image"]');
+    var ck = CATK[x.c], tags = ['요모조모', '뉴스해설'].concat(ck ? [ck[0]] : []).concat(x.p ? [] : ['밑바탕']);
+    BP.s = x.s; BP.t = x.t; bpDoneBtn();
+    BP.body = (x.d ? x.d + N + N : '')
+      + (pts.length ? '3줄 요약' + N + pts.map(function (p) { return '· ' + p; }).join(N) + N + N : '')
+      + '전체 해설은 요모조모에서 읽을 수 있어요.' + N + url + '?utm_source=naver_blog&utm_medium=blog';
+    BP.tags = tags.join(' ');
+    BP.img = x.i || (og ? String(og.getAttribute('content')).replace('https://yomojomo.kr', '') : '');
+    BP.name = x.s + '.jpg';
+    $('bpT').textContent = BP.t;
+    $('bpB').textContent = BP.body;
+    $('bpG').textContent = tags.map(function (t) { return '#' + t; }).join(' ');
+    $('bpI').src = BP.img; $('bpIw').hidden = !BP.img;
+    $('bp').hidden = false;
+    $('bp').querySelector('.bp-box').scrollTop = 0;
+  }).catch(function () { alert('글을 불러오지 못했습니다.'); }).then(function () {
+    // 목록 단추는 원래 글자로 되돌린다
+    b.disabled = false; if (b.classList.contains('bl')) b.textContent = old; else bpDoneBtn();
+  });
+}
+$('bp').addEventListener('click', function (e) {
+  if (e.target === $('bp') || e.target.closest('.bp-x')) { $('bp').hidden = true; return; }
+  var k = e.target.closest('[data-c]'); if (!k) return;
+  var c = k.getAttribute('data-c');
+  if (c === 't') bpCopy(k, BP.t);
+  if (c === 'b') bpCopy(k, BP.body);
+  if (c === 'g') bpCopy(k, BP.tags);
+  if (c === 'i') bpImg(k);
+  if (c === 'd') bpDown();
+  if (c === 'done') {
+    var on = !BLOG[BP.s]; k.disabled = true; k.textContent = '저장 중…';
+    saveBlog(BP.s, on).then(function () {
+      k.disabled = false;
+      // 올린 표시만 하고 창을 닫는다. 다음에 올릴 글은 목록에서 직접 고른다(2026-10-07 사용자 요청으로 「다음 글」 자동 열기를 뺐다).
+      if (on) { $('bp').hidden = true; } else { bpDoneBtn(); }
+    }).catch(function (er) { k.disabled = false; bpDoneBtn(); alert('표시를 저장하지 못했습니다. ' + why(er)); });
+  }
+});
+document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { $('bp').hidden = true; $('up').hidden = true; $('bl').hidden = true; } });
+$('out').onclick = function () {
+  document.body.classList.remove('in');
+  try { localStorage.removeItem('yomo-gh'); localStorage.removeItem('yomo-edit'); } catch (e) {}
+  location.reload();
+};
+try { if (localStorage.getItem('yomo-gh')) open_(); } catch (e) {}
+</script>
+</body>
+</html>

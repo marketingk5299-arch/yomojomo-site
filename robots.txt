@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /stats/
+
+User-agent: Yeti
+Allow: /
+Disallow: /admin/
+Disallow: /stats/
+
+Sitemap: https://yomojomo.kr/sitemap.xml
+
+# Daum webmaster verification
+#DaumWebMasterTool:4c9c154fa45b22d252fabbb4f2aa915ec66f2b481955e73bb2d526677e452140:WiejS/EdbXg9VKmepY6BWg==

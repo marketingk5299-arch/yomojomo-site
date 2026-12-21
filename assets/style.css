@@ -1,0 +1,1800 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css');
+
+:root{
+  --ink:#111418;
+  --ink-2:#3d4650;
+  --muted:#6b7684;
+  --line:#e6e9ee;
+  --bg:#ffffff;
+  --soft:#f4f6f9;
+  --accent:#8ed600;
+  --badge:#eef1f6;
+  --box-sum:#eef2f7;
+  --box-key:#eef6e2;
+  --max:1120px;
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  line-height:1.75;
+  word-break:keep-all;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+/* header */
+.site-head{padding:34px 0 0}
+.head-row{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+.logo{font-size:34px;font-weight:800;letter-spacing:-.04em;line-height:1;position:relative}
+.logo .dot{color:var(--accent)}
+.head-sub{color:var(--ink-2);font-size:15px}
+.head-right{margin-left:auto;color:var(--muted);font-size:14px}
+
+.nav{display:flex;gap:30px;align-items:center;margin-top:26px;font-size:17px;font-weight:600}
+.nav a{color:var(--ink)}
+.nav a.on{color:var(--ink);border-bottom:2px solid var(--ink);padding-bottom:4px}
+.nav .right{margin-left:auto;font-size:14px;font-weight:500;color:var(--muted)}
+
+.tagline{display:flex;margin-top:46px;color:var(--muted);font-size:14px}
+.tagline .r{margin-left:auto}
+
+/* hero */
+.hero{position:relative;margin-top:18px;border-radius:14px;overflow:hidden;min-height:420px;display:flex;align-items:flex-end;background:#222}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.72) 0%,rgba(0,0,0,.25) 55%,rgba(0,0,0,.1) 100%)}
+.hero .inner{position:relative;padding:38px;color:#fff;max-width:840px}
+.badge{display:inline-block;background:rgba(255,255,255,.92);color:var(--ink);font-size:13px;font-weight:700;padding:7px 13px;border-radius:8px;margin-bottom:18px}
+.hero h1{font-size:42px;line-height:1.28;margin:0 0 14px;font-weight:800;letter-spacing:-.03em}
+.hero p{margin:0 0 20px;font-size:16px;color:#e8ebef}
+.more{display:inline-block;font-weight:700;border-bottom:3px solid var(--accent);padding-bottom:3px}
+
+/* list */
+.sec-title{margin:64px 0 8px;font-size:22px;font-weight:800;letter-spacing:-.02em}
+.sec-desc{color:var(--muted);font-size:14px;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.card .thumb{aspect-ratio:3/2;background:var(--soft);overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
+.card .body{padding:18px 18px 22px;display:flex;flex-direction:column;flex:1}
+.card .cat{font-size:12px;font-weight:700;color:var(--ink-2);background:var(--badge);display:inline-block;padding:4px 9px;border-radius:6px;align-self:flex-start;margin-bottom:10px}
+.card h3{font-size:18px;line-height:1.45;margin:0 0 8px;font-weight:700;letter-spacing:-.02em}
+.card p{margin:0;color:var(--muted);font-size:14px;flex:1}
+.card .date{margin-top:14px;font-size:12px;color:var(--muted)}
+
+/* article */
+.article{max-width:760px;margin:0 auto}
+.art-head{margin:54px 0 28px}
+.art-head .cat{font-size:13px;font-weight:700;color:var(--ink-2);background:var(--badge);display:inline-block;padding:5px 11px;border-radius:7px}
+.art-head h1{font-size:36px;line-height:1.32;margin:16px 0 12px;font-weight:800;letter-spacing:-.03em}
+.art-head .meta{color:var(--muted);font-size:14px}
+
+.box-sum{background:var(--box-sum);border-radius:14px;padding:30px 34px;margin:34px 0}
+.box-sum .label{font-size:13px;font-weight:700;color:#5f7a2e;margin-bottom:6px}
+.box-sum h2{font-size:24px;font-weight:800;margin:0 0 18px;letter-spacing:-.02em}
+.box-sum ul{margin:0;padding-left:20px}
+.box-sum li{margin:10px 0;color:var(--ink-2)}
+
+figure{margin:36px 0}
+figure img{border-radius:12px;width:100%}
+
+.article h2.sec{font-size:26px;font-weight:800;margin:46px 0 14px;letter-spacing:-.02em}
+.article h2.sec .num{display:block;font-size:14px;color:var(--accent);font-weight:800;margin-bottom:6px}
+.article p{margin:0 0 18px;color:var(--ink-2);font-size:17px}
+
+table.cmp{width:100%;border-collapse:collapse;margin:26px 0;font-size:15px}
+table.cmp th,table.cmp td{border:1px solid var(--line);padding:12px 14px;text-align:left}
+table.cmp th{background:var(--soft);font-weight:700}
+
+.box-num{background:var(--soft);border-radius:12px;padding:22px 26px;margin:26px 0}
+.box-num .n{font-size:30px;font-weight:800;letter-spacing:-.02em}
+.box-num .t{color:var(--muted);font-size:14px;margin-top:4px}
+
+.quote{border-left:4px solid var(--accent);padding:6px 0 6px 18px;margin:28px 0;font-size:19px;font-weight:600;color:var(--ink)}
+
+/* 나중에 읽기 — 담아둔 글 */
+.sbtn.save.on{border-color:var(--ink);background:var(--soft)}
+/* 담아둔 글 개수 배지.
+   [hidden] 은 기본이 display:none 인데, 아래에서 display 를 지정하면 그게 이긴다.
+   그래서 0 개일 때도 빈 배지가 자리를 차지해 그 알약만 커 보였다. 아래 한 줄이 그 걸림돌이다. */
+.nv .svcount{display:inline-block;margin-left:5px;min-width:16px;padding:0 4px;
+  border-radius:99px;background:var(--ink);color:#fff;font-size:10.5px;font-weight:800;
+  height:14px;line-height:14px;text-align:center;vertical-align:middle}
+.nv .svcount[hidden]{display:none}
+.nv.on .svcount{background:#fff;color:var(--ink)}
+
+.savedpage .empty{color:var(--muted);font-size:16px;line-height:1.8;margin:30px 0}
+.svlist{list-style:none;margin:26px 0 0;padding:0}
+.svi{display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.svi:first-child{border-top:1px solid var(--line)}
+.svi>a{flex:1;min-width:0;color:inherit;text-decoration:none;display:block}
+.svcat{display:inline-block;font-size:11.5px;font-weight:800;color:var(--muted);letter-spacing:.02em}
+.svt{display:block;margin:3px 0 2px;font-size:17px;font-weight:700;line-height:1.5;letter-spacing:-.02em}
+.svi>a:hover .svt{text-decoration:underline}
+.svd{display:block;font-size:12.5px;color:var(--muted)}
+.svx{flex:0 0 auto;border:1px solid var(--line);background:transparent;border-radius:8px;
+  padding:7px 12px;font:inherit;font-size:13px;color:var(--muted);cursor:pointer}
+.svx:hover{border-color:var(--ink);color:var(--ink)}
+.svtools{margin-top:24px}
+.svnote{margin-top:30px;padding-top:18px;border-top:1px dashed var(--line);
+  color:var(--muted);font-size:13.5px;line-height:1.8}
+@media (max-width:640px){ .svt{font-size:16px} .svx{padding:6px 10px;font-size:12.5px} }
+@media print{ .sbtn.save,.nv .svcount{display:none} }
+
+/* 이 숫자는 큰 건가 — 글로는 감이 안 오는 크기를 눈으로 */
+.scale{margin:28px 0;padding:20px 22px;border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+.sclabel{font-size:14.5px;font-weight:800;color:var(--ink-2);margin:0 0 14px;letter-spacing:-.01em}
+
+.scbars{display:grid;gap:11px}
+.scrow{display:grid;grid-template-columns:minmax(96px,auto) 1fr;
+       grid-template-areas:"name val" "bar bar";gap:4px 14px;align-items:baseline}
+.scname{grid-area:name;font-size:14px;font-weight:600;color:var(--ink-2);white-space:nowrap}
+.scval{grid-area:val;text-align:right;font-size:15.5px;font-weight:800;letter-spacing:-.02em}
+.scval i{font-style:normal;font-size:12.5px;font-weight:600;color:var(--muted);margin-left:3px}
+.scbar{grid-area:bar;display:block;height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.scbar>span{display:block;height:100%;border-radius:99px;background:var(--tone,var(--ink));opacity:.45}
+.scrow.now .scname{color:var(--ink);font-weight:800}
+.scrow.now .scbar>span{opacity:1}
+
+.scconv{margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);display:grid;gap:9px}
+.sccv{display:flex;align-items:baseline;justify-content:space-between;gap:14px}
+.sccl{font-size:14px;color:var(--ink-2)}
+/* 값이 길면 줄을 바꾼다. nowrap 이면 상자 밖으로 삐져나가 글자가 잘린다. */
+.sccn{font-size:17px;font-weight:800;letter-spacing:-.02em;color:var(--tone,var(--ink));
+      white-space:normal;text-align:right;min-width:0}
+.scnote{margin-top:12px;color:var(--muted);font-size:13px;line-height:1.65}
+
+@media (max-width:640px){
+  .scale{padding:16px 15px;border-radius:12px}
+  .scname{font-size:13.5px}
+  .scval{font-size:14.5px}
+  /* 좁은 화면에서는 이름표 밑으로 값을 내린다. 나란히 두면 값이 설 자리가 없다. */
+  .sccv{flex-direction:column;align-items:flex-start;gap:3px}
+  .sccn{font-size:16px;text-align:left}
+}
+@media print{ .scale{break-inside:avoid} }
+
+/* 직접 넣어보는 계산 칸 — 남의 숫자를 내 숫자로 바꾸는 자리 */
+.calc{max-width:760px;margin:38px auto;padding:24px 26px 22px;
+      border:1px solid var(--line);border-radius:16px;background:var(--card,#fff);
+      box-shadow:0 1px 3px rgba(17,20,24,.04)}
+.calchd{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 6px}
+.calctag{font-size:11.5px;font-weight:800;letter-spacing:.03em;color:var(--tone,var(--ink));
+         background:var(--tone-bg,var(--soft));border-radius:99px;padding:3px 10px}
+.calctitle{font-size:20px;font-weight:800;letter-spacing:-.02em;margin:0}
+.calcnote{color:var(--muted);font-size:14.5px;line-height:1.65;margin:0 0 16px}
+
+.calcin{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;margin:0 0 18px}
+.ci{display:flex;flex-direction:column;gap:6px}
+.cil{font-size:13.5px;font-weight:700;color:var(--ink-2)}
+.cif{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:10px;
+     padding:0 12px;background:var(--soft);transition:border-color .15s ease,background .15s ease}
+.cif:focus-within{border-color:var(--tone,var(--ink));background:var(--card,#fff)}
+.cif input{flex:1;min-width:0;border:0;background:transparent;outline:none;
+           font:inherit;font-size:17px;font-weight:700;letter-spacing:-.02em;
+           color:var(--ink);padding:11px 0;text-align:right;-moz-appearance:textfield}
+.cif input::-webkit-outer-spin-button,.cif input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.cif i{font-style:normal;font-size:13.5px;font-weight:600;color:var(--muted);flex:0 0 auto}
+
+.calcout{border-top:1px solid var(--line);padding-top:14px;display:grid;gap:2px}
+.co{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:7px 0}
+.col{font-size:14.5px;color:var(--ink-2);line-height:1.5}
+.cov{flex:0 0 auto;white-space:nowrap}
+.cov b{font-size:19px;font-weight:800;letter-spacing:-.02em}
+.cov i{font-style:normal;font-size:13px;font-weight:600;color:var(--muted);margin-left:4px}
+.co.big{padding:10px 0;border-bottom:1px solid var(--line)}
+.co.big .col{font-weight:700;color:var(--ink)}
+.co.big .cov b{font-size:26px;color:var(--tone,var(--ink))}
+
+.calccav{margin:14px 0 0;padding-top:13px;border-top:1px dashed var(--line);
+         color:var(--muted);font-size:13.5px;line-height:1.7}
+
+@media (max-width:640px){
+  .calc{padding:20px 17px 18px;border-radius:14px;margin:30px auto}
+  .calcin{grid-template-columns:1fr;gap:10px}
+  .calctitle{font-size:18px}
+  .cov b{font-size:17px}
+  .co.big .cov b{font-size:22px}
+  .co{gap:10px}
+}
+@media print{ .calc{break-inside:avoid} .cif{background:transparent} }
+
+/* 표의 숫자 칸에 깔리는 가로 막대 — 읽지 않아도 어느 쪽이 큰지 보인다 */
+.cmp td.num{vertical-align:top}
+.cmp td.num .v{display:block}
+.cmp td.num .bar{display:block;height:4px;border-radius:99px;margin-top:7px;
+                 background:var(--tone,var(--ink));opacity:.32;min-width:3px}
+@media print{ .cmp td.num .bar{opacity:.5} }
+
+/* 이 이야기의 앞뒤 — 같은 사안을 날짜순으로 잇는다 */
+.thread{max-width:760px;margin:44px auto 0;padding-top:28px;border-top:1px solid var(--line)}
+.thlabel{font-size:15px;font-weight:800;color:var(--muted);letter-spacing:.02em;margin:0 0 14px}
+.thlist{list-style:none;margin:0;padding:0}
+.thlist li{position:relative;padding:12px 0 12px 22px;border-bottom:1px solid var(--line)}
+.thlist li:last-child{border-bottom:0}
+.thlist li::before{content:"";position:absolute;left:3px;top:20px;width:7px;height:7px;
+                   border-radius:50%;background:var(--line)}
+.thlist li::after{content:"";position:absolute;left:6px;top:27px;bottom:-1px;width:1px;background:var(--line)}
+.thlist li:last-child::after{display:none}
+.thlist li.now::before{background:var(--tone,var(--ink));box-shadow:0 0 0 3px var(--tone-bg,var(--soft))}
+.thlist a{display:block;color:inherit;text-decoration:none}
+.thlist a:hover .thtitle{text-decoration:underline}
+.thdate{display:block;font-size:12.5px;color:var(--muted);font-weight:600;margin-bottom:3px}
+.thtitle{display:block;font-size:16.5px;font-weight:700;line-height:1.5;letter-spacing:-.02em}
+.thlist li.now .thtitle{color:var(--muted)}
+.thnow{display:inline-block;margin-top:4px;font-size:11.5px;font-weight:700;color:var(--tone,var(--ink));
+       background:var(--tone-bg,var(--soft));border-radius:99px;padding:2px 9px}
+@media (max-width:640px){ .thtitle{font-size:15.5px} .thread{margin-top:36px} }
+@media print{ .thread{display:none} }
+
+/* 3절 — 읽는 사람이 자기 줄을 찾는 갈래 */
+.cases{margin:28px 0;border-top:1px solid var(--line)}
+.case{display:grid;grid-template-columns:200px 1fr;gap:18px;
+      padding:16px 0;border-bottom:1px solid var(--line)}
+.case .who{font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--ink)}
+.case .what{color:var(--ink-2);font-size:16.5px;line-height:1.75}
+@media (max-width:640px){
+  .case{grid-template-columns:1fr;gap:5px;padding:14px 0}
+  .case .who{font-size:15.5px}
+  .case .what{font-size:15.5px}
+}
+
+/* 3절 끝 — 「가능성이 있어요」 대신 확인할 곳을 남긴다 */
+.checkpt{margin:28px 0;padding:18px 22px;border:1px solid var(--line);
+         border-left:4px solid var(--accent);border-radius:0 12px 12px 0;background:var(--soft)}
+.checkpt .cplabel{font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.02em;margin-bottom:6px}
+.checkpt .cpmain{font-size:17px;font-weight:700;line-height:1.55;letter-spacing:-.01em}
+.checkpt .cpnote{margin-top:6px;color:var(--ink-2);font-size:15px;line-height:1.7}
+@media (max-width:640px){ .checkpt{padding:15px 17px} .checkpt .cpmain{font-size:16px} }
+
+.box-key{background:var(--box-key);border-radius:14px;padding:30px 34px;margin:44px 0}
+.box-key h2{font-size:24px;font-weight:800;margin:0 0 16px;letter-spacing:-.02em}
+.box-key ul{margin:0;padding-left:20px}
+.box-key li{margin:10px 0;color:var(--ink-2)}
+
+.src{color:var(--muted);font-size:14px;margin-top:30px}
+
+/* footer */
+.site-foot{border-top:1px solid var(--line);margin-top:80px;padding:38px 0 70px;display:flex;gap:40px;flex-wrap:wrap}
+.site-foot .l{max-width:280px}
+.site-foot .flogo{font-size:26px;font-weight:800;letter-spacing:-.04em}
+.site-foot .flogo .dot{color:var(--accent)}
+.site-foot .fsub{color:var(--muted);font-size:14px;margin-top:6px}
+.site-foot .r{max-width:520px;color:var(--muted);font-size:14px}
+.site-foot .r p{margin:0 0 10px}
+
+@media (max-width:860px){
+  .grid{grid-template-columns:1fr 1fr}
+  .hero h1{font-size:30px}
+  .hero .inner{padding:26px}
+  .art-head h1{font-size:28px}
+}
+@media (max-width:560px){
+  .wrap{padding:0 18px}
+  .grid{grid-template-columns:1fr}
+  .logo{font-size:28px}
+  .nav{gap:20px;font-size:16px;overflow-x:auto}
+  .box-sum,.box-key{padding:24px 20px}
+}
+
+/* --- 추가 --- */
+a.logo{display:inline-block}
+.foot-in{display:flex;gap:40px;flex-wrap:wrap;width:100%}
+.empty{margin:70px 0;color:var(--muted)}
+.art-head .lead{color:var(--ink-2);font-size:18px;margin:0 0 12px}
+.tbl{overflow-x:auto;margin:26px 0}
+table.cmp{margin:0;min-width:520px}
+table.cmp caption{text-align:left;font-weight:700;padding-bottom:10px;color:var(--ink)}
+.box-num .mlabel{font-size:14px;color:var(--muted);margin-bottom:6px}
+.box-num .n .u{font-size:16px;font-weight:600;color:var(--muted);margin-left:6px}
+.oneline{background:var(--soft);border-radius:12px;padding:22px 26px;margin:34px 0;font-size:18px;font-weight:600;line-height:1.6}
+
+/* --- 와이드 피처 --- */
+.feature{display:grid;grid-template-columns:1.15fr 1fr;gap:0;margin:34px 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.feature .fimg{display:block;aspect-ratio:16/10;overflow:hidden}
+.feature .fimg img{width:100%;height:100%;object-fit:cover}
+.feature .ftext{padding:34px 36px;display:flex;flex-direction:column;justify-content:center}
+.feature .ftext .cat{font-size:12px;font-weight:700;color:var(--ink-2);background:var(--badge);display:inline-block;padding:4px 9px;border-radius:6px;align-self:flex-start;margin-bottom:12px}
+.feature .ftext h3{font-size:27px;line-height:1.35;margin:0 0 12px;font-weight:800;letter-spacing:-.03em}
+.feature .ftext p{margin:0 0 18px;color:var(--muted);font-size:15px}
+.more.dark{color:var(--ink)}
+
+/* --- 페이지 넘기기 --- */
+.pager{display:flex;gap:8px;justify-content:center;align-items:center;margin:56px 0 10px;flex-wrap:wrap}
+.pager a,.pager span{min-width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:9px;font-size:15px;font-weight:600;padding:0 10px}
+.pager a:hover{background:var(--soft)}
+.pager span.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pager .pv{font-weight:500;color:var(--muted)}
+
+@media (max-width:860px){
+  .feature{grid-template-columns:1fr}
+  .feature .ftext{padding:24px 22px}
+  .feature .ftext h3{font-size:22px}
+}
+
+/* =========================================================
+   분야별 색 · 구역 배경 · 글 하단 이동 (2026-09 개편)
+   ========================================================= */
+
+:root{
+  --c-economy:#1668c7;      --c-economy-bg:#e8f1fc;
+  --c-society:#6d4bd6;      --c-society-bg:#eee9fb;
+  --c-technology:#0f8a63;   --c-technology-bg:#e4f4ee;
+  --c-environment:#0a7f96;  --c-environment-bg:#e2f2f5;
+  --tone:#4b5563;           --tone-bg:var(--badge);
+}
+.c-economy{--tone:var(--c-economy);--tone-bg:var(--c-economy-bg)}
+.c-society{--tone:var(--c-society);--tone-bg:var(--c-society-bg)}
+.c-technology{--tone:var(--c-technology);--tone-bg:var(--c-technology-bg)}
+.c-environment{--tone:var(--c-environment);--tone-bg:var(--c-environment-bg)}
+
+/* 분야 이름표에 색 입히기 */
+.card .cat,.feature .ftext .cat,.art-head .cat{
+  background:var(--tone-bg);color:var(--tone);letter-spacing:.01em;
+}
+
+/* 카드: 위쪽에 분야 색 띠 + 살짝 뜨는 느낌 */
+.card{position:relative;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
+.card::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--tone);z-index:2}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(17,20,24,.10);border-color:#d8dde5}
+.card .thumb img{transition:transform .35s ease}
+.card:hover .thumb img{transform:scale(1.04)}
+.card h3 a{background-image:linear-gradient(var(--tone),var(--tone));background-size:0 2px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .25s ease}
+.card:hover h3 a{background-size:100% 2px}
+
+/* 목록 구역에 옅은 배경 — 허전함 없애기 */
+.band{background:linear-gradient(180deg,#fbfcfd 0%,#f5f7fa 100%);border-top:1px solid var(--line);margin-top:64px;padding:8px 0 64px}
+.band .sec-title{margin:46px 0 6px}
+.sec-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:26px;padding-bottom:16px;border-bottom:2px solid var(--ink)}
+.sec-head .sec-title{margin:0;font-size:24px}
+.sec-head .sec-desc{margin:0;margin-left:auto}
+.band .card,.band .feature{background:#fff}
+
+/* 대문 기사 조금 더 크고 진하게 */
+.hero{min-height:460px;box-shadow:0 18px 40px rgba(17,20,24,.16)}
+.hero .shade{background:linear-gradient(to top,rgba(8,12,18,.82) 0%,rgba(8,12,18,.38) 50%,rgba(8,12,18,.10) 100%)}
+.hero h1{font-size:46px}
+.hero .badge{background:var(--tone);color:#fff}
+.hero .more{border-bottom-color:var(--accent)}
+
+/* 와이드 기사 */
+.feature{box-shadow:0 8px 24px rgba(17,20,24,.05)}
+.feature .ftext .more.dark{border-bottom-color:var(--tone)}
+
+/* 본문 강조 요소에 분야 색 반영 */
+.article h2.sec .num{color:var(--tone)}
+.quote{border-left-color:var(--tone);background:linear-gradient(90deg,var(--tone-bg),transparent);border-radius:0 10px 10px 0;padding:14px 18px 14px 18px}
+.box-sum{background:var(--tone-bg)}
+.box-sum .label{color:var(--tone)}
+.box-num{border-left:4px solid var(--tone)}
+.checkpt{border-left-color:var(--tone);background:var(--tone-bg)}
+.box-num .n{color:var(--tone)}
+
+/* 글 하단 이동 */
+.artnav{max-width:760px;margin:52px auto 0;padding-top:30px;border-top:1px solid var(--line)}
+.artnav .sides{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.artnav .side{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fff;transition:border-color .16s ease,background .16s ease}
+.artnav a.side:hover{border-color:var(--ink);background:var(--soft)}
+.artnav .side.r{text-align:right;align-items:flex-end}
+.artnav .side.empty{border:1px dashed var(--line);background:transparent}
+.artnav .lb{font-size:12px;font-weight:700;color:var(--muted)}
+.artnav .tt{font-size:15px;font-weight:700;line-height:1.45;letter-spacing:-.02em}
+.artnav .tolist{display:flex;gap:10px;justify-content:center;margin-top:24px;flex-wrap:wrap}
+/* 플렉스 상자라서 text-align 으로는 글자가 안 가운데로 온다.
+   칸을 늘렸을 때 글자가 왼쪽에 붙어 보이던 까닭이다. justify-content 로 가운데 둔다. */
+.artnav .btn{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 22px;border-radius:10px;background:var(--ink);color:#fff;font-weight:700;font-size:15px}
+.artnav .btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.artnav .btn.ghost:hover{border-color:var(--ink)}
+
+/* 글 페이지의 '같은 분야 해설' */
+main.wrap > .sec-title{max-width:1120px;margin:66px auto 22px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+
+/* 위쪽 메뉴에 현재 분야 색 */
+.nav a.on{border-bottom-color:var(--ink)}
+
+/* 바닥글 */
+.site-foot{background:#0f1319;color:#aeb6c0;border-top:none;padding:46px 0 64px;margin-top:0}
+.site-foot .wrap,.site-foot .foot-in{color:inherit}
+.site-foot .flogo{color:#fff}
+.site-foot .fsub,.site-foot .r{color:#8d97a3}
+
+@media (max-width:860px){
+  .hero{min-height:360px}
+  .hero h1{font-size:30px}
+  .sec-head{display:block}
+  .sec-head .sec-desc{margin-top:6px}
+  .artnav .sides{grid-template-columns:1fr}
+  .artnav .side.r{text-align:left;align-items:flex-start}
+  .artnav .side.empty{display:none}
+}
+
+/* =========================================================
+   카드 전체를 누를 수 있게 · 머리말 보강 (2026-09 2차)
+   ========================================================= */
+
+/* 카드 — <a> 하나로 바뀌었다 */
+a.card{display:flex;flex-direction:column;color:inherit}
+a.card .thumb{display:block;aspect-ratio:3/2;background:var(--soft);overflow:hidden}
+a.card .thumb img{width:100%;height:100%;object-fit:cover}
+a.card .body{display:flex;flex-direction:column;flex:1;padding:18px 18px 22px}
+a.card .cat{align-self:flex-start;display:inline-block;font-size:12px;font-weight:700;padding:4px 9px;border-radius:6px;margin-bottom:10px}
+a.card .h3{display:block;font-size:18px;line-height:1.45;margin:0 0 8px;font-weight:700;letter-spacing:-.02em;
+  background-image:linear-gradient(var(--tone),var(--tone));background-size:0 2px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .25s ease}
+a.card:hover .h3{background-size:100% 2px}
+a.card .p{display:block;margin:0;color:var(--muted);font-size:14px;flex:1;line-height:1.7}
+a.card .date{display:block;margin-top:14px;font-size:12px;color:var(--muted)}
+
+/* 대문 — <a> 하나로 */
+a.hero{display:flex;align-items:flex-end;color:#fff}
+a.hero .shade{display:block}
+a.hero .inner{display:block;position:relative;padding:38px;max-width:840px}
+a.hero .badge{display:inline-block}
+a.hero .h1{display:block;font-size:46px;line-height:1.28;margin:0 0 14px;font-weight:800;letter-spacing:-.03em}
+a.hero .p{display:block;margin:0 0 20px;font-size:16px;color:#e8ebef;line-height:1.7}
+a.hero .more{display:inline-block;font-weight:700;border-bottom:3px solid var(--accent);padding-bottom:3px}
+a.hero:hover img{transform:scale(1.03)}
+a.hero img{transition:transform .5s ease}
+
+/* 와이드 — <a> 하나로 */
+a.feature{display:grid;grid-template-columns:1.15fr 1fr;color:inherit}
+a.feature .fimg{display:block;aspect-ratio:16/10;overflow:hidden}
+a.feature .fimg img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+a.feature:hover .fimg img{transform:scale(1.03)}
+a.feature .ftext{display:flex;flex-direction:column;justify-content:center;padding:34px 36px}
+a.feature .cat{align-self:flex-start;display:inline-block;font-size:12px;font-weight:700;padding:4px 9px;border-radius:6px;margin-bottom:12px}
+a.feature .h3{display:block;font-size:27px;line-height:1.35;margin:0 0 12px;font-weight:800;letter-spacing:-.03em}
+a.feature .p{display:block;margin:0 0 18px;color:var(--muted);font-size:15px;line-height:1.7}
+a.feature .more.dark{display:inline-block;align-self:flex-start;font-weight:700;color:var(--ink);border-bottom:3px solid var(--tone);padding-bottom:3px}
+
+/* 머리말 — 휑함 덜기 */
+.site-head{padding:26px 0 0;background:#fff}
+.head-row{align-items:center}
+.logo{font-size:36px}
+.head-sub{padding-left:16px;margin-left:2px;border-left:1px solid var(--line);color:var(--ink-2)}
+.head-right{display:flex;align-items:center;gap:14px;margin-left:auto;font-size:13px;color:var(--muted)}
+.hd-date{white-space:nowrap}
+.hd-count{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:5px 13px;white-space:nowrap}
+.hd-count b{color:var(--ink);font-weight:800}
+.nav{margin-top:22px;padding-bottom:0}
+.nav a{padding-bottom:12px;border-bottom:2px solid transparent}
+.nav a.on{border-bottom:2px solid var(--ink);padding-bottom:12px}
+.nav .right{font-size:13px}
+.head-line{height:3px;background:linear-gradient(90deg,var(--c-economy) 0%,var(--c-society) 34%,var(--c-technology) 67%,var(--c-environment) 100%);opacity:.9}
+.tagline{margin-top:30px}
+
+@media (max-width:700px){
+  .head-sub{display:none}
+  .head-right{width:100%;margin:10px 0 0;order:3}
+  a.hero .h1{font-size:28px}
+  a.hero .inner{padding:24px}
+  a.feature{grid-template-columns:1fr}
+  a.feature .ftext{padding:24px 22px}
+  a.feature .h3{font-size:22px}
+}
+
+.tagline .lead-label{font-weight:800;color:var(--ink);font-size:15px;letter-spacing:-.02em}
+.tagline .lead-label::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-right:8px;vertical-align:middle}
+
+/* =========================================================
+   분야 6개로 확장 · 메뉴 정리 (2026-09 3차)
+   ========================================================= */
+:root{
+  --c-living:#c2410c;       --c-living-bg:#fbeae2;
+  --c-policy:#9d2ba8;       --c-policy-bg:#f7e7f9;
+}
+.c-living{--tone:var(--c-living);--tone-bg:var(--c-living-bg)}
+.c-policy{--tone:var(--c-policy);--tone-bg:var(--c-policy-bg)}
+
+/* 메뉴 — 분야 색을 띤 알약 모양 */
+.nav{gap:6px;flex-wrap:wrap;margin-top:20px}
+.nav a.nv{
+  padding:9px 16px;border-radius:999px;border:1px solid transparent;
+  font-size:16px;font-weight:700;color:var(--ink-2);line-height:1;
+}
+.nav a.nv:hover{background:var(--tone-bg);color:var(--tone)}
+.nav a.nv.on{background:var(--tone,#111418);color:#fff;border-color:transparent;padding-bottom:9px}
+/* 「홈」만 검은 알약이다.
+   전에는 :first-child 로 잡았는데, 분야 묶음(.nv-cats)이 display:contents 라
+   상자가 사라지면서 「경제」도 그 묶음의 첫 칸이 되어 같이 검게 칠해졌다.
+   그래서 홈을 이름으로 직접 가리킨다. */
+.nav a.nv-home.on{background:var(--ink)}
+.nav a.nv-home:hover{background:var(--soft);color:var(--ink)}
+
+/* 머리말 여백 정리 */
+.site-head{padding:24px 0 14px}
+.tagline{margin-top:26px;display:block}
+.head-line{margin-top:0}
+
+/* =========================================================
+   머리말 위쪽 고정 (2026-09 4차)
+   스크롤해도 로고·메뉴가 화면 맨 위에 남는다.
+   ========================================================= */
+.topfix{
+  position:sticky; top:0; z-index:60;
+  box-shadow:0 6px 20px rgba(17,20,24,.06);
+}
+.site-head{
+  position:static; z-index:auto;
+  background:#fff; padding:18px 0 0;
+  box-shadow:none;
+}
+.head-row{gap:14px}
+.logo{font-size:30px}
+.head-right{font-size:12.5px;gap:10px}
+.hd-count{padding:4px 11px}
+
+/* 메뉴와 색 띠 사이 숨통 */
+.nav{margin-top:14px;padding-bottom:12px}
+.nav a.nv{padding:8px 15px;font-size:15.5px}
+
+/* 색 띠는 머리말의 아래 테두리 역할 */
+.head-line{height:2px;opacity:.95}
+
+/* 고정된 머리말에 본문이 가리지 않도록 */
+.tagline{margin-top:22px}
+.article .art-head{margin-top:34px}
+
+/* 글 안에서 제목으로 바로 이동할 때 가려지지 않게
+   (지표 띠까지 붙박이라 그만큼 더 띄운다) */
+:target{scroll-margin-top:172px}
+
+@media (max-width:700px){
+  .site-head{padding:12px 0 0}
+  .logo{font-size:25px}
+  .nav{margin-top:10px;padding-bottom:9px;gap:5px}
+  .nav a.nv{padding:7px 12px;font-size:14.5px}
+  .head-right{margin:6px 0 0;font-size:12px}
+
+  /* 좁은 화면에서는 머리말까지 붙박이로 두면 화면의 3분의 1을 먹는다.
+     그래서 로고·메뉴는 올려 보내고 시세판 한 줄만 위에 남긴다. */
+  /* display:contents 로 틀을 없애야 시세판이 머리말 상자 밖까지 따라 내려온다.
+     (붙박이는 부모 상자를 벗어나지 못한다) */
+  .topfix{display:contents}
+  .mkband{position:sticky;top:0;z-index:60;box-shadow:0 4px 14px rgba(17,20,24,.18)}
+  :target{scroll-margin-top:56px}
+}
+
+/* =========================================================
+   상징 마크 · 검색 · 바닥글 개편 (2026-09 5차)
+   ========================================================= */
+
+/* 로고에 상징 */
+.logo{display:inline-flex;align-items:center;gap:11px}
+.logo .mark{width:27px;height:27px;color:var(--ink);flex:none}
+.flogo{display:inline-flex;align-items:center;gap:8px}
+.flogo .mark{width:23px;height:23px;color:#fff}
+
+/* 머리말 오른쪽 — 검색 */
+.search{margin-left:auto;display:flex;align-items:center;gap:7px;
+  border:1px solid var(--line);border-radius:999px;padding:7px 14px;background:var(--soft);
+  transition:border-color .15s ease,background .15s ease}
+.search:focus-within{border-color:var(--ink);background:#fff}
+.search svg{width:15px;height:15px;color:var(--muted);flex:none}
+.search input{border:0;background:transparent;outline:0;font:inherit;font-size:14px;width:130px;color:var(--ink)}
+.search input::placeholder{color:var(--muted)}
+
+/* 메뉴 줄 오른쪽 — 날짜와 편수 */
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--muted)}
+.head-right{display:none}
+
+/* 검색 페이지 */
+.searchpage{padding:40px 0 20px}
+.searchpage h1{font-size:30px;font-weight:800;letter-spacing:-.03em;margin:0 0 18px}
+.searchpage #q{width:100%;max-width:560px;font:inherit;font-size:17px;padding:14px 18px;
+  border:1px solid var(--line);border-radius:12px;outline:0}
+.searchpage #q:focus{border-color:var(--ink)}
+.scount{color:var(--muted);font-size:14px;margin:16px 0 22px}
+
+/* 안내 페이지 */
+.article.plain .art-head .cat{background:var(--soft);color:var(--ink-2)}
+.article.plain h2.sec{font-size:21px;margin:38px 0 12px}
+.article.plain p{font-size:16.5px}
+
+/* 바닥글 */
+.site-foot{display:block;padding:52px 0 40px}
+.foot-top{display:grid;grid-template-columns:1.4fr .7fr .9fr 1.6fr;gap:36px;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.10)}
+.fcol h4{font-size:13px;font-weight:700;color:#fff;margin:0 0 14px;letter-spacing:.02em}
+.fcol ul{list-style:none;margin:0;padding:0}
+.fcol li{margin:0 0 9px}
+.fcol a{color:#9aa4b0;font-size:14px}
+.fcol a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.fcol.brand .flogo{font-size:24px;font-weight:800;letter-spacing:-.04em;color:#fff}
+.fcol.brand .fsub{margin:12px 0 4px;font-size:14px;color:#9aa4b0}
+.fcol.brand .fsub2{margin:0;font-size:13px;color:#6f7885}
+.fnote{margin:0;font-size:13.5px;line-height:1.8;color:#8d97a3}
+.foot-bottom{display:flex;gap:18px;flex-wrap:wrap;padding-top:22px;font-size:13px;color:#6f7885}
+.fmail{margin-left:auto}
+
+@media (max-width:980px){
+  .foot-top{grid-template-columns:1fr 1fr}
+  .fcol.wide{grid-column:1 / -1}
+}
+@media (max-width:700px){
+  .search{width:100%;order:3;margin:10px 0 0}
+  .search input{width:100%}
+  .nav-right{width:100%;margin:8px 0 0;order:9}
+  .logo .mark{width:22px;height:22px}
+  .foot-top{grid-template-columns:1fr;gap:26px}
+  .foot-bottom{display:block}
+  .fmail{display:block;margin:8px 0 0}
+}
+
+/* 바닥글 3단으로 (분야 칸 제거) */
+.foot-top{grid-template-columns:1.5fr 1fr 1.9fr;gap:44px;padding-bottom:28px}
+.fcol ul{display:block}
+.fcol li{margin:0 0 8px}
+.site-foot{padding:44px 0 34px}
+@media (max-width:980px){ .foot-top{grid-template-columns:1fr 1fr} }
+@media (max-width:700px){ .foot-top{grid-template-columns:1fr;gap:24px} }
+
+/* =========================================================
+   바닥글 슬림하게 — 고지문을 오른쪽 끝까지 (2026-09 6차)
+   ========================================================= */
+.site-foot{padding:36px 0 26px}
+.foot-top{grid-template-columns:0.95fr 0.65fr 2.4fr;gap:40px;padding-bottom:22px;align-items:start}
+.fcol.brand .flogo{font-size:22px}
+.fcol.brand .fsub{margin:10px 0 3px;font-size:13.5px}
+.fcol.brand .fsub2{font-size:12.5px}
+.fcol h4{margin:0 0 11px}
+.fcol li{margin:0 0 7px}
+.fcol a{font-size:13.5px}
+.fnote{font-size:13px;line-height:1.75;max-width:none}
+.foot-bottom{padding-top:18px;font-size:12.5px}
+
+@media (max-width:1100px){
+  .foot-top{grid-template-columns:1fr 1fr;gap:28px}
+  .fcol.wide{grid-column:1 / -1}
+}
+@media (max-width:700px){
+  .foot-top{grid-template-columns:1fr;gap:22px}
+}
+
+/* 안내 링크를 두 줄로 접어 바닥글 높이를 낮춘다 */
+.fcol ul{display:grid;grid-template-columns:auto auto;gap:7px 20px;justify-content:start}
+.fcol li{margin:0}
+@media (max-width:700px){ .fcol ul{grid-template-columns:1fr} }
+
+/* 안내 링크는 줄바꿈 없이 딱 두 줄 */
+.foot-top{grid-template-columns:0.9fr 0.9fr 2.25fr}
+.fcol a{white-space:nowrap}
+
+/* =========================================================
+   NEW 배지 · 출처 링크 · 배너 자리 (2026-09 7차)
+   ========================================================= */
+
+/* 새 글 표시 */
+.new{
+  display:inline-block;margin-left:7px;vertical-align:middle;
+  background:#e8342d;color:#fff;font-size:10.5px;font-weight:800;
+  letter-spacing:.06em;line-height:1;padding:4px 7px;border-radius:5px;
+}
+a.card .new{align-self:flex-start;margin:0 0 10px 7px}
+a.card .body{flex-direction:column}
+a.card .cat, a.feature .cat{display:inline-block}
+a.card .body, a.feature .ftext{position:relative}
+a.hero .badge + .new{margin-left:8px;font-size:12px;padding:6px 9px;vertical-align:baseline}
+
+/* 카드 제목 줄 위에 이름표와 NEW 를 한 줄로 */
+a.card .cat, a.card .new, a.feature .cat, a.feature .new{margin-bottom:10px}
+
+/* 출처 링크 */
+.srcs{display:flex;flex-wrap:wrap;align-items:baseline;gap:7px;
+  margin-top:34px;padding-top:16px;border-top:1px solid var(--line)}
+.srcs b{font-weight:700;color:var(--ink-2);font-size:13.5px;margin-right:3px}
+.srcs a{color:var(--tone);font-size:13.5px;border-bottom:1px solid transparent}
+.srcs a:hover{border-bottom-color:var(--tone)}
+.srcs i{font-style:normal;color:var(--line)}
+.srcs span{font-size:13.5px}
+
+/* 배너 자리 */
+.bnr{display:flex;flex-direction:column;gap:14px;margin:34px 0}
+.bnr-listMid{max-width:var(--max);margin:26px auto 34px}
+.bnr-item{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.bnr-item img{width:100%;height:auto;display:block}
+.bnr-belowArticle{max-width:760px;margin:40px auto 0}
+.bnr-inArticle{margin:34px 0}
+
+/* =========================================================
+   NEW 배지 다듬기 (2026-09 8차)
+   ========================================================= */
+.chips{display:flex;align-items:center;gap:7px;margin-bottom:11px}
+a.card .chips, a.feature .chips{align-self:flex-start}
+a.card .cat, a.feature .cat, a.card .new, a.feature .new{margin:0}
+
+.new{
+  display:inline-flex;align-items:center;gap:5px;
+  background:transparent;border:1px solid #e6b9b6;color:#c0453e;
+  font-size:10px;font-weight:800;letter-spacing:.09em;line-height:1;
+  padding:4px 8px 4px 7px;border-radius:999px;white-space:nowrap;
+}
+.new::before{content:"";width:4px;height:4px;border-radius:50%;background:#d4544c}
+
+/* 대문(어두운 사진 위)에서는 흰색으로 */
+a.hero .new{
+  margin-left:8px;vertical-align:middle;
+  background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.45);color:#fff;
+  padding:5px 10px 5px 9px;font-size:10.5px;
+}
+a.hero .new::before{background:#ff8a80}
+a.hero .badge{vertical-align:middle}
+
+/* =========================================================
+   이름표와 NEW 를 같은 알약 모양·같은 크기로 (2026-09 9차)
+   ========================================================= */
+a.card .cat, a.feature .cat, .art-head .cat, .new{
+  display:inline-flex;align-items:center;justify-content:center;
+  height:26px;padding:0 12px;border-radius:999px;
+  font-size:11.5px;font-weight:800;line-height:1;letter-spacing:.01em;
+  border:1px solid transparent;box-sizing:border-box;margin:0;white-space:nowrap;
+}
+a.card .cat, a.feature .cat, .art-head .cat{
+  background:var(--tone-bg);color:var(--tone);
+}
+.new{
+  gap:5px;padding:0 11px 0 9px;
+  background:transparent;border-color:#e4b5b1;color:#bf443d;
+}
+.new::before{content:"";width:4px;height:4px;border-radius:50%;background:#d4544c;flex:none}
+
+/* 글 본문 머리의 이름표는 조금 크게 */
+.art-head .cat{height:29px;padding:0 14px;font-size:12.5px}
+
+/* 대문(사진 위)은 흰 알약 */
+a.hero .badge{
+  display:inline-flex;align-items:center;height:30px;padding:0 14px;
+  border-radius:999px;font-size:12.5px;font-weight:800;line-height:1;
+  margin-bottom:18px;border:1px solid transparent;box-sizing:border-box;
+}
+a.hero .new{height:30px;padding:0 13px 0 11px;font-size:11.5px;vertical-align:middle;margin-left:8px}
+
+/* =========================================================
+   카드를 띄우고, 바닥글과 사이를 벌린다 (2026-09 10차)
+   ========================================================= */
+main.wrap{padding-bottom:86px}     /* 기사·안내·검색 페이지 */
+.band{padding-bottom:86px}          /* 목록 페이지 */
+
+/* 카드가 지면 위에 떠 있게 */
+a.card{
+  border-radius:16px;
+  box-shadow:0 2px 6px rgba(17,20,24,.05), 0 10px 24px rgba(17,20,24,.07);
+  border-color:#eceff3;
+}
+a.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 4px 10px rgba(17,20,24,.06), 0 20px 42px rgba(17,20,24,.14);
+  border-color:#e3e7ec;
+}
+a.card::before{border-radius:16px 16px 0 0}
+
+a.feature{
+  border-radius:16px;
+  box-shadow:0 2px 6px rgba(17,20,24,.05), 0 12px 28px rgba(17,20,24,.07);
+  border-color:#eceff3;
+}
+a.feature:hover{box-shadow:0 4px 10px rgba(17,20,24,.06), 0 22px 46px rgba(17,20,24,.12)}
+
+/* 기사 하단 '같은 분야 해설' 은 조금 더 띄워서 시작 */
+main.wrap > .sec-title{margin-top:72px}
+main.wrap > .grid{margin-bottom:8px}
+
+/* =========================================================
+   대문 줄맞춤 · 와이드 이름표 알약 (2026-09 11차)
+   ========================================================= */
+
+/* 와이드 기사 — 예전 규칙보다 우선하도록 선택자를 맞춘다 */
+a.feature .ftext .cat{
+  display:inline-flex;align-items:center;justify-content:center;
+  height:26px;padding:0 12px;border-radius:999px;
+  font-size:11.5px;font-weight:800;line-height:1;
+  background:var(--tone-bg);color:var(--tone);
+  border:1px solid transparent;box-sizing:border-box;margin:0;white-space:nowrap;
+}
+a.feature .ftext .chips{display:flex;align-items:center;gap:7px;margin-bottom:14px;align-self:flex-start}
+
+/* 대문 — 이름표와 NEW 를 한 줄로 묶어 높이를 맞춘다 */
+a.hero .hchips{display:flex;align-items:center;gap:9px;margin-bottom:18px}
+a.hero .badge{margin-bottom:0;margin-right:0}
+a.hero .new{margin-left:0}
+
+/* =========================================================
+   대문·와이드 넘기기 · 날짜줄 · 군더더기 정리 (2026-09 12차)
+   ========================================================= */
+
+/* 날짜와 NEW 를 한 줄로 */
+.meta-row{display:flex;align-items:center;gap:8px;margin-top:14px}
+a.card .meta-row{margin-top:auto;padding-top:14px}
+a.feature .meta-row{margin:2px 0 16px}
+a.hero .meta-row{margin:0 0 18px}
+.meta-row .date{margin:0;font-size:12.5px;color:var(--muted)}
+.meta-row .date.basic{color:var(--tone)}
+.meta-row.light .date{color:rgba(255,255,255,.82)}
+a.card .chips{margin-bottom:11px}
+
+/* 넘기는 틀 */
+.carousel{position:relative}
+.carousel .viewport{overflow:hidden;border-radius:16px}
+.carousel .track{display:flex;transition:transform .48s cubic-bezier(.4,.05,.2,1)}
+.carousel .slide{flex:0 0 100%;min-width:0}
+.carousel .slide > a{margin:0}
+
+/* 좌우 화살표 */
+.cnav{
+  position:absolute;top:50%;transform:translateY(-50%);z-index:3;
+  width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.4);
+  background:rgba(17,20,24,.45);color:#fff;font-size:22px;line-height:1;
+  cursor:pointer;display:flex;align-items:center;justify-content:center;
+  padding:0 0 3px;transition:background .15s ease,opacity .15s ease;opacity:0;
+}
+.carousel:hover .cnav{opacity:1}
+.cnav:hover{background:rgba(17,20,24,.75)}
+.cnav.prev{left:16px}
+.cnav.next{right:16px}
+
+/* 와이드 기사 쪽 화살표는 밝은 바탕이라 반대로 */
+.c-feat .cnav{background:rgba(255,255,255,.9);color:var(--ink);border-color:var(--line);
+  box-shadow:0 4px 14px rgba(17,20,24,.14)}
+.c-feat .cnav:hover{background:#fff}
+
+/* 점 */
+.carousel .dots{display:flex;justify-content:center;gap:8px;margin-top:16px}
+.carousel .dot{
+  width:8px;height:8px;border-radius:50%;border:0;padding:0;cursor:pointer;
+  background:#cdd4dc;transition:width .2s ease,background .2s ease;
+}
+.carousel .dot.on{width:24px;border-radius:999px;background:var(--ink)}
+.c-hero .dots{margin-top:14px}
+.c-feat{margin:34px 0}
+.c-feat .dots{margin-top:14px}
+
+@media (max-width:700px){
+  .cnav{opacity:1;width:34px;height:34px;font-size:18px}
+  .cnav.prev{left:8px}
+  .cnav.next{right:8px}
+}
+
+/* =========================================================
+   점을 사진 안으로 · 5장으로 · 날짜줄 줄맞춤 (2026-09 13차)
+   ========================================================= */
+
+/* 날짜와 NEW 줄맞춤 — 옛 규칙보다 우선하도록 */
+a.card .meta-row .date, a.feature .meta-row .date, a.hero .meta-row .date{
+  margin:0;display:inline-flex;align-items:center;line-height:1;
+}
+a.card .meta-row, a.feature .meta-row, a.hero .meta-row{align-items:center}
+a.card .meta-row{margin-top:auto;padding-top:16px}
+
+/* 점을 사진 안쪽 아래로 */
+.carousel{position:relative}
+.carousel .dots{
+  position:absolute;z-index:4;margin:0;
+  display:flex;gap:7px;align-items:center;
+  padding:8px 12px;border-radius:999px;
+  background:rgba(12,16,22,.42);backdrop-filter:blur(6px);
+}
+.carousel .dot{
+  width:7px;height:7px;border-radius:50%;border:0;padding:0;cursor:pointer;
+  background:rgba(255,255,255,.55);transition:width .2s ease,background .2s ease;
+}
+.carousel .dot.on{width:22px;border-radius:999px;background:#fff}
+
+/* 대문 — 가운데 아래 */
+.c-hero .dots{left:50%;transform:translateX(-50%);bottom:20px}
+
+/* 와이드 — 사진 쪽 왼쪽 아래 */
+.c-feat .dots{left:20px;bottom:20px}
+
+/* 화살표도 사진 안쪽에 맞춰 */
+.c-feat .cnav{background:rgba(12,16,22,.42);color:#fff;border-color:rgba(255,255,255,.35);
+  box-shadow:none;backdrop-filter:blur(6px)}
+.c-feat .cnav:hover{background:rgba(12,16,22,.72)}
+.c-feat .cnav.next{right:auto;left:calc(53.5% - 58px)}   /* 사진 오른쪽 끝 안쪽 */
+
+.c-feat{margin:34px 0}
+
+@media (max-width:860px){
+  .c-feat .cnav.next{right:16px;left:auto}
+  .c-feat .dots{left:50%;transform:translateX(-50%)}
+}
+
+/* =========================================================
+   공유 줄 (2026-09 14차)
+   ========================================================= */
+.share{margin:0}
+.share svg{width:17px;height:17px;flex:none}
+.sbtn.only{width:38px;padding:0;justify-content:center}
+.sbtns{display:flex;flex-wrap:wrap;gap:8px}
+.sbtn{
+  display:inline-flex;align-items:center;gap:7px;
+  height:38px;padding:0 14px;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font-family:inherit;font-size:13.5px;font-weight:600;letter-spacing:-.01em;
+  cursor:pointer;transition:border-color .16s ease,color .16s ease,background .16s ease;
+}
+.sbtn:hover{border-color:var(--ink);color:var(--ink)}
+.sbtn.ok{border-color:var(--accent);color:var(--ink);background:#f7fce9}
+.sbtn.wide{background:var(--ink);border-color:var(--ink);color:#fff}
+.sbtn.wide:hover{background:#000;color:#fff}
+
+/* 머리 쪽 — 제목 아래에 조용히 */
+.sh-top{margin-top:20px}
+.sh-top .sbtn{height:34px;padding:0 12px;font-size:12.5px}
+.sh-top .sbtn.only{width:34px;padding:0}
+.sh-top .sbtn span{display:none}
+.sh-top .sbtn.wide span,.sh-top .sbtn[data-act="copy"] span{display:inline}
+
+/* 글 끝 — 상자로 */
+.sh-foot{
+  margin:44px 0 0;padding:24px 26px;border-radius:14px;
+  background:var(--soft);border:1px solid var(--line);
+}
+.sh-foot .shead{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin-bottom:16px}
+.sh-foot .shead b{font-size:16px;font-weight:700;letter-spacing:-.02em}
+.sh-foot .shead span{font-size:13.5px;color:var(--muted)}
+
+@media (max-width:640px){
+  .sh-top .sbtn span{display:none}
+  .sh-top .sbtn.wide span{display:inline}
+  .sh-foot{padding:20px 18px}
+  .sh-foot .sbtn{flex:0 0 auto}
+  .sh-foot .sbtn.wide{flex:1 1 100%;height:44px;justify-content:center;font-size:14.5px}
+}
+
+/* 인쇄·PDF 저장 */
+@media print{
+  .topfix,.site-head,.site-foot,.artnav,.share,.bnr,.sec-title,.grid,.carousel{display:none !important}
+  body{font-size:11.5pt;line-height:1.6}
+  .wrap{max-width:none;padding:0}
+  .article figure{break-inside:avoid}
+  .article img{max-height:9cm;object-fit:cover}
+  a{text-decoration:none;color:#000}
+  .srcs a::after{content:" (" attr(href) ")";font-size:9pt;color:#555}
+}
+
+/* =========================================================
+   없는 주소 화면 (404)
+   ========================================================= */
+.nf{max-width:640px;margin:60px auto 0;text-align:center}
+.nf-num{
+  font-size:96px;font-weight:800;letter-spacing:-.05em;line-height:1;
+  color:var(--line);margin-bottom:10px;
+}
+.nf h1{font-size:30px;letter-spacing:-.03em;margin:0 0 14px}
+.nf-lead{color:var(--muted);font-size:16px;line-height:1.7;margin:0 0 30px}
+.nf-search{display:flex;gap:8px;max-width:420px;margin:0 auto 26px}
+.nf-search input{
+  flex:1;height:48px;padding:0 16px;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:15px;background:#fff;color:var(--ink);
+}
+.nf-search input:focus{outline:none;border-color:var(--ink)}
+.nf-search button{
+  height:48px;padding:0 20px;border:0;border-radius:10px;background:var(--ink);color:#fff;
+  font-family:inherit;font-size:15px;font-weight:700;cursor:pointer;
+}
+.nf-cats{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:28px}
+.nf-cat{
+  display:inline-flex;align-items:center;height:36px;padding:0 15px;border-radius:999px;
+  border:1px solid var(--line);font-size:14px;font-weight:600;color:var(--ink-2);
+  transition:border-color .16s ease,color .16s ease;
+}
+.nf-cat:hover{border-color:var(--ink);color:var(--ink)}
+.nf .btn.nf-home{
+  display:inline-flex;align-items:center;height:46px;padding:0 24px;border-radius:10px;
+  background:var(--ink);color:#fff;font-weight:700;font-size:15px;
+}
+.nf + .sec-title{margin-top:64px}
+
+@media (max-width:640px){
+  .nf{margin-top:36px}
+  .nf-num{font-size:72px}
+  .nf h1{font-size:24px}
+}
+
+/* =========================================================
+   지표 띠 · 편집 노트 · 오늘 같이 읽기 · 용어 사전 (2026-09 15차)
+   ========================================================= */
+
+/* 지표 띠 — 머리말 선 바로 아래 */
+.mkband{border-bottom:1px solid var(--line);background:var(--soft)}
+.mkrow{
+  display:flex;align-items:center;gap:22px;flex-wrap:wrap;
+  padding:10px 0;font-size:13px;line-height:1;
+}
+.mk{display:inline-flex;align-items:baseline;gap:7px;white-space:nowrap;flex:none}
+.mk b{font-weight:700;color:var(--muted);font-size:12.5px;white-space:nowrap}
+.mk i{font-style:normal;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:-.01em}
+.mk u{text-decoration:none;font-size:12px;font-weight:600;white-space:nowrap}
+.mk.up   u{color:#d1453b}
+.mk.down u{color:#1462d1}
+.mk.flat u{color:var(--muted)}
+.mkat{margin-left:auto;color:var(--muted);font-size:11.5px;letter-spacing:-.01em}
+
+@media (max-width:760px){
+  .mkrow{gap:14px;overflow-x:auto;flex-wrap:nowrap;padding:9px 0;-webkit-overflow-scrolling:touch}
+  .mkrow::-webkit-scrollbar{display:none}
+  .mkat{display:none}
+}
+
+/* 편집 노트 */
+/* 편집 노트·정정 기록 — 한 줄 띠.
+   이름·한마디·날짜·세모가 한 줄에 들어간다. 띠 어디를 눌러도 펼쳐진다.
+   예전에는 세모가 아래 줄로 떨어져 상자 하나가 세 줄을 먹었다. */
+.enote{
+  margin:20px 0 0;padding:0;
+  border-left:3px solid var(--accent);background:var(--soft);border-radius:0 10px 10px 0;
+  /* 왼쪽 한 칸의 너비. 띠의 이름표와 펼친 줄의 날짜가 같은 너비를 쓴다.
+     그래야 이름표 뒤의 글과 날짜 뒤의 글이 같은 세로선에서 시작한다.
+     날짜 뒤에 아침·저녁이 붙으므로 그만큼 넓다. */
+  --ecol:112px;
+}
+.enote .erow{
+  display:flex;align-items:center;gap:12px;
+  padding:9px 16px;cursor:pointer;list-style:none;
+}
+.enote .erow::-webkit-details-marker{display:none}
+.enote .erow::marker{content:''}
+.enote .elab{
+  flex:0 0 var(--ecol);font-size:11.5px;font-weight:800;letter-spacing:.04em;
+  color:var(--ink-2);white-space:nowrap;
+}
+.enote .etext{flex:1 1 auto;min-width:0;font-size:14.5px;line-height:1.55;color:var(--ink)}
+/* 접혀 있을 때는 두 줄까지만. 펼치면 전부 보인다. */
+.enote:not([open]) .etext{
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+}
+.enote .erow .edate{flex:none;color:var(--muted);font-size:12px;white-space:nowrap}
+.enote .erow .fbchev{flex:none;color:var(--muted)}
+.enote[open] .erow .fbchev{transform:rotate(180deg)}
+.enote .erow:hover{background:rgba(0,0,0,.02)}
+
+/* 오늘 같이 읽으면 좋은 해설 */
+.picks{padding:8px 0 56px}
+.picks .sec-head{margin-bottom:6px}
+.picks .sec-desc{margin:8px 0 0;color:var(--muted);font-size:14.5px;line-height:1.6}
+.picks .grid{margin-top:22px}
+
+/* 용어 사전 */
+.words{margin:34px 0 0}
+.words dt{
+  font-size:18px;font-weight:700;letter-spacing:-.02em;
+  padding-top:22px;margin-top:22px;border-top:1px solid var(--line);
+}
+.words dt:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.words dd{margin:8px 0 0;color:var(--ink-2);font-size:16px;line-height:1.75}
+.words .wlink{
+  display:inline-block;margin-left:6px;font-size:13.5px;font-weight:600;
+  color:var(--muted);border-bottom:1px solid transparent;
+}
+.words .wlink:hover{color:var(--ink);border-bottom-color:var(--line)}
+
+/* 발행 시각 */
+.hd-pub{color:var(--muted);font-size:13px;margin-right:14px}
+@media (max-width:760px){ .hd-pub{display:none} }
+
+/* 머리말 오른쪽 두 글자를 같은 크기·같은 색으로 맞춘다 */
+.nav-right{gap:0}
+.nav-right .hd-pub,
+.nav-right .hd-date{
+  font-size:12.5px;font-weight:600;color:var(--muted);
+  letter-spacing:-.01em;line-height:1;white-space:nowrap;
+}
+.nav-right .hd-pub{
+  position:relative;margin:0 13px 0 0;padding-right:13px;
+}
+.nav-right .hd-pub::after{
+  content:'';position:absolute;right:0;top:50%;transform:translateY(-50%);
+  width:1px;height:11px;background:var(--line);
+}
+
+/* 메뉴 끝의 용어 사전 — 분야가 아니라 도구라서 살짝 떼어놓는다 */
+/* 글자는 칸 한가운데 있어야 한다. 좌우 안여백을 12px 로 맞춘다.
+   구분선(|)은 안여백 자리를 빌려 쓰지 않고 바깥여백 쪽에 그린다.
+   예전에는 선 자리로 왼쪽만 16px 를 비워서, 선이 없는 칸까지 글자가 한쪽으로 쏠려 보였다. */
+.nav a.nv-side{
+  position:relative;margin-left:22px;
+  color:var(--muted);font-weight:600;
+}
+.nav a.nv-side::before{
+  content:'';position:absolute;left:-11px;top:50%;transform:translateY(-50%);
+  width:1px;height:14px;background:var(--line);
+}
+.nav a.nv-side:hover{color:var(--ink)}
+.nav a.nv-side.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.nav a.nv-side.on:hover{background:#000;color:#fff}
+/* 켜진 알약 안에 구분선이 물려 들어가 지저분해 보인다. 켜졌을 때는 선을 뺀다. */
+.nav a.nv-side.on::before{display:none}
+/* 첫 옆칸 앞의 선만 남기고, 그 뒤 옆칸끼리는 선 없이 붙인다 */
+.nav a.nv-side + a.nv-side{margin-left:10px}
+.nav a.nv-side + a.nv-side::before{display:none}
+@media (max-width:760px){
+  .nav a.nv-side{margin-left:18px}
+  .nav a.nv-side + a.nv-side{margin-left:6px}
+  .nav a.nv-side::before{height:12px;left:-9px}
+}
+
+/* =========================================================
+   용어 사전 — 첫소리 나누기 + 찾기 (2026-09 16차)
+   ========================================================= */
+.wordspage .art-head{padding-bottom:0}
+.wtop{
+  margin:28px 0 8px;padding:18px 20px;
+  background:var(--soft);border:1px solid var(--line);border-radius:14px;
+}
+.wtop #wq{
+  width:100%;height:46px;padding:0 16px;
+  border:1px solid var(--line);border-radius:10px;background:#fff;
+  font-family:inherit;font-size:15px;color:var(--ink);
+}
+.wtop #wq:focus{outline:none;border-color:var(--ink)}
+.wnav{margin-top:14px}
+.wrow{display:flex;flex-wrap:wrap;gap:5px}
+/* 한글 14칸, 영어 13칸 — 두 격자의 폭이 같아 좌우 끝이 맞물린다 */
+.wgrid{display:grid;gap:5px;margin-top:7px}
+.wgrid.ko{grid-template-columns:repeat(14,1fr)}
+.wgrid.en{grid-template-columns:repeat(13,1fr)}
+.wb{
+  min-width:0;height:28px;padding:0;
+  border:1px solid var(--line);border-radius:7px;background:#fff;
+  font-family:inherit;font-size:13px;font-weight:700;color:var(--ink-2);
+  cursor:pointer;transition:background .14s ease,color .14s ease,border-color .14s ease;
+}
+.wb.all{min-width:auto;padding:0 14px}
+.wb:hover:not(.off){border-color:var(--ink);color:var(--ink)}
+.wb.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.wb.off{
+  color:#c7cdd5;border-color:#eef1f5;background:#fbfcfd;
+  cursor:default;pointer-events:none;
+}
+
+.wgroup{margin-top:38px}
+.wglabel{
+  margin:0 0 4px;font-size:15px;font-weight:800;color:var(--accent);
+  letter-spacing:.02em;
+}
+.words{margin:0}
+.wi{padding-top:20px;margin-top:20px;border-top:1px solid var(--line)}
+.wgroup .wi:first-child{border-top:0;margin-top:8px;padding-top:0}
+.words dt{font-size:18px;font-weight:700;letter-spacing:-.02em;margin:0;padding:0;border:0}
+.words dd{margin:8px 0 0;color:var(--ink-2);font-size:16px;line-height:1.75}
+
+/* 본문에서 짚어 들어온 낱말을 잠깐 도드라지게 한다 */
+.wi:target{
+  background:var(--soft);
+  border-radius:12px;
+  padding:16px 18px;
+  margin-top:20px;
+  border-top-color:transparent;
+  box-shadow:inset 0 0 0 1px var(--line);
+}
+.wgroup .wi:first-child:target{padding:16px 18px;margin-top:8px}
+
+/* 해설 본문 → 용어 사전 링크. 읽는 흐름을 끊지 않게 점선만 둔다 */
+.article p a.tlink{
+  color:inherit;
+  text-decoration:none;
+  border-bottom:1px dotted var(--muted);
+  padding-bottom:1px;
+}
+.article p a.tlink:hover{
+  border-bottom-style:solid;
+  border-bottom-color:var(--ink);
+  background:var(--soft);
+}
+@media print{ .article p a.tlink{border-bottom:0} }
+
+@media (max-width:640px){
+  .wtop{padding:14px 14px}
+  .wb{height:26px;font-size:11.5px;border-radius:6px}
+  .wb.all{padding:0 12px;font-size:12.5px}
+  .wrow,.wgrid{gap:3px}
+  .words dt{font-size:17px}
+  .words dd{font-size:15.5px}
+}
+
+/* =========================================================
+   줄 끝에 낱말 하나만 남는 것 막기 (2026-09 17차)
+   편집자가 손으로 엔터 치던 일을 브라우저가 대신한다.
+   ========================================================= */
+p, dd, li, figcaption, .lead, .intro, .etext,
+.art-head .lead, .enote p, .words dd, .sec-desc, .src{
+  text-wrap:pretty;
+}
+h1, h2, h3, h4,
+.hero .h1, a.card .h3, a.feature .h2, .sec-title, .wglabel,
+.box-sum h2, .box-key h2, .oneline, .quote, .nf h1{
+  text-wrap:balance;
+}
+
+/* =========================================================
+   지표 흐름
+   ========================================================= */
+a.mkband{display:block;color:inherit}
+a.mkband:hover{background:#eef1f5}
+a.mkband:hover .mkat{color:var(--ink-2)}
+
+.marketpage .art-head{padding-bottom:0}
+.mkgrid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:32px}
+@media (max-width:760px){ .mkgrid{grid-template-columns:1fr;gap:22px} }
+
+.mkchart{margin:0;padding:18px 18px 14px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.mkchart figcaption{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.mkchart figcaption b{font-size:14px;font-weight:700;color:var(--muted)}
+.mkchart .now{font-size:20px;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+.mkchart .chg{margin-left:auto;font-size:12.5px;font-weight:700}
+.mkchart .chg i{font-style:normal;font-weight:600;color:var(--muted);margin-left:4px}
+.mkchart .chg.up{color:#d1453b}
+.mkchart .chg.down{color:#1462d1}
+.mkchart .chg.flat{color:var(--muted)}
+
+.mkchart .plot{position:relative}
+.mkchart svg{display:block;width:100%;height:110px}
+.mkchart .base{stroke:var(--line);stroke-width:1;vector-effect:non-scaling-stroke}
+.mkchart .area{fill:#eef2f7}
+.mkchart .ln{fill:none;stroke:var(--ink-2);stroke-width:2;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.mkchart .dot{fill:var(--ink);stroke:#fff;stroke-width:2;vector-effect:non-scaling-stroke}
+.mkchart .cross{stroke:#c3cad3;stroke-width:1;stroke-dasharray:3 3;vector-effect:non-scaling-stroke}
+/* SVG 안에서는 hidden 이 저절로 먹지 않아서 직접 감춘다 */
+.mkchart svg [hidden]{display:none}
+.mkchart .hov{fill:var(--accent);stroke:var(--ink);stroke-width:2;vector-effect:non-scaling-stroke}
+.mkchart .tip{
+  position:absolute;top:-4px;pointer-events:none;white-space:nowrap;
+  background:var(--ink);color:#fff;font-size:12px;font-weight:700;
+  padding:5px 9px;border-radius:7px;
+}
+.mkchart .ends{display:flex;justify-content:space-between;margin-top:6px;color:var(--muted);font-size:11.5px}
+
+.mktable-h{margin-top:48px}
+.mktable{font-variant-numeric:tabular-nums}
+.mktable th[scope="row"]{color:var(--muted);font-weight:600;white-space:nowrap}
+
+/* =========================================================
+   편집 노트 기록장
+   ========================================================= */
+.notespage .art-head{padding-bottom:0}
+.enote-item{
+  padding-top:26px;margin-top:26px;border-top:1px solid var(--line);
+}
+.notespage .art-head + .enote-item{border-top:0;margin-top:14px}
+.enote-item .edate{font-size:12.5px;font-weight:700;color:var(--muted);margin-bottom:8px}
+.enote-item .etext{margin:0;font-size:17.5px;line-height:1.75;color:var(--ink)}
+.epicks{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.epicks li a{
+  display:inline-block;padding:7px 13px;border-radius:999px;
+  border:1px solid var(--line);background:var(--soft);
+  font-size:13.5px;font-weight:600;color:var(--ink-2);
+}
+.epicks li a:hover{border-color:var(--ink);color:var(--ink);background:#fff}
+
+/* =========================================================
+   메뉴 두 줄 나누기 · 지표 띠를 전자 시세판으로 (2026-09 18차)
+   ========================================================= */
+
+/* 넓은 화면: 홈 → 분야 6개 → 용어 사전 순서로 보이게 한다 */
+.nav{flex-wrap:wrap}
+.nav .nv-home{order:1}
+/* display:contents 를 쓰면 묶음의 순서는 무시되고 안쪽 것들이 0번이 된다.
+   그래서 안쪽 링크에 직접 순서를 준다. */
+.nav .nv-cats{display:contents}
+.nav .nv-cats > a{order:2}
+.nav .nv-side{order:3}
+.nav .nav-right{order:4}
+
+@media (max-width:760px){
+  /* 좁은 화면: 첫 줄에 홈·용어 사전, 둘째 줄에 분야 6개 */
+  .nav .nv-side{order:2;margin-left:12px;padding-left:12px}
+  /* 여섯 분야가 한 줄에 다 들어가도록 좁힌다 */
+  .nav .nv-cats{
+    display:flex;flex-wrap:nowrap;gap:0 4px;
+    width:100%;margin-top:6px;order:3;
+  }
+  .nav .nv-cats > a.nv{
+    order:0;flex:none;padding:6px 9px;font-size:14.5px;white-space:nowrap;
+  }
+  .nav .nav-right{order:4}
+}
+
+/* ---- 지표 띠 ---- */
+.mkband{
+  background:#0f1319;border-bottom:0;
+  border-top:1px solid rgba(255,255,255,.06);
+}
+a.mkband:hover{background:#151b23}
+.mkset{display:contents}
+.mkdup{display:none}
+
+.mkrow{font-variant-numeric:tabular-nums}
+.mk b{color:#7d8896}
+.mk i{color:#fff}
+.mk.up   u{color:#ff7a70}
+.mk.down u{color:#7db3ff}
+.mk.flat u{color:#7d8896}
+.mkat{color:#6b7684}
+a.mkband:hover .mkat{color:#98a3b1}
+
+@media (max-width:760px){
+  /* 시세판처럼 천천히 흘러간다. 손을 대면 멈춘다. */
+  .mkband .wrap{padding:0;overflow:hidden}
+  .mkrow{flex-wrap:nowrap;width:max-content;padding-left:24px;overflow:visible}
+  .mkdup{display:contents}
+  .mkband:active .mkrow{animation-play-state:paused}
+}
+@media (max-width:760px) and (prefers-reduced-motion: no-preference){
+  .mkrow{animation:mkroll 30s linear infinite}
+}
+@keyframes mkroll{
+  from{transform:translateX(0)}
+  to{transform:translateX(-50%)}
+}
+
+/* =========================================================
+   원문 표시 · 정정 기록 (2026-09 19차)
+   ========================================================= */
+.srcs .pri{
+  display:inline-block;margin-right:5px;padding:1px 6px;border-radius:5px;
+  background:var(--ink);color:#fff;font-style:normal;font-size:10.5px;font-weight:800;
+  letter-spacing:.02em;vertical-align:1px;
+}
+.srcs a.is-pri{color:var(--ink);font-weight:600}
+
+.corr-box{
+  margin:26px 0 0;padding:16px 20px;border-radius:12px;
+  background:#fff7ed;border:1px solid #f4dcc0;
+}
+.corr-box b{display:block;font-size:12.5px;font-weight:800;color:#9a5b16;margin-bottom:6px}
+.corr-box p{margin:0;font-size:15px;line-height:1.7;color:var(--ink-2)}
+.corr-box p + p{margin-top:6px}
+.corr-box .cdate,
+.corrlist .cdate{color:var(--muted);font-size:13px;font-weight:700;margin-right:6px}
+
+.corrpage .art-head{padding-bottom:0}
+.corrlist{margin:30px 0 0}
+.corr-item{padding-top:20px;margin-top:20px;border-top:1px solid var(--line)}
+.corr-item:first-child{border-top:0;margin-top:8px;padding-top:0}
+.corrlist dt{font-size:16.5px;font-weight:700;letter-spacing:-.02em;margin:0}
+.corrlist dd{margin:8px 0 0;color:var(--ink-2);font-size:15.5px;line-height:1.75}
+.corrlist .cwhy{display:block;margin-top:4px;color:var(--muted);font-size:14px}
+
+.corr-ask{
+  margin-top:44px;padding:22px 24px;border-radius:14px;
+  background:var(--soft);border:1px solid var(--line);
+}
+.corr-ask b{display:block;font-size:16px;font-weight:700;margin-bottom:8px}
+.corr-ask p{margin:0;color:var(--ink-2);font-size:15.5px;line-height:1.75}
+.corr-ask a{border-bottom:1px solid var(--line);color:var(--ink)}
+
+/* 글 끝 서명 */
+.byline{
+  display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;
+  margin-top:40px;padding-top:20px;border-top:1px solid var(--line);
+}
+.bl-name{font-size:15.5px;font-weight:700;letter-spacing:-.02em}
+.bl-role{color:var(--muted);font-size:13.5px}
+.bl-more{margin-left:auto;font-size:13.5px;font-weight:600;color:var(--ink-2);border-bottom:1px solid var(--line)}
+.bl-more:hover{color:var(--ink);border-bottom-color:var(--ink)}
+@media (max-width:640px){ .bl-more{margin-left:0} }
+
+/* 시세판 — 지표마다 이름 색을 달리해 눈으로 끊어 읽게 한다 */
+.mk[data-k="usdkrw"] b{color:#7db3ff}
+.mk[data-k="kospi"]  b{color:#9ede2a}
+.mk[data-k="wti"]    b{color:#ffa657}
+.mk[data-k="gold"]   b{color:#e3b341}
+
+/* 머리말 돋보기 — 눌러서 찾기 */
+.search .sgo{
+  display:inline-flex;align-items:center;justify-content:center;
+  border:0;background:none;padding:0;margin:0;cursor:pointer;color:inherit;
+}
+.search .sgo:hover{color:var(--ink)}
+
+/* 나중에 적은 편집 노트 표시 */
+.enote-item .elate{
+  display:inline-block;margin-left:8px;padding:2px 7px;border-radius:5px;
+  background:var(--badge);color:var(--muted);font-size:11px;font-weight:700;
+  letter-spacing:0;vertical-align:1px;
+}
+
+/* 글자만으로 만드는 안내 칸 — 사진 없이도 모양이 나게 */
+.bnr-card{
+  display:block;padding:20px 22px;border-radius:14px;
+  background:var(--soft);border:1px solid var(--line);
+  transition:border-color .15s ease,background .15s ease;
+}
+.bnr-card:hover{border-color:var(--ink);background:#fff}
+.bc-label{
+  display:inline-block;margin-bottom:9px;padding:3px 9px;border-radius:6px;
+  background:var(--badge);color:var(--muted);
+  font-size:11.5px;font-weight:800;letter-spacing:.02em;
+}
+.bc-title{display:block;font-size:17.5px;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+.bc-desc{
+  display:block;margin-top:7px;color:var(--ink-2);
+  font-size:14.5px;line-height:1.7;text-wrap:pretty;
+}
+.bc-go{
+  display:inline-block;margin-top:12px;
+  font-size:13.5px;font-weight:700;color:var(--ink-2);
+  border-bottom:1px solid var(--line);
+}
+.bnr-card:hover .bc-go{color:var(--ink);border-bottom-color:var(--ink)}
+@media (max-width:640px){ .bnr-card{padding:17px 18px} .bc-title{font-size:16.5px} }
+
+/* =========================================================
+   기초 해설 띠 · 제보 창구 (2026-09-21)
+   ========================================================= */
+
+/* 홈에 얹는 기초 해설 띠 */
+.bstrip{background:var(--soft,#f6f7f9)}
+.bstrip .sec-head{border-bottom-color:var(--accent,#c85a3a)}
+.bstrip-lead{margin:-14px 0 22px;color:var(--ink-2,#5a6270);font-size:15.5px;line-height:1.7}
+.sec-more{
+  margin-left:auto;font-size:14.5px;font-weight:700;
+  color:var(--ink-2,#5a6270);text-decoration:none;white-space:nowrap;
+}
+.sec-more:hover{color:var(--accent,#c85a3a);text-decoration:underline}
+
+/* 제보 창구 — 댓글창이 아니다. 보낸 사람과 편집인만 본다. */
+.fb{
+  max-width:760px;margin:38px auto 0;padding:26px 24px;
+  border:1px solid var(--line,#e3e6ea);border-radius:14px;
+  background:var(--soft,#f6f7f9);
+}
+.fb-title{margin:0 0 10px;font-size:19px;line-height:1.35}
+.fb-lead{margin:0 0 18px;font-size:15.5px;line-height:1.75;color:var(--ink-2,#5a6270)}
+.fb-lead a{color:inherit}
+.fb-go{
+  display:inline-block;margin-top:4px;padding:11px 26px;border-radius:999px;
+  background:var(--ink,#111418);color:#fff;font-weight:700;font-size:15.5px;
+  text-decoration:none;line-height:1;
+  transition:background .15s ease, color .15s ease;
+}
+/* 손을 올리면 로고의 녹색으로 바뀐다.
+   이때 글씨는 흰색이 아니라 검은색이다. 연두 바탕에 흰 글씨는 1.78:1 이라 안 읽힌다.
+   같은 바탕에 검은 글씨는 10.35:1 이다. 자판으로 옮겨온 경우에도 똑같이 보인다. */
+.fb-go:hover,
+.fb-go:focus-visible{background:var(--accent,#8ed600);color:var(--ink,#111418)}
+
+.fbin{margin-top:18px;padding-top:18px;border-top:1px dashed var(--line,#e3e6ea)}
+.fbrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+.fbk{flex:0 0 58px;font-size:13.5px;font-weight:700;color:var(--ink-2,#5a6270)}
+.fbv{
+  flex:1;min-width:0;overflow-wrap:anywhere;
+  font-family:inherit;font-size:14.5px;color:var(--ink,#111418);
+  background:#fff;border:1px solid var(--line,#e3e6ea);border-radius:8px;padding:8px 11px;
+}
+.fbcp{
+  flex:0 0 auto;border:1px solid var(--line,#e3e6ea);background:#fff;border-radius:8px;
+  padding:8px 13px;font:inherit;font-size:13.5px;font-weight:700;
+  color:var(--ink-2,#5a6270);cursor:pointer;white-space:nowrap;
+}
+.fbcp:hover{border-color:var(--ink,#111418);color:var(--ink,#111418)}
+.fbin .fb-note{margin-top:16px}
+.fb-note{margin:14px 0 0;font-size:13.5px;color:var(--ink-3,#8b939e)}
+
+@media (max-width:700px){
+  .fb{margin-top:30px;padding:22px 18px;border-radius:12px}
+  .fb-title{font-size:17.5px}
+  .fb-lead{font-size:15px}
+  .fb-go{display:block;text-align:center;padding:13px 20px}
+  .fbk{flex:0 0 100%}
+  .fbv{flex:1 1 auto;font-size:14px}
+  .fbrow{gap:8px;margin-bottom:14px}
+  .bstrip-lead{margin:-10px 0 18px;font-size:15px}
+  .sec-more{margin-left:0;margin-top:4px}
+}
+
+@media print{ .fb{display:none} }
+
+/* =========================================================
+   바닥글 안내 두 묶음 (2026-09-21)
+   왼쪽 칸은 「이 사이트를 굴리면서 생긴 일」 - 소개·정정 기록·편집 노트.
+   오른쪽 칸은 약관 쪽 - 이용약관·개인정보 처리방침·사이트맵.
+   위에서 아래가 아니라 왼쪽 칸을 먼저 다 채우고 오른쪽으로 넘어가게 한다.
+   ========================================================= */
+.fcol ul{grid-auto-flow:column;grid-template-rows:repeat(3,auto)}
+@media (max-width:700px){
+  .fcol ul{grid-auto-flow:row;grid-template-rows:none;grid-template-columns:1fr}
+}
+
+/* =========================================================
+   밑바탕 모음 (2026-09-21)
+   회전목마 없이 전부 펼쳐 놓고, 갈래별로 묶는다.
+   ========================================================= */
+.bjump{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 34px}
+.bj{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:9px 15px;border-radius:999px;
+  border:1px solid var(--line,#e3e6ea);background:#fff;
+  font-size:15px;font-weight:700;color:var(--ink-2,#5a6270);text-decoration:none;line-height:1;
+}
+.bj:hover{border-color:var(--tone,#111418);color:var(--tone,#111418);background:var(--tone-bg,#f6f7f9)}
+.bj b{
+  font-size:12px;font-weight:800;color:var(--muted,#8b939e);
+  background:var(--soft,#f6f7f9);border-radius:99px;padding:2px 7px;line-height:1.3;
+}
+.bj:hover b{background:#fff}
+
+.bj.on{background:var(--tone,#111418);border-color:transparent;color:#fff}
+.bj.on b{background:rgba(255,255,255,.22);color:#fff}
+.bj.off{opacity:.42;cursor:default}
+.bj.off:hover{border-color:var(--line,#e3e6ea);color:var(--ink-2,#5a6270);background:#fff}
+
+/* 제목 옆에 붙는 작은 꼬리표 (갈래 이름, 몇 쪽) */
+.h1sub{
+  display:inline-block;margin-left:8px;vertical-align:middle;
+  font-size:.52em;font-weight:700;color:var(--muted,#8b939e);letter-spacing:0;
+}
+
+/* 쪽 번호 사이의 줄임표 */
+.pager .gap{
+  min-width:20px;height:38px;display:inline-flex;align-items:center;justify-content:center;
+  border:0;color:var(--muted,#8b939e);font-size:15px;
+}
+
+@media (max-width:700px){
+  .bjump{gap:6px;margin:20px 0 26px}
+  .bj{padding:8px 12px;font-size:14px}
+  .h1sub{font-size:.5em;margin-left:6px}
+}
+
+/* =========================================================
+   밑바탕 카드 구분 (2026-09-21)
+   시사 해설과 성격이 달라서 한눈에 갈리게 한다.
+   색을 새로 만들지 않고, 바탕을 살짝 깔고 윗줄을 빗금으로 바꾼다.
+   갈래 색은 그대로 두어 분야가 무엇인지는 여전히 보인다.
+   ========================================================= */
+/* 윗줄 빗금은 사진에 묻혀 눈에 안 들어왔다. 그래서 바탕색으로 가른다.
+   시사 해설은 흰 카드, 밑바탕은 회색빛 도는 카드. 나란히 놓으면 바로 갈린다. */
+.card.basic{background:#eceff4;border-color:#d7dce4}
+.card.basic .thumb{background:#dfe4ec}
+.card.basic .p{color:#5a6472}
+.card.basic:hover{border-color:#c2c9d4;box-shadow:0 12px 28px rgba(17,20,24,.12)}
+
+/* 아래쪽 「밑바탕」 글자를 작은 꼬리표로 */
+.card .date.basic{
+  display:inline-block;padding:3px 9px;border-radius:99px;
+  border:1px solid var(--tone,#c9ced6);
+  color:var(--tone,#5a6270);background:#fff;
+  font-size:11.5px;font-weight:800;letter-spacing:.01em;
+}
+.card.basic:hover{border-color:var(--tone,#d8dde5)}
+
+@media (max-width:700px){
+  .card .date.basic{padding:2px 8px;font-size:11px}
+}
+
+/* ── 날짜를 어디에 둘 것인가 ─────────────────────────────
+   넓은 화면: 메뉴 줄 오른쪽 끝 (.nav-right). 자리가 남아 잘 어울린다.
+   좁은 화면: 로고 오른쪽. 휴대폰에서는 로고 옆이 230px 가까이 비는데,
+             날짜는 맨 아랫줄에 혼자 떨어져 한 줄을 더 차지하고 있었다.
+   글자는 한 군데만 쓰고 숨기는 게 아니라 두 칸을 두고 화면에 따라 하나만 보인다.
+   (한 칸을 CSS 로 옮기려 하면 로고 줄 높이에 기대게 돼서 쉽게 어긋난다) */
+.head-row .hd-when{display:none}
+@media (max-width:760px){
+  .head-row{align-items:center}
+  .head-row .hd-when{
+    display:block;margin-left:auto;align-self:center;
+    font-size:12.5px;color:var(--muted);white-space:nowrap;
+  }
+  .nav .nav-right{display:none}
+}
+
+/* ── 글 끝 단추: 좁은 화면에서도 나란히 ─────────────────
+   휴대폰에서 단추 셋을 글자 길이대로 두면 378px 가 필요한데 쓸 수 있는 폭은 354px 다.
+   24px 가 모자라 한 칸이 아랫줄로 접히고, 그게 가운데로 몰려 계단처럼 어긋나 보인다.
+   폭을 똑같이 나눠 갖게 하면 화면이 좁아도 세 칸이 한 줄에 남는다. */
+/* 420px 를 넘으면 글자 길이 그대로도 한 줄에 들어간다. 그때는 늘리지 않는다.
+   (태블릿에서 단추가 350px 까지 늘어나 보기 싫어진다) */
+@media (max-width:420px){
+  .artnav .tolist{flex-wrap:nowrap;gap:8px}
+  .artnav .tolist a{
+    flex:1 1 0;min-width:0;text-align:center;white-space:nowrap;
+    padding-left:8px;padding-right:8px;font-size:14px;
+  }
+}
+
+/* ── 좁은 화면 메뉴: 두 줄 ────────────────────────────
+   두 줄 모두 한 줄 가득 차지하며 왼쪽 끝과 오른쪽 끝에 붙는다.
+   남는 자리는 칸 사이에 고르게 나눈다. 윗줄은 네 칸뿐이라 사이가
+   아랫줄보다 넓어지지만(390px 에서 51px 대 32px), 양 끝이 맞는 쪽을 골랐다.
+   칸의 좌우 안여백은 두 줄 다 9px 로 맞춰 두었다. 이게 다르면 상자는 맞아도
+   글자만 3px 씩 밖으로 나와 보인다. */
+@media (max-width:760px){
+  .nav{justify-content:space-between}
+  /* 분야 여섯은 하나의 덩어리로 묶여 있다. 덩어리를 한 줄 가득 차지하게 한 뒤
+     그 안에서 다시 양 끝으로 벌린다. */
+  .nav .nv-cats{flex:1 0 100%;display:flex;justify-content:space-between}
+  /* 칸마다 붙여둔 여백과 구분선은 이 배치에서는 오히려 어긋나 보인다 */
+  .nav a.nv-side{margin-left:0}
+  .nav a.nv-side + a.nv-side{margin-left:0}
+  .nav a.nv-side::before{display:none}
+}
+
+/* ── 맨 위로 ───────────────────────────────────────────
+   노트북에는 오른쪽에 스크롤 막대가 있어 지금 어디쯤인지 보이고 끌어올릴 수도 있다.
+   휴대폰에는 그것이 없다. 긴 글을 다 읽고 나면 머리말까지 손으로 쓸어올려야 한다.
+   그래서 좁은 화면에서만 띄운다. 조금 내려가야 나타나고, 글을 가리지 않게 반투명이다. */
+.gotop{
+  position:fixed;right:14px;bottom:16px;z-index:40;
+  width:44px;height:44px;border-radius:50%;
+  border:1px solid rgba(0,0,0,.08);
+  background:rgba(255,255,255,.72);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  color:var(--ink);
+  display:none;align-items:center;justify-content:center;
+  opacity:0;pointer-events:none;transition:opacity .18s ease;
+  box-shadow:0 2px 10px rgba(0,0,0,.10);
+  cursor:pointer;padding:0;
+}
+.gotop svg{width:20px;height:20px;display:block}
+.gotop.on{opacity:1;pointer-events:auto}
+@media (max-width:760px){ .gotop{display:flex} }
+@media print{ .gotop{display:none} }
+
+
+
+/* ── 밑바탕 갈래 단추: 「전체」를 윗줄에 혼자 ────────────
+   일곱 칸이 한 줄에 안 들어가는 폭에서는 환경 하나만 아래로 떨어져 어색했다.
+   「전체」와 여섯 갈래는 성격이 다르므로 줄을 나누는 편이 낫다. */
+.bj-br{display:none}
+@media (max-width:560px){
+  .bj-br{display:block;flex:0 0 100%;height:0;margin:0;padding:0;border:0}
+}
+
+/* ── 좁은 화면 메뉴: 두 줄의 글자 끝을 맞춘다 ─────────────
+   칸(상자)은 양 끝에 정확히 붙어 있었는데, 윗줄 칸은 좌우 안여백이 12px 이고
+   아랫줄 갈래 칸은 9px 이었다. 그래서 「경제」와 「환경」의 글자만 3px 씩
+   밖으로 더 나와 보였다. 안여백을 9px 로 맞추면 글자 끝까지 나란해진다. */
+@media (max-width:760px){
+  .nav a.nv{padding-left:9px;padding-right:9px}
+  .nav .nv-cats > a.nv{padding-left:9px;padding-right:9px}
+}
+/* 아주 좁은 화면에서는 여섯 갈래가 한 줄에 안 들어가 「환경」만 또 떨어진다.
+   안여백과 사이 간격을 조금 줄여 여섯이 한 줄에 남게 한다. */
+@media (max-width:389px){
+  .bjump{gap:6px}
+  .bj{padding:8px 10px;font-size:13.5px}
+}
+
+/* 아주 좁은 화면(320px 안팎, 아이폰 SE 같은 것)
+   안여백을 그대로 두면 윗줄은 한 칸이 아래로 접히고 아랫줄 여섯 갈래는
+   화면 밖으로 삐져나간다. 안여백과 사이 간격을 더 줄여 두 줄을 지킨다.
+   (이 규칙은 위의 760px 규칙보다 뒤에 있어야 덮어쓴다) */
+@media (max-width:359px){
+  .nav a.nv{padding-left:6px;padding-right:6px;font-size:14px}
+  .nav .nv-cats > a.nv{padding-left:6px;padding-right:6px}
+}
+/* 320px 에서는 갈래 단추도 여섯이 한 줄에 안 들어간다. 조금 더 줄인다. */
+@media (max-width:359px){
+  .bjump{gap:5px}
+  .bj{padding:8px 7px;font-size:13px}
+}
+
+/* ── 「여기가 틀렸어요」 접어두기 ──────────────────────
+   기사를 읽는 내내 받는 곳·주소·단추가 펼쳐져 있어 거슬렸다.
+   안내 문장만 남기고 나머지는 「알려주기」를 눌러야 나오게 한다.
+   <details> 라서 자바스크립트가 없어도 브라우저가 알아서 접고 편다. */
+.fbd{margin-top:4px}
+.fbd > .fbsum{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:10px 18px;border-radius:999px;
+  border:1px solid var(--line,#e3e6ea);background:#fff;
+  font-size:14.5px;font-weight:700;color:var(--ink-2,#5a6270);
+  cursor:pointer;list-style:none;user-select:none;
+}
+/* 브라우저가 기본으로 그리는 삼각형은 지우고 우리 것으로 그린다 */
+.fbd > .fbsum::-webkit-details-marker{display:none}
+.fbd > .fbsum::marker{content:''}
+.fbd > .fbsum:hover,
+.fbd > .fbsum:focus-visible{border-color:var(--ink,#111418);color:var(--ink,#111418)}
+.fbchev{
+  width:0;height:0;
+  border-left:5px solid transparent;border-right:5px solid transparent;
+  border-top:6px solid currentColor;
+  transition:transform .15s ease;
+}
+.fbd[open] > .fbsum{margin-bottom:2px}
+.fbd[open] .fbchev{transform:rotate(180deg)}
+/* 펼쳤을 때 안쪽 상자의 윗 점선은 이제 필요 없다. 여는 단추가 경계 노릇을 한다. */
+.fbd .fbin{margin-top:14px;padding-top:14px}
+
+/* ── 편집 노트: 지난 것 접어두기 ───────────────────────
+   첫 화면에 오늘 한 줄만 보이고, 「지난 노트」를 누르면 최근 셋이 더 나온다.
+   .enote 가 flex 라서 접는 상자는 한 줄을 통째로 차지하게 한다. */
+.emore{flex:1 0 100%;margin-top:4px}
+.emore > .esum{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:6px 13px;border-radius:999px;
+  border:1px solid var(--line,#e3e6ea);background:#fff;
+  font-size:13px;font-weight:700;color:var(--ink-2,#5a6270);
+  cursor:pointer;list-style:none;user-select:none;
+}
+.emore > .esum::-webkit-details-marker{display:none}
+.emore > .esum::marker{content:''}
+.emore > .esum:hover,
+.emore > .esum:focus-visible{border-color:var(--ink,#111418);color:var(--ink,#111418)}
+.emore[open] .fbchev{transform:rotate(180deg)}
+/* 날짜와 내용을 한 줄로 이어 붙인다. 날짜가 따로 한 줄을 차지하면
+   세 개만 펼쳐도 아홉 줄이 되어 첫 화면이 길어진다. 정정 기록 쪽과 같은 모양이다. */
+.epast{list-style:none;margin:14px 0 0;padding:0}
+.epast li{
+  margin:0;padding:11px 0;border-top:1px solid var(--line,#e3e6ea);
+  font-size:14.5px;line-height:1.7;color:var(--ink-2,#5a6270);
+}
+.epast li:first-child{border-top:0;padding-top:2px}
+.epast li .edate{
+  display:inline;margin-right:9px;
+  font-size:12.5px;font-weight:700;color:var(--muted,#8b939e);white-space:nowrap;
+}
+.eall{display:inline-block;margin-top:2px;font-size:13.5px;font-weight:700;color:var(--ink-2,#5a6270);text-decoration:underline}
+.eall:hover{color:var(--ink,#111418)}
+
+/* ── 정정 기록: 편집 노트 바로 아래 ────────────────────
+   편집 노트와 같은 모양으로 두되 왼쪽 선 색만 달리해 둘을 구분한다.
+   편집 노트는 「무엇을 생각했나」, 정정 기록은 「무엇을 틀렸고 고쳤나」다. */
+.cnote{margin-top:10px;border-left-color:var(--muted,#8b939e)}
+.cnote .ctitle{display:inline;font-weight:700;color:var(--ink,#111418)}
+.cnote .ctext{display:block;margin-top:0}
+
+/* 글자 없이 세모만 있는 여닫이. 손가락이 닿을 만큼은 넓혀둔다. */
+.emore > .esum{padding:0;gap:0;width:46px;height:34px;justify-content:center}
+/* 정정 기록에서 「어느 글을 고쳤나」가 눌리는 링크임이 보이게 한다 */
+.corr-item dt .clink{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.corr-item dt .clink:hover{color:var(--tone,#111418)}
+.corr-item dt .cgone{color:var(--muted)}
+
+/* 펼친 목록 — 한 줄씩 얇게. 줄 전체가 링크다. */
+.epast{list-style:none;margin:0;padding:0 16px 10px}
+.epast li{margin:0;border-top:1px solid var(--line,#e3e6ea)}
+.epast li a,
+.epast li{font-size:14px;line-height:1.6;color:var(--ink-2,#5a6270)}
+.epast li a{
+  display:grid;grid-template-columns:var(--ecol) 1fr;column-gap:12px;row-gap:3px;
+  align-items:start;padding:9px 0;color:inherit;
+}
+.epast li a > .edate{grid-column:1;grid-row:1}
+.epast li a > :not(.edate){grid-column:2}
+.epast li a:hover{color:var(--ink,#111418)}
+.epast li .edate{margin-right:0;font-size:12.5px;font-weight:700;color:var(--muted,#8b939e);white-space:nowrap}
+/* 아침·저녁. 회차가 나뉘기 전 노트에는 없다. */
+.eslot{font-style:normal;margin-left:7px;font-weight:700;color:var(--ink-2,#5a6270)}
+.enote-item .eslot{margin-left:9px}
+.enote .eall{
+  display:inline-block;margin:0 16px 11px;font-size:13px;font-weight:700;
+  color:var(--ink-2,#5a6270);text-decoration:underline;text-underline-offset:3px;
+}
+.enote .eall:hover{color:var(--ink,#111418)}
+.cnote{margin-top:8px;border-left-color:var(--muted,#8b939e)}
+.cnote .ctitle{font-weight:700;color:var(--ink,#111418);margin-right:7px}
+.cnote .ctext{color:var(--ink-2,#5a6270)}
+/* 좁은 화면에서는 띠의 날짜를 뺀다. 펼친 목록에 날짜가 다시 나오므로 잃는 것이 없다. */
+@media (max-width:560px){
+  /* 좁은 화면에서는 아침·저녁을 날짜 밑으로 내린다. 그래야 글 쓸 자리가 넓어진다. */
+  .enote{--ecol:78px}
+  /* `.enote-item .eslot` 가 `.eslot` 보다 구체적이라 여기서도 같이 눕혀야 한다.
+     안 그러면 기록장 쪽 「아침」만 9px 밀려서 날짜와 안 맞는다. */
+  .eslot,
+  .enote-item .eslot{display:block;margin-left:0;margin-top:1px;font-size:12px}
+  .enote .erow{gap:9px;padding:9px 13px}
+  .enote .erow .edate{display:none}
+  .enote .etext{font-size:14px}
+  .epast{padding:0 13px 9px}
+  .epast li a{column-gap:9px}
+  .enote .eall{margin:0 13px 10px}
+}
+/* 펼치면 한마디가 여러 줄이 된다. 그때 이름표가 한가운데 떠 있으면 어색하다. */
+.enote[open] .erow{align-items:flex-start}
+.enote[open] .erow .elab,
+.enote[open] .erow .edate,
+.enote[open] .erow .fbchev{margin-top:2px}
+
+/* ---- 쪽을 옮길 때 부드럽게 ---- */
+/* 크롬·엣지에서만 먹는다. 안 되는 브라우저는 예전처럼 딱 바뀐다. 깨지지 않는다. */
+/* 되돌리려면 이 칸 전체를 지우고 다시 올리면 된다. */
+@media (prefers-reduced-motion: no-preference){
+  @view-transition{ navigation: auto }
+}
