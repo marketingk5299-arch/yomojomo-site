@@ -6,7 +6,31 @@
   <atom:link href="https://yomojomo.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>오늘 뉴스, 요모조모 따져봅니다</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 21 Dec 2026 02:31:40 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 09:33:48 GMT</lastBuildDate>
+  <item>
+    <title>아동수당 10세 미만 확대, 2027년엔 만 9세 아이도 월 10만원부터</title>
+    <link>https://yomojomo.kr/article/child-allowance-under-10-2027-20261221/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/child-allowance-under-10-2027-20261221/</guid>
+    <description>아동수당 지급 연령이 해마다 1세씩 올라 2027년에는 10세 미만이 대상이에요. 보건복지부 보도자료의 월 지급액은 수도권 10만원에서 인구감소지역 12만원까지 지역에 따라 갈려요.</description>
+    <category>정책</category>
+    <pubDate>Sun, 20 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>학교폭력 사안처리 개선안, 맞신고 병합 심의와 대입 반영이 달라져요</title>
+    <link>https://yomojomo.kr/article/school-violence-handling-reform-20261221/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/school-violence-handling-reform-20261221/</guid>
+    <description>교육부가 12월 21일 학교폭력 사안처리 제도 개선 방안을 냈어요. 경미한 갈등은 화해로 풀고, 맞신고와 재발과 졸업 뒤 불이익 회피는 더 엄하게 다루는 쪽이에요.</description>
+    <category>사회</category>
+    <pubDate>Sun, 20 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>유해화학물질 온라인 판매 고지의무, 위반 465건 시정 뒤 3년 감시</title>
+    <link>https://yomojomo.kr/article/chemical-online-notice-duty-20261221/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/chemical-online-notice-duty-20261221/</guid>
+    <description>인터넷에서 시약이나 실험 키트를 파는 게시물에는 유해화학물질이라는 안내가 있어야 해요. 화학물질안전원과 온라인쇼핑협회, 환경정의가 12월 22일 3년짜리 협약을 맺을 예정이에요.</description>
+    <category>환경</category>
+    <pubDate>Sun, 20 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
   <item>
     <title>전자상거래 국내대리인 지정, 2027년 1월 21일부터 해외 쇼핑몰이 달라져요</title>
     <link>https://yomojomo.kr/article/ecommerce-domestic-agent-20261220/</link>
@@ -222,30 +246,6 @@
     <description>정부가 12월 9일 제2차 격년투명성보고서를 의결했고, 2024년 배출량이 2018년보다 18.9% 줄었다고 밝혔어요. 2030년 목표 40%까지는 21.1%p가 남아요.</description>
     <category>환경</category>
     <pubDate>Fri, 11 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>2027년 최저임금 시급 1만700원, 월급과 알바 일급은 얼마나 오르나</title>
-    <link>https://yomojomo.kr/article/minimum-wage-2027-10700-20261211/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/minimum-wage-2027-10700-20261211/</guid>
-    <description>내년 1월 1일부터 최저임금이 시간당 1만700원으로 올라요. 올해보다 380원, 3.7% 많은 금액이에요.</description>
-    <category>정책</category>
-    <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>재생에너지 계약시장 전환, 2027년 1월 1일 RPS가 바뀌는 방식</title>
-    <link>https://yomojomo.kr/article/renewable-contract-market-2027-20261211/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/renewable-contract-market-2027-20261211/</guid>
-    <description>2027년 1월 1일부터 신규 재생에너지 설비는 경쟁입찰로 낙찰받아야 해요. 15년 된 RPS는 단계적으로 사라지고 한전과 장기 고정가격 계약을 맺는 방식으로 바뀌어요.</description>
-    <category>환경</category>
-    <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>요금제 유지기간 종료 알림, 휴대폰 추가지원금 공개는 내년 1분기</title>
-    <link>https://yomojomo.kr/article/phone-plan-maintenance-alert-20261211/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/phone-plan-maintenance-alert-20261211/</guid>
-    <description>휴대폰을 살 때 6개월간 요금제를 유지하기로 했다면 그 기간이 끝났다는 문자를 받게 돼요. 방송미디어통신위원회가 추가지원금 공개 방식도 함께 의결했어요.</description>
-    <category>기술</category>
-    <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
   </item>
 </channel>
 </rss>

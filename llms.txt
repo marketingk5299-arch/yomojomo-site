@@ -18,6 +18,9 @@
 
 ## 최근 해설
 
+- [아동수당 10세 미만 확대, 2027년엔 만 9세 아이도 월 10만원부터](https://yomojomo.kr/article/child-allowance-under-10-2027-20261221/): 정책 · 2026-12-21
+- [학교폭력 사안처리 개선안, 맞신고 병합 심의와 대입 반영이 달라져요](https://yomojomo.kr/article/school-violence-handling-reform-20261221/): 사회 · 2026-12-21
+- [유해화학물질 온라인 판매 고지의무, 위반 465건 시정 뒤 3년 감시](https://yomojomo.kr/article/chemical-online-notice-duty-20261221/): 환경 · 2026-12-21
 - [전자상거래 국내대리인 지정, 2027년 1월 21일부터 해외 쇼핑몰이 달라져요](https://yomojomo.kr/article/ecommerce-domestic-agent-20261220/): 기술 · 2026-12-20
 - [2027년 기준 중위소득 4인 692만원, 생계급여 221만원까지 올라요](https://yomojomo.kr/article/median-income-2027-living-benefit-20261220/): 사회 · 2026-12-20
 - [배터리 재생원료 인증제, 2027년 5월 도입 전 시범사업이 연말에 끝나요](https://yomojomo.kr/article/battery-recycled-material-cert-20261220/): 환경 · 2026-12-20
@@ -45,9 +48,6 @@
 - [근로장려금 확대, 맞벌이 5200만원 미만까지 최대 360만원](https://yomojomo.kr/article/eitc-expansion-passed-20261212/): 정책 · 2026-12-12
 - [알뜰폰 개인정보 유출 긴급 점검, 21개 사업자가 받는 점검 내용](https://yomojomo.kr/article/mvno-security-emergency-check-20261212/): 기술 · 2026-12-12
 - [제2차 격년투명성보고서, 온실가스 2018년 대비 18.9% 감축의 뜻](https://yomojomo.kr/article/btr-2nd-emissions-18-9-20261212/): 환경 · 2026-12-12
-- [2027년 최저임금 시급 1만700원, 월급과 알바 일급은 얼마나 오르나](https://yomojomo.kr/article/minimum-wage-2027-10700-20261211/): 정책 · 2026-12-11
-- [재생에너지 계약시장 전환, 2027년 1월 1일 RPS가 바뀌는 방식](https://yomojomo.kr/article/renewable-contract-market-2027-20261211/): 환경 · 2026-12-11
-- [요금제 유지기간 종료 알림, 휴대폰 추가지원금 공개는 내년 1분기](https://yomojomo.kr/article/phone-plan-maintenance-alert-20261211/): 기술 · 2026-12-11
 
 ## 곁들임
 
