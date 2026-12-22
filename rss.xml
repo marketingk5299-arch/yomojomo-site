@@ -6,7 +6,31 @@
   <atom:link href="https://yomojomo.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>오늘 뉴스, 요모조모 따져봅니다</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 21 Dec 2026 23:28:11 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 09:30:24 GMT</lastBuildDate>
+  <item>
+    <title>국산 양자컴퓨터 제조챌린지, 12월 28일 마감에 총 990억원 투입</title>
+    <link>https://yomojomo.kr/article/quantum-grand-manufacturing-challenge-20261222/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/quantum-grand-manufacturing-challenge-20261222/</guid>
+    <description>과기정통부가 기업이 이끄는 국산 양자컴퓨터 완제품 제조 사업을 12월 17일 발표했어요. 참가 신청은 12월 28일 낮 12시에 끝나고, 총사업비는 3년간 990억원으로 보도됐어요.</description>
+    <category>기술</category>
+    <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>산업용 지역요금제 2027년 4월 시행, 최대 kWh당 17.4원 인하</title>
+    <link>https://yomojomo.kr/article/industrial-regional-tariff-april-20261222/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/industrial-regional-tariff-april-20261222/</guid>
+    <description>공장 전기요금에 지역별 인하가 붙는 산업용 지역요금제가 2027년 4월 1일부터 시행돼요. 8월 설계안의 목표는 올해 안이었는데, 시행일과 최대 인하폭이 이번에 정해진 숫자로 나왔어요.</description>
+    <category>환경</category>
+    <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>국가장학금 2027학년도 1차 신청, 1월 7일 마감과 5구간 개편</title>
+    <link>https://yomojomo.kr/article/national-scholarship-2027-first-apply-20261222/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/national-scholarship-2027-first-apply-20261222/</guid>
+    <description>2027학년도 1학기 국가장학금 1차 신청이 2027년 1월 7일 오후 6시에 끝나요. 학자금 지원구간이 10구간에서 가~마 5구간으로 바뀌어서, 내 구간이 어디인지부터 다시 따져야 해요.</description>
+    <category>정책</category>
+    <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
   <item>
     <title>아동수당 10세 미만 확대, 2027년엔 만 9세 아이도 월 10만원부터</title>
     <link>https://yomojomo.kr/article/child-allowance-under-10-2027-20261221/</link>
@@ -222,30 +246,6 @@
     <description>2027년 예산안에서 기후에너지환경부는 국가주도 녹조집중관리 사업에 1048억원을 새로 잡았어요. 수질개선 투자는 5986억원으로 올해보다 74.7% 늘어요.</description>
     <category>환경</category>
     <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>근로장려금 확대, 맞벌이 5200만원 미만까지 최대 360만원</title>
-    <link>https://yomojomo.kr/article/eitc-expansion-passed-20261212/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/eitc-expansion-passed-20261212/</guid>
-    <description>근로장려금 소득요건이 가구 유형마다 400만~800만원씩 오르고, 최대 지급액도 15만~30만원 늘어요. 소득이 2027년 1월 1일 이후 시작하는 과세기간부터 적용돼요.</description>
-    <category>정책</category>
-    <pubDate>Fri, 11 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>알뜰폰 개인정보 유출 긴급 점검, 21개 사업자가 받는 점검 내용</title>
-    <link>https://yomojomo.kr/article/mvno-security-emergency-check-20261212/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/mvno-security-emergency-check-20261212/</guid>
-    <description>과학기술정보통신부가 12월 11일 알뜰폰 사업자 21곳과 긴급 점검 회의를 열었어요. 사업자 자체 점검과 연내 모의해킹 점검이 예고됐어요.</description>
-    <category>기술</category>
-    <pubDate>Fri, 11 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>제2차 격년투명성보고서, 온실가스 2018년 대비 18.9% 감축의 뜻</title>
-    <link>https://yomojomo.kr/article/btr-2nd-emissions-18-9-20261212/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/btr-2nd-emissions-18-9-20261212/</guid>
-    <description>정부가 12월 9일 제2차 격년투명성보고서를 의결했고, 2024년 배출량이 2018년보다 18.9% 줄었다고 밝혔어요. 2030년 목표 40%까지는 21.1%p가 남아요.</description>
-    <category>환경</category>
-    <pubDate>Fri, 11 Dec 2026 22:00:00 GMT</pubDate>
   </item>
 </channel>
 </rss>
