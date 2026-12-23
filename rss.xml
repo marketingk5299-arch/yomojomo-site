@@ -6,7 +6,31 @@
   <atom:link href="https://yomojomo.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>오늘 뉴스, 요모조모 따져봅니다</description>
   <language>ko</language>
-  <lastBuildDate>Tue, 22 Dec 2026 23:28:10 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 09:30:23 GMT</lastBuildDate>
+  <item>
+    <title>아이맞이지원금 첫째 1000만원, 아동기본수당 월 20만원은 1월생부터</title>
+    <link>https://yomojomo.kr/article/child-allowance-reform-20261223/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/child-allowance-reform-20261223/</guid>
+    <description>내년에 아이가 태어나는 집은 첫만남이용권·부모급여·아동수당 대신 아이맞이지원금과 아동기본수당을 받아요. 제도는 7월에 바뀌지만 2027년 1월 1일 이후 출생아까지 소급돼요.</description>
+    <category>사회</category>
+    <pubDate>Tue, 22 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>2024년 지역 온실가스 배출량 6억9020만t, 충남이 5분의 1 차지</title>
+    <link>https://yomojomo.kr/article/regional-ghg-2024-20261223/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/regional-ghg-2024-20261223/</guid>
+    <description>온실가스종합정보센터가 12월 23일 2024년 지역 온실가스 배출량을 확정했어요. 전국 합계는 전년보다 2.3% 줄었지만 지역마다 방향이 갈렸어요.</description>
+    <category>환경</category>
+    <pubDate>Tue, 22 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>SK브로드밴드 분할 조건부 인가, 5년간 통신망 4조1700억원 투자 조건</title>
+    <link>https://yomojomo.kr/article/skb-split-conditional-approval-20261223/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/skb-split-conditional-approval-20261223/</guid>
+    <description>과기정통부가 12월 22일 SK브로드밴드의 기간통신사업 분할을 조건부로 인가했어요. 데이터센터와 해저케이블 부문이 새 회사로 넘어가고, 분할일은 2027년 2월 1일이에요.</description>
+    <category>기술</category>
+    <pubDate>Tue, 22 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
   <item>
     <title>국산 양자컴퓨터 제조챌린지, 12월 28일 마감에 총 990억원 투입</title>
     <link>https://yomojomo.kr/article/quantum-grand-manufacturing-challenge-20261222/</link>
@@ -222,30 +246,6 @@
     <description>정부 돈으로 만든 AI 학습용 데이터가 AI허브에 올라오는 것이 법으로 의무가 돼요. 10월 13일 국무회의를 통과한 인공지능 기본법 개정안은 공포 후 6개월 뒤인 2027년 4월 시행이라고 보도됐어요.</description>
     <category>기술</category>
     <pubDate>Sun, 13 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>고용보험 가입 기준 월 80만원, 근로시간 대신 소득으로 바뀐다</title>
-    <link>https://yomojomo.kr/article/employment-insurance-80man-income-20261213/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/employment-insurance-80man-income-20261213/</guid>
-    <description>2027년 1월 1일부터 고용보험 가입 기준이 월 60시간 또는 주 15시간에서 월 보수 80만원으로 바뀌어요. 시급 1만700원으로 일하면 월 60시간의 보수는 64만2000원이라, 짧게 일하는 사람은 자기 보수부터 대봐야 해요.</description>
-    <category>정책</category>
-    <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>2027년 정부 R&amp;D 예산 39.4조원, 11% 늘어 AI에 4조원</title>
-    <link>https://yomojomo.kr/article/rd-budget-2027-394tril-20261213/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/rd-budget-2027-394tril-20261213/</guid>
-    <description>국회가 12월 2일 확정한 2027년 정부 R&amp;D 예산은 39조4000억원으로, 올해보다 3조9000억원(11.0%) 많아요. 정부안보다는 750억원 줄었어요.</description>
-    <category>기술</category>
-    <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>녹조 집중관리 예산 1048억원 신설, 수질개선 투자 74.7% 늘어</title>
-    <link>https://yomojomo.kr/article/algae-budget-2027-1048-20261213/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/algae-budget-2027-1048-20261213/</guid>
-    <description>2027년 예산안에서 기후에너지환경부는 국가주도 녹조집중관리 사업에 1048억원을 새로 잡았어요. 수질개선 투자는 5986억원으로 올해보다 74.7% 늘어요.</description>
-    <category>환경</category>
-    <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
   </item>
 </channel>
 </rss>

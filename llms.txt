@@ -18,6 +18,9 @@
 
 ## 최근 해설
 
+- [아이맞이지원금 첫째 1000만원, 아동기본수당 월 20만원은 1월생부터](https://yomojomo.kr/article/child-allowance-reform-20261223/): 사회 · 2026-12-23
+- [2024년 지역 온실가스 배출량 6억9020만t, 충남이 5분의 1 차지](https://yomojomo.kr/article/regional-ghg-2024-20261223/): 환경 · 2026-12-23
+- [SK브로드밴드 분할 조건부 인가, 5년간 통신망 4조1700억원 투자 조건](https://yomojomo.kr/article/skb-split-conditional-approval-20261223/): 기술 · 2026-12-23
 - [국산 양자컴퓨터 제조챌린지, 12월 28일 마감에 총 990억원 투입](https://yomojomo.kr/article/quantum-grand-manufacturing-challenge-20261222/): 기술 · 2026-12-22
 - [산업용 지역요금제 2027년 4월 시행, 최대 kWh당 17.4원 인하](https://yomojomo.kr/article/industrial-regional-tariff-april-20261222/): 환경 · 2026-12-22
 - [국가장학금 2027학년도 1차 신청, 1월 7일 마감과 5구간 개편](https://yomojomo.kr/article/national-scholarship-2027-first-apply-20261222/): 정책 · 2026-12-22
@@ -45,9 +48,6 @@
 - [푸른씨앗 퇴직연금, 2027년 1월 100인 미만 사업장까지 가입 확대](https://yomojomo.kr/article/pureunssiat-100-20261214/): 정책 · 2026-12-14
 - [한국형 녹색채권 가이드라인 개정, 2027년 1월 1일 발행분부터 적용](https://yomojomo.kr/article/green-bond-guideline-2027-20261214/): 환경 · 2026-12-14
 - [AI허브 학습데이터 연계 의무, AI기본법 개정으로 2027년 4월 시행](https://yomojomo.kr/article/ai-hub-training-data-duty-20261214/): 기술 · 2026-12-14
-- [고용보험 가입 기준 월 80만원, 근로시간 대신 소득으로 바뀐다](https://yomojomo.kr/article/employment-insurance-80man-income-20261213/): 정책 · 2026-12-13
-- [2027년 정부 R&D 예산 39.4조원, 11% 늘어 AI에 4조원](https://yomojomo.kr/article/rd-budget-2027-394tril-20261213/): 기술 · 2026-12-13
-- [녹조 집중관리 예산 1048억원 신설, 수질개선 투자 74.7% 늘어](https://yomojomo.kr/article/algae-budget-2027-1048-20261213/): 환경 · 2026-12-13
 
 ## 곁들임
 
