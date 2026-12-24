@@ -18,6 +18,9 @@
 
 ## 최근 해설
 
+- [AI기본법 개정 합의안, 병원·은행·채용기업이 AI 쓰면 알려야](https://yomojomo.kr/article/ai-basic-act-reform-operator-notice-20261224/): 기술 · 2026-12-24
+- [댐 안전성 강화 예산 737억원, 2027년 댐 24곳 보강 81% 증액](https://yomojomo.kr/article/dam-safety-budget-2027-20261224/): 환경 · 2026-12-24
+- [형사미성년자 13세 하향, 가석방 없는 무기형과 함께 추진](https://yomojomo.kr/article/juvenile-criminal-age-13-20261224/): 사회 · 2026-12-24
 - [아이맞이지원금 첫째 1000만원, 아동기본수당 월 20만원은 1월생부터](https://yomojomo.kr/article/child-allowance-reform-20261223/): 사회 · 2026-12-23
 - [2024년 지역 온실가스 배출량 6억9020만t, 충남이 5분의 1 차지](https://yomojomo.kr/article/regional-ghg-2024-20261223/): 환경 · 2026-12-23
 - [SK브로드밴드 분할 조건부 인가, 5년간 통신망 4조1700억원 투자 조건](https://yomojomo.kr/article/skb-split-conditional-approval-20261223/): 기술 · 2026-12-23
@@ -45,9 +48,6 @@
 - [제5차 국가환경종합계획 수정계획, 2040년 온실가스 69~80% 감축](https://yomojomo.kr/article/national-env-plan-2040-revision-20261215/): 환경 · 2026-12-15
 - [휴대폰 부정개통 방지 대책, 안면인증 근거와 가입제한서비스 기본 제공](https://yomojomo.kr/article/phone-fraud-opening-prevention-20261215/): 기술 · 2026-12-15
 - [외래진료 300회 초과 본인부담 90%, 2027년 1월부터 달라지는 것](https://yomojomo.kr/article/outpatient-300-visits-90pct-20261215/): 정책 · 2026-12-15
-- [푸른씨앗 퇴직연금, 2027년 1월 100인 미만 사업장까지 가입 확대](https://yomojomo.kr/article/pureunssiat-100-20261214/): 정책 · 2026-12-14
-- [한국형 녹색채권 가이드라인 개정, 2027년 1월 1일 발행분부터 적용](https://yomojomo.kr/article/green-bond-guideline-2027-20261214/): 환경 · 2026-12-14
-- [AI허브 학습데이터 연계 의무, AI기본법 개정으로 2027년 4월 시행](https://yomojomo.kr/article/ai-hub-training-data-duty-20261214/): 기술 · 2026-12-14
 
 ## 곁들임
 

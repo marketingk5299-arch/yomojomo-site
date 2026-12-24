@@ -6,7 +6,31 @@
   <atom:link href="https://yomojomo.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>오늘 뉴스, 요모조모 따져봅니다</description>
   <language>ko</language>
-  <lastBuildDate>Wed, 23 Dec 2026 23:29:28 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 09:32:22 GMT</lastBuildDate>
+  <item>
+    <title>AI기본법 개정 합의안, 병원·은행·채용기업이 AI 쓰면 알려야</title>
+    <link>https://yomojomo.kr/article/ai-basic-act-reform-operator-notice-20261224/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/ai-basic-act-reform-operator-notice-20261224/</guid>
+    <description>과기정통부가 12월 18일 AI기본법 제도개선 방안을 공청회에서 공개했어요. 병원, 은행, 채용기업이 AI로 결정을 내릴 때 그 사실을 당사자에게 알리는 의무가 담겼지만 아직 확정된 개정안은 아니에요.</description>
+    <category>기술</category>
+    <pubDate>Wed, 23 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>댐 안전성 강화 예산 737억원, 2027년 댐 24곳 보강 81% 증액</title>
+    <link>https://yomojomo.kr/article/dam-safety-budget-2027-20261224/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/dam-safety-budget-2027-20261224/</guid>
+    <description>기후에너지환경부가 12월 16일 2027년도 댐 안전성 강화 사업 예산을 737억원으로 편성했다고 밝혔어요. 올해 407억원보다 81% 늘었고 대상은 소관 댐 24곳이에요.</description>
+    <category>환경</category>
+    <pubDate>Wed, 23 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>형사미성년자 13세 하향, 가석방 없는 무기형과 함께 추진</title>
+    <link>https://yomojomo.kr/article/juvenile-criminal-age-13-20261224/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/juvenile-criminal-age-13-20261224/</guid>
+    <description>법무부가 12월 9일 형사미성년자 기준을 만 14세에서 13세로 낮추고 가석방 없는 무기형을 도입하겠다고 밝혔어요. 법이 바뀐 것은 아니고 형법 개정을 추진하는 단계예요.</description>
+    <category>사회</category>
+    <pubDate>Wed, 23 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
   <item>
     <title>아이맞이지원금 첫째 1000만원, 아동기본수당 월 20만원은 1월생부터</title>
     <link>https://yomojomo.kr/article/child-allowance-reform-20261223/</link>
@@ -222,30 +246,6 @@
     <description>2027년 1월 1일부터 한 해 외래진료가 300회를 넘으면 301회째부터 진료비의 90%를 직접 내요. 누가 해당하고 누가 빠지는지, 평균적인 사람에게는 무엇이 달라지는지 풀어요.</description>
     <category>정책</category>
     <pubDate>Mon, 14 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>푸른씨앗 퇴직연금, 2027년 1월 100인 미만 사업장까지 가입 확대</title>
-    <link>https://yomojomo.kr/article/pureunssiat-100-20261214/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/pureunssiat-100-20261214/</guid>
-    <description>직원 60명짜리 회사에서 퇴직연금을 어디에 들지 고민하던 사장님과 직원에게 새 선택지가 열려요. 2027년 1월부터 공적 기금형 퇴직연금 '푸른씨앗'에 상시근로자 100인 미만 사업장이 들어갈 수 있어요.</description>
-    <category>정책</category>
-    <pubDate>Sun, 13 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>한국형 녹색채권 가이드라인 개정, 2027년 1월 1일 발행분부터 적용</title>
-    <link>https://yomojomo.kr/article/green-bond-guideline-2027-20261214/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/green-bond-guideline-2027-20261214/</guid>
-    <description>'친환경 채권'이라는 이름만 붙으면 정말 환경에 쓰이는지 어떻게 알까요? 기후에너지환경부가 12월 3일 한국형 녹색채권 가이드라인 개정을 발표했고, 2027년 1월 1일 이후 발행하는 채권부터 새 절차와 서식을 따라요.</description>
-    <category>환경</category>
-    <pubDate>Sun, 13 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>AI허브 학습데이터 연계 의무, AI기본법 개정으로 2027년 4월 시행</title>
-    <link>https://yomojomo.kr/article/ai-hub-training-data-duty-20261214/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/ai-hub-training-data-duty-20261214/</guid>
-    <description>정부 돈으로 만든 AI 학습용 데이터가 AI허브에 올라오는 것이 법으로 의무가 돼요. 10월 13일 국무회의를 통과한 인공지능 기본법 개정안은 공포 후 6개월 뒤인 2027년 4월 시행이라고 보도됐어요.</description>
-    <category>기술</category>
-    <pubDate>Sun, 13 Dec 2026 22:00:00 GMT</pubDate>
   </item>
 </channel>
 </rss>
