@@ -18,6 +18,9 @@
 
 ## 최근 해설
 
+- [공공기관 AI 활용 서비스 1,118건, 첫 전수조사로 드러난 현황](https://yomojomo.kr/article/public-ai-services-census-1118-20261225/): 기술 · 2026-12-25
+- [석탄발전 폐지 로드맵, 2040년까지 60기 모두 문 닫는다](https://yomojomo.kr/article/coal-phaseout-60-2040-20261225/): 환경 · 2026-12-25
+- [전기·수소차 통행료 감면 20%로, 2027년 1월부터 달라지는 요금](https://yomojomo.kr/article/ev-toll-discount-20-2027-20261225/): 생활 · 2026-12-25
 - [AI기본법 개정 합의안, 병원·은행·채용기업이 AI 쓰면 알려야](https://yomojomo.kr/article/ai-basic-act-reform-operator-notice-20261224/): 기술 · 2026-12-24
 - [댐 안전성 강화 예산 737억원, 2027년 댐 24곳 보강 81% 증액](https://yomojomo.kr/article/dam-safety-budget-2027-20261224/): 환경 · 2026-12-24
 - [형사미성년자 13세 하향, 가석방 없는 무기형과 함께 추진](https://yomojomo.kr/article/juvenile-criminal-age-13-20261224/): 사회 · 2026-12-24
@@ -45,9 +48,6 @@
 - [국민연금 보험료율 10%, 2027년 1월부터 월급에서 얼마 더 빠지나](https://yomojomo.kr/article/national-pension-rate-10pct-2027-20261216/): 정책 · 2026-12-16
 - [모두의 AI 정식 출시, 전화·문자·카카오톡으로 쓰는 법](https://yomojomo.kr/article/everyone-ai-launch-day-20261216/): 기술 · 2026-12-16
 - [한국형 에너지 효율혁신 파트너십 KEEP, 신규 51개 사업장 참여](https://yomojomo.kr/article/keep-energy-efficiency-partnership-20261216/): 환경 · 2026-12-16
-- [제5차 국가환경종합계획 수정계획, 2040년 온실가스 69~80% 감축](https://yomojomo.kr/article/national-env-plan-2040-revision-20261215/): 환경 · 2026-12-15
-- [휴대폰 부정개통 방지 대책, 안면인증 근거와 가입제한서비스 기본 제공](https://yomojomo.kr/article/phone-fraud-opening-prevention-20261215/): 기술 · 2026-12-15
-- [외래진료 300회 초과 본인부담 90%, 2027년 1월부터 달라지는 것](https://yomojomo.kr/article/outpatient-300-visits-90pct-20261215/): 정책 · 2026-12-15
 
 ## 곁들임
 
