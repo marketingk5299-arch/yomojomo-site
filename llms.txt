@@ -18,6 +18,9 @@
 
 ## 최근 해설
 
+- [장기요양보험료율 0.9994%, 2027년 1월분부터 얼마 더 내나](https://yomojomo.kr/article/long-term-care-premium-rate-2027-20261227/): 정책 · 2026-12-27
+- [모두의 AI 2027년 예산 2500억원, 무료 AI의 돈은 어디서](https://yomojomo.kr/article/everyone-ai-budget-2500-20261227/): 기술 · 2026-12-27
+- [사용후 배터리법 2027년 5월 시행, 전기차 배터리는 어디로](https://yomojomo.kr/article/used-battery-act-2027-may-20261227/): 환경 · 2026-12-27
 - [공공기관 AI 활용 서비스 1,118건, 첫 전수조사로 드러난 현황](https://yomojomo.kr/article/public-ai-services-census-1118-20261225/): 기술 · 2026-12-25
 - [석탄발전 폐지 로드맵, 2040년까지 60기 모두 문 닫는다](https://yomojomo.kr/article/coal-phaseout-60-2040-20261225/): 환경 · 2026-12-25
 - [전기·수소차 통행료 감면 20%로, 2027년 1월부터 달라지는 요금](https://yomojomo.kr/article/ev-toll-discount-20-2027-20261225/): 생활 · 2026-12-25
@@ -45,9 +48,6 @@
 - [비거주 1주택자 전세대출 제한, 2027년 1월 1일부터 달라지는 것](https://yomojomo.kr/article/jeonse-loan-non-resident-one-home-20261217/): 정책 · 2026-12-17
 - [종이팩 분리배출 의무화, 2027년 1월 1일부터 아파트에서 달라지는 것](https://yomojomo.kr/article/carton-separate-disposal-apartment-20261217/): 환경 · 2026-12-17
 - [자율주행 실증차 3000대 확대, 광주 택시 노사가 협약에 참여했어요](https://yomojomo.kr/article/autonomous-vehicle-3000-gwangju-taxi-20261217/): 기술 · 2026-12-17
-- [국민연금 보험료율 10%, 2027년 1월부터 월급에서 얼마 더 빠지나](https://yomojomo.kr/article/national-pension-rate-10pct-2027-20261216/): 정책 · 2026-12-16
-- [모두의 AI 정식 출시, 전화·문자·카카오톡으로 쓰는 법](https://yomojomo.kr/article/everyone-ai-launch-day-20261216/): 기술 · 2026-12-16
-- [한국형 에너지 효율혁신 파트너십 KEEP, 신규 51개 사업장 참여](https://yomojomo.kr/article/keep-energy-efficiency-partnership-20261216/): 환경 · 2026-12-16
 
 ## 곁들임
 
