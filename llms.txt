@@ -18,6 +18,9 @@
 
 ## 최근 해설
 
+- [가습기살균제 배상 기준 공개, 사망 위자료 4억원·신청기한 연장](https://yomojomo.kr/article/humidifier-compensation-standard-20261228/): 사회 · 2026-12-28
+- [배출권 시장안정화 제도 2027년 1월 경매부터, 4만5000원이면 푼다](https://yomojomo.kr/article/ets-market-stability-reserve-20261228/): 환경 · 2026-12-28
+- [특허 심사 대기기간 14.7개월, 300만호 달성 뒤 무엇이 달라지나](https://yomojomo.kr/article/patent-3m-ip-plan-wait-20261228/): 기술 · 2026-12-28
 - [장기요양보험료율 0.9994%, 2027년 1월분부터 얼마 더 내나](https://yomojomo.kr/article/long-term-care-premium-rate-2027-20261227/): 정책 · 2026-12-27
 - [모두의 AI 2027년 예산 2500억원, 무료 AI의 돈은 어디서](https://yomojomo.kr/article/everyone-ai-budget-2500-20261227/): 기술 · 2026-12-27
 - [사용후 배터리법 2027년 5월 시행, 전기차 배터리는 어디로](https://yomojomo.kr/article/used-battery-act-2027-may-20261227/): 환경 · 2026-12-27
@@ -45,9 +48,6 @@
 - [배출권거래제 유상할당, 2027년 발전 부문은 20%로 올라요](https://yomojomo.kr/article/ets-paid-allocation-2027-power-20-20261218/): 환경 · 2026-12-18
 - [전기차 배터리 리스 실증, 2027년 1월부터 국산 2000대로](https://yomojomo.kr/article/ev-battery-lease-pilot-2000-20261218/): 기술 · 2026-12-18
 - [생애 첫 연금보험료 지원, 2009년생 1개월분을 국가가 내줘요](https://yomojomo.kr/article/first-pension-premium-support-20261218/): 사회 · 2026-12-18
-- [비거주 1주택자 전세대출 제한, 2027년 1월 1일부터 달라지는 것](https://yomojomo.kr/article/jeonse-loan-non-resident-one-home-20261217/): 정책 · 2026-12-17
-- [종이팩 분리배출 의무화, 2027년 1월 1일부터 아파트에서 달라지는 것](https://yomojomo.kr/article/carton-separate-disposal-apartment-20261217/): 환경 · 2026-12-17
-- [자율주행 실증차 3000대 확대, 광주 택시 노사가 협약에 참여했어요](https://yomojomo.kr/article/autonomous-vehicle-3000-gwangju-taxi-20261217/): 기술 · 2026-12-17
 
 ## 곁들임
 

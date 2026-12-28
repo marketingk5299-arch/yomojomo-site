@@ -6,7 +6,31 @@
   <atom:link href="https://yomojomo.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>오늘 뉴스, 요모조모 따져봅니다</description>
   <language>ko</language>
-  <lastBuildDate>Sun, 27 Dec 2026 23:29:06 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 09:30:20 GMT</lastBuildDate>
+  <item>
+    <title>가습기살균제 배상 기준 공개, 사망 위자료 4억원·신청기한 연장</title>
+    <link>https://yomojomo.kr/article/humidifier-compensation-standard-20261228/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/humidifier-compensation-standard-20261228/</guid>
+    <description>배상을 신청하고도 내가 얼마를 받는지 몰라 기다리던 분들에게 금액표가 나왔어요. 사망자 본인 위자료는 4억원이고, 신청 마감은 세부 기준 고시일로부터 6개월로 늘었어요.</description>
+    <category>사회</category>
+    <pubDate>Sun, 27 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>배출권 시장안정화 제도 2027년 1월 경매부터, 4만5000원이면 푼다</title>
+    <link>https://yomojomo.kr/article/ets-market-stability-reserve-20261228/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/ets-market-stability-reserve-20261228/</guid>
+    <description>배출권 값이 널뛰면 기업은 감축 투자를 계획하기 어려워요. 정부가 가격 기준을 미리 정해 두고 물량을 자동으로 풀고 줄이는 제도를 2027년 1월 경매부터 적용해요.</description>
+    <category>환경</category>
+    <pubDate>Sun, 27 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>특허 심사 대기기간 14.7개월, 300만호 달성 뒤 무엇이 달라지나</title>
+    <link>https://yomojomo.kr/article/patent-3m-ip-plan-wait-20261228/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/patent-3m-ip-plan-wait-20261228/</guid>
+    <description>특허를 내고 결과를 기다리는 시간이 얼마나 되는지는 출원하는 사람에게 가장 큰 변수예요. 12월 24일 특허 등록이 300만호를 넘었고, 같은 날 확정된 기본계획이 심사 기간 단축과 AI 발명 기준을 약속했어요.</description>
+    <category>기술</category>
+    <pubDate>Sun, 27 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
   <item>
     <title>장기요양보험료율 0.9994%, 2027년 1월분부터 얼마 더 내나</title>
     <link>https://yomojomo.kr/article/long-term-care-premium-rate-2027-20261227/</link>
@@ -222,30 +246,6 @@
     <description>만 18세가 되는 2009년생부터 국민연금 첫 보험료 1개월분을 국가가 대신 내줘요. 2027년 1월 1일 시행이고, 사전신청은 지난 10월 1일부터 받고 있어요.</description>
     <category>사회</category>
     <pubDate>Thu, 17 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>비거주 1주택자 전세대출 제한, 2027년 1월 1일부터 달라지는 것</title>
-    <link>https://yomojomo.kr/article/jeonse-loan-non-resident-one-home-20261217/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/jeonse-loan-non-resident-one-home-20261217/</guid>
-    <description>2027년 1월 1일부터 1주택자의 전세대출 보증비율이 10%p 낮아지고, 자기 집을 세놓고 다른 집에 전세로 사는 사람은 신규 대출과 만기 연장이 원칙적으로 막혀요. 금융위원회가 8월에 낸 두 건의 보도자료를 바탕으로 누가 해당하는지 풀어요.</description>
-    <category>정책</category>
-    <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>종이팩 분리배출 의무화, 2027년 1월 1일부터 아파트에서 달라지는 것</title>
-    <link>https://yomojomo.kr/article/carton-separate-disposal-apartment-20261217/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/carton-separate-disposal-apartment-20261217/</guid>
-    <description>우유팩을 신문지와 함께 폐지함에 넣던 습관이 2027년 1월 1일부터 바뀌어요. 기후에너지환경부가 정리한 배출 방법과 종이팩 재활용 숫자를 풀어요.</description>
-    <category>환경</category>
-    <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>자율주행 실증차 3000대 확대, 광주 택시 노사가 협약에 참여했어요</title>
-    <link>https://yomojomo.kr/article/autonomous-vehicle-3000-gwangju-taxi-20261217/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/autonomous-vehicle-3000-gwangju-taxi-20261217/</guid>
-    <description>12월 17일 광주에서 국토교통부와 택시 노사 등 14곳이 자율주행 상생협약을 맺었어요. 지금 200대인 실증차가 2027년 3000대로 늘고 2028년부터 로보택시로 바뀌는 계획의 내용을 풀어요.</description>
-    <category>기술</category>
-    <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
   </item>
 </channel>
 </rss>
