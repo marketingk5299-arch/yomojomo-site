@@ -6,7 +6,31 @@
   <atom:link href="https://yomojomo.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>오늘 뉴스, 요모조모 따져봅니다</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 28 Dec 2026 23:28:35 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 09:29:53 GMT</lastBuildDate>
+  <item>
+    <title>구직촉진수당 65만원으로 인상, 2027년 1월부터 달라지는 것</title>
+    <link>https://yomojomo.kr/article/job-seeking-allowance-65-20261229/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/job-seeking-allowance-65-20261229/</guid>
+    <description>취업을 준비하며 국민취업지원제도 수당을 받는 사람은 내년 1월부터 매달 5만원을 더 받아요. 12월 17일 고용정책심의회가 월 60만원을 65만원으로 올리는 안을 의결했어요.</description>
+    <category>정책</category>
+    <pubDate>Mon, 28 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>알뜰폰 전파사용료 감면 90%로 확대, 2027년부터 내 요금은</title>
+    <link>https://yomojomo.kr/article/mvno-radio-fee-90-20261229/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/mvno-radio-fee-90-20261229/</guid>
+    <description>알뜰폰 요금이 더 싸질지는 사업자가 내는 비용에서 갈려요. 12월 29일 국무회의가 전파사용료 감면율을 50%에서 90%로 올리는 시행령 개정안을 의결했어요.</description>
+    <category>기술</category>
+    <pubDate>Mon, 28 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>종이팩 분리배출 2027년 1월 1일, 헹궈 말리는 과정이 빠졌어요</title>
+    <link>https://yomojomo.kr/article/carton-rinse-dry-dropped-20261229/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/carton-rinse-dry-dropped-20261229/</guid>
+    <description>우유팩을 헹궈 말려서 내놓는 일이 번거로웠다면 달라진 소식이 있어요. 12월 27일 기후에너지환경부가 1월 1일 전면 시행을 앞두고 종이팩 배출 요령을 간소화한다고 밝혔어요.</description>
+    <category>환경</category>
+    <pubDate>Mon, 28 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
   <item>
     <title>가습기살균제 배상 기준 공개, 사망 위자료 4억원·신청기한 연장</title>
     <link>https://yomojomo.kr/article/humidifier-compensation-standard-20261228/</link>
@@ -222,30 +246,6 @@
     <description>온라인 본인확인에 쓰는 연계정보(CI)와 주민등록번호를 따로 보관하는 시행일이 2027년 5월 1일에서 1월 1일로 4개월 당겨졌어요. 둘이 함께 새어나가는 일을 막으려는 조치예요.</description>
     <category>기술</category>
     <pubDate>Fri, 18 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>배출권거래제 유상할당, 2027년 발전 부문은 20%로 올라요</title>
-    <link>https://yomojomo.kr/article/ets-paid-allocation-2027-power-20-20261218/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/ets-paid-allocation-2027-power-20-20261218/</guid>
-    <description>기업이 탄소를 내보내려면 정부에서 배출권을 받아야 하고, 그중 돈을 내고 사는 몫이 해마다 커져요. 제4차 계획기간 첫 해 15%였던 발전 부문 유상할당 비율이 2027년에 20%로 올라요.</description>
-    <category>환경</category>
-    <pubDate>Thu, 17 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>전기차 배터리 리스 실증, 2027년 1월부터 국산 2000대로</title>
-    <link>https://yomojomo.kr/article/ev-battery-lease-pilot-2000-20261218/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/ev-battery-lease-pilot-2000-20261218/</guid>
-    <description>전기차를 살 때 배터리를 뺀 차값만 먼저 내는 방식이 2027년 1월부터 국산차 2000대로 시험돼요. 12월 2일 비상경제장관회의에서 나온 방안이고, 월 구독료와 세부 조건은 아직 정해지지 않았어요.</description>
-    <category>기술</category>
-    <pubDate>Thu, 17 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>생애 첫 연금보험료 지원, 2009년생 1개월분을 국가가 내줘요</title>
-    <link>https://yomojomo.kr/article/first-pension-premium-support-20261218/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/first-pension-premium-support-20261218/</guid>
-    <description>만 18세가 되는 2009년생부터 국민연금 첫 보험료 1개월분을 국가가 대신 내줘요. 2027년 1월 1일 시행이고, 사전신청은 지난 10월 1일부터 받고 있어요.</description>
-    <category>사회</category>
-    <pubDate>Thu, 17 Dec 2026 22:00:00 GMT</pubDate>
   </item>
 </channel>
 </rss>

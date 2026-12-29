@@ -18,6 +18,9 @@
 
 ## 최근 해설
 
+- [구직촉진수당 65만원으로 인상, 2027년 1월부터 달라지는 것](https://yomojomo.kr/article/job-seeking-allowance-65-20261229/): 정책 · 2026-12-29
+- [알뜰폰 전파사용료 감면 90%로 확대, 2027년부터 내 요금은](https://yomojomo.kr/article/mvno-radio-fee-90-20261229/): 기술 · 2026-12-29
+- [종이팩 분리배출 2027년 1월 1일, 헹궈 말리는 과정이 빠졌어요](https://yomojomo.kr/article/carton-rinse-dry-dropped-20261229/): 환경 · 2026-12-29
 - [가습기살균제 배상 기준 공개, 사망 위자료 4억원·신청기한 연장](https://yomojomo.kr/article/humidifier-compensation-standard-20261228/): 사회 · 2026-12-28
 - [배출권 시장안정화 제도 2027년 1월 경매부터, 4만5000원이면 푼다](https://yomojomo.kr/article/ets-market-stability-reserve-20261228/): 환경 · 2026-12-28
 - [특허 심사 대기기간 14.7개월, 300만호 달성 뒤 무엇이 달라지나](https://yomojomo.kr/article/patent-3m-ip-plan-wait-20261228/): 기술 · 2026-12-28
@@ -45,9 +48,6 @@
 - [혼인지원금 100만원, 2027년 1월 1일 이후 혼인신고한 부부부터](https://yomojomo.kr/article/marriage-support-100-20261219/): 사회 · 2026-12-19
 - [상용차 온실가스 감축 의무, 2027년 15톤 이상 화물차부터](https://yomojomo.kr/article/commercial-vehicle-ghg-2027-20261219/): 환경 · 2026-12-19
 - [연계정보 CI 분리보관, 주민번호와 따로 2027년 1월 1일부터](https://yomojomo.kr/article/ci-resident-number-separate-20261219/): 기술 · 2026-12-19
-- [배출권거래제 유상할당, 2027년 발전 부문은 20%로 올라요](https://yomojomo.kr/article/ets-paid-allocation-2027-power-20-20261218/): 환경 · 2026-12-18
-- [전기차 배터리 리스 실증, 2027년 1월부터 국산 2000대로](https://yomojomo.kr/article/ev-battery-lease-pilot-2000-20261218/): 기술 · 2026-12-18
-- [생애 첫 연금보험료 지원, 2009년생 1개월분을 국가가 내줘요](https://yomojomo.kr/article/first-pension-premium-support-20261218/): 사회 · 2026-12-18
 
 ## 곁들임
 
