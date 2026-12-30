@@ -6,7 +6,31 @@
   <atom:link href="https://yomojomo.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>오늘 뉴스, 요모조모 따져봅니다</description>
   <language>ko</language>
-  <lastBuildDate>Tue, 29 Dec 2026 23:29:09 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 09:28:53 GMT</lastBuildDate>
+  <item>
+    <title>건강보험 시행령 개정 1월 1일, 지역 가산 본인부담 면제와 분할납부 12회</title>
+    <link>https://yomojomo.kr/article/health-insurance-public-policy-benefit-20261230/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/health-insurance-public-policy-benefit-20261230/</guid>
+    <description>병원비와 보험료가 내년부터 어떻게 달라지는지 묻는 사람이 많아요. 보건복지부가 입법예고한 국민건강보험법 시행령 개정안은 지역 가산 진료비의 본인부담을 면제하고, 보험료 분할납부 횟수를 10회에서 12회로 늘려요.</description>
+    <category>생활</category>
+    <pubDate>Tue, 29 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>에이전틱 AI 개인정보 안내서, AI가 대신 예약해도 책임은 사업자에게</title>
+    <link>https://yomojomo.kr/article/agentic-ai-privacy-guide-20261230/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/agentic-ai-privacy-guide-20261230/</guid>
+    <description>AI 비서에게 숙소 예약이나 쇼핑을 맡기면 내 정보는 어디까지 쓰일까요? 개인정보보호위원회가 12월 28일 안내서를 내고, AI가 스스로 움직여도 책임은 개인정보를 처리하는 사업자에게 있다고 밝혔어요.</description>
+    <category>기술</category>
+    <pubDate>Tue, 29 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>고효율에너지기자재 인증 25개에서 28개로, 가정용 히트펌프 1월 1일부터</title>
+    <link>https://yomojomo.kr/article/high-efficiency-certification-heatpump-20261230/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/high-efficiency-certification-heatpump-20261230/</guid>
+    <description>집에 히트펌프(전기로 열을 옮겨 난방과 온수를 만드는 기기)를 들이려 해도 어떤 제품이 믿을 만한지 가리기가 어려워요. 기후에너지환경부가 규정을 고쳐 2027년 1월 1일부터 20kW 이하 가정용 제품도 고효율 인증 대상에 넣어요.</description>
+    <category>환경</category>
+    <pubDate>Tue, 29 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
   <item>
     <title>구직촉진수당 65만원으로 인상, 2027년 1월부터 달라지는 것</title>
     <link>https://yomojomo.kr/article/job-seeking-allowance-65-20261229/</link>
@@ -222,30 +246,6 @@
     <description>폐배터리에서 뽑은 리튬과 니켈이 진짜 재생원료인지 공식으로 확인해주는 인증제가 2027년 5월 시작돼요. 올해 6월 시작한 시범사업은 연말까지고, 세부 운영지침은 내년 초 확정 고시돼요.</description>
     <category>환경</category>
     <pubDate>Sat, 19 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>혼인지원금 100만원, 2027년 1월 1일 이후 혼인신고한 부부부터</title>
-    <link>https://yomojomo.kr/article/marriage-support-100-20261219/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/marriage-support-100-20261219/</guid>
-    <description>2027년 1월 1일 이후 혼인신고를 하는 부부에게 소득과 상관없이 100만원을 현금으로 줘요. 지급은 2027년 하반기에 시작한다고 성평등가족부가 밝혔어요.</description>
-    <category>사회</category>
-    <pubDate>Fri, 18 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>상용차 온실가스 감축 의무, 2027년 15톤 이상 화물차부터</title>
-    <link>https://yomojomo.kr/article/commercial-vehicle-ghg-2027-20261219/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/commercial-vehicle-ghg-2027-20261219/</guid>
-    <description>그동안 자발적 감축에 맡겨졌던 중·대형 상용차가 2027년부터 온실가스 의무 감축 대상이 돼요. 기준을 못 맞추면 1g당 50만원의 과징금이 붙는 개정안이에요.</description>
-    <category>환경</category>
-    <pubDate>Fri, 18 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>연계정보 CI 분리보관, 주민번호와 따로 2027년 1월 1일부터</title>
-    <link>https://yomojomo.kr/article/ci-resident-number-separate-20261219/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/ci-resident-number-separate-20261219/</guid>
-    <description>온라인 본인확인에 쓰는 연계정보(CI)와 주민등록번호를 따로 보관하는 시행일이 2027년 5월 1일에서 1월 1일로 4개월 당겨졌어요. 둘이 함께 새어나가는 일을 막으려는 조치예요.</description>
-    <category>기술</category>
-    <pubDate>Fri, 18 Dec 2026 22:00:00 GMT</pubDate>
   </item>
 </channel>
 </rss>
