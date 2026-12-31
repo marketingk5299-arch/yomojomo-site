@@ -6,7 +6,31 @@
   <atom:link href="https://yomojomo.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>오늘 뉴스, 요모조모 따져봅니다</description>
   <language>ko</language>
-  <lastBuildDate>Wed, 30 Dec 2026 23:28:30 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 09:34:00 GMT</lastBuildDate>
+  <item>
+    <title>새출발기금 신청 2027년 말까지 연장, 영업 6개월 요건이 새로 붙어요</title>
+    <link>https://yomojomo.kr/article/newstart-fund-extend-2027-20261231/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/newstart-fund-extend-2027-20261231/</guid>
+    <description>2026년 말에 끝날 예정이던 새출발기금 신청이 2027년 12월 31일까지 열려 있어요. 대신 2027년 1월 1일부터는 영업 6개월 이상이라는 조건이 새로 붙어요.</description>
+    <category>정책</category>
+    <pubDate>Wed, 30 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>기상청 한파 영향예보 이틀 전으로, 대설 안전안내문자 227개 시군구로</title>
+    <link>https://yomojomo.kr/article/kma-winter-safety-info-20261231/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/kma-winter-safety-info-20261231/</guid>
+    <description>한파나 폭설 정보가 얼마나 일찍, 얼마나 넓게 오는지는 출근길과 집 안 준비를 바꿔요. 기상청이 11월 26일부터 한파 영향예보를 이틀 전에 내고, 대설 안전안내문자를 227개 시·군·구로 넓혔어요.</description>
+    <category>환경</category>
+    <pubDate>Wed, 30 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>ISMS-P 인증 의무화 2027년 7월 1일, 어떤 서비스가 대상인가</title>
+    <link>https://yomojomo.kr/article/isms-p-mandatory-2027-july-20261231/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/isms-p-mandatory-2027-july-20261231/</guid>
+    <description>내 개인정보를 맡긴 서비스가 보안 인증을 받았는지 궁금한 사람이 많아요. 개정 개인정보 보호법에 따라 2027년 7월 1일부터 대형 서비스는 ISMS-P 인증을 의무로 받아야 해요.</description>
+    <category>기술</category>
+    <pubDate>Wed, 30 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
   <item>
     <title>건강보험 시행령 개정 1월 1일, 지역 가산 본인부담 면제와 분할납부 12회</title>
     <link>https://yomojomo.kr/article/health-insurance-public-policy-benefit-20261230/</link>
@@ -222,30 +246,6 @@
     <description>인터넷에서 시약이나 실험 키트를 파는 게시물에는 유해화학물질이라는 안내가 있어야 해요. 화학물질안전원과 온라인쇼핑협회, 환경정의가 12월 22일 3년짜리 협약을 맺을 예정이에요.</description>
     <category>환경</category>
     <pubDate>Sun, 20 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>전자상거래 국내대리인 지정, 2027년 1월 21일부터 해외 쇼핑몰이 달라져요</title>
-    <link>https://yomojomo.kr/article/ecommerce-domestic-agent-20261220/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/ecommerce-domestic-agent-20261220/</guid>
-    <description>2027년 1월 21일부터 매출이나 이용자가 큰 해외 쇼핑몰은 한국에서 연락을 받을 국내대리인을 두고 그 연락처를 첫 화면에 한국어로 공개해야 해요. 해외직구에서 문제가 생겼을 때 누구에게 말을 걸지가 법으로 정해지는 셈이에요.</description>
-    <category>기술</category>
-    <pubDate>Sat, 19 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>2027년 기준 중위소득 4인 692만원, 생계급여 221만원까지 올라요</title>
-    <link>https://yomojomo.kr/article/median-income-2027-living-benefit-20261220/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/median-income-2027-living-benefit-20261220/</guid>
-    <description>새해부터 기초생활보장 급여의 자격선이 되는 기준 중위소득이 4인 가구 692만9885원으로 6.7% 올라요. 생계급여로 받을 수 있는 최대 금액도 4인 가구 기준 월 221만7563원이 돼요.</description>
-    <category>사회</category>
-    <pubDate>Sat, 19 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>배터리 재생원료 인증제, 2027년 5월 도입 전 시범사업이 연말에 끝나요</title>
-    <link>https://yomojomo.kr/article/battery-recycled-material-cert-20261220/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/battery-recycled-material-cert-20261220/</guid>
-    <description>폐배터리에서 뽑은 리튬과 니켈이 진짜 재생원료인지 공식으로 확인해주는 인증제가 2027년 5월 시작돼요. 올해 6월 시작한 시범사업은 연말까지고, 세부 운영지침은 내년 초 확정 고시돼요.</description>
-    <category>환경</category>
-    <pubDate>Sat, 19 Dec 2026 22:00:00 GMT</pubDate>
   </item>
 </channel>
 </rss>

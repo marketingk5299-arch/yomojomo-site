@@ -18,6 +18,9 @@
 
 ## 최근 해설
 
+- [새출발기금 신청 2027년 말까지 연장, 영업 6개월 요건이 새로 붙어요](https://yomojomo.kr/article/newstart-fund-extend-2027-20261231/): 정책 · 2026-12-31
+- [기상청 한파 영향예보 이틀 전으로, 대설 안전안내문자 227개 시군구로](https://yomojomo.kr/article/kma-winter-safety-info-20261231/): 환경 · 2026-12-31
+- [ISMS-P 인증 의무화 2027년 7월 1일, 어떤 서비스가 대상인가](https://yomojomo.kr/article/isms-p-mandatory-2027-july-20261231/): 기술 · 2026-12-31
 - [건강보험 시행령 개정 1월 1일, 지역 가산 본인부담 면제와 분할납부 12회](https://yomojomo.kr/article/health-insurance-public-policy-benefit-20261230/): 생활 · 2026-12-30
 - [에이전틱 AI 개인정보 안내서, AI가 대신 예약해도 책임은 사업자에게](https://yomojomo.kr/article/agentic-ai-privacy-guide-20261230/): 기술 · 2026-12-30
 - [고효율에너지기자재 인증 25개에서 28개로, 가정용 히트펌프 1월 1일부터](https://yomojomo.kr/article/high-efficiency-certification-heatpump-20261230/): 환경 · 2026-12-30
@@ -45,9 +48,6 @@
 - [아동수당 10세 미만 확대, 2027년엔 만 9세 아이도 월 10만원부터](https://yomojomo.kr/article/child-allowance-under-10-2027-20261221/): 정책 · 2026-12-21
 - [학교폭력 사안처리 개선안, 맞신고 병합 심의와 대입 반영이 달라져요](https://yomojomo.kr/article/school-violence-handling-reform-20261221/): 사회 · 2026-12-21
 - [유해화학물질 온라인 판매 고지의무, 위반 465건 시정 뒤 3년 감시](https://yomojomo.kr/article/chemical-online-notice-duty-20261221/): 환경 · 2026-12-21
-- [전자상거래 국내대리인 지정, 2027년 1월 21일부터 해외 쇼핑몰이 달라져요](https://yomojomo.kr/article/ecommerce-domestic-agent-20261220/): 기술 · 2026-12-20
-- [2027년 기준 중위소득 4인 692만원, 생계급여 221만원까지 올라요](https://yomojomo.kr/article/median-income-2027-living-benefit-20261220/): 사회 · 2026-12-20
-- [배터리 재생원료 인증제, 2027년 5월 도입 전 시범사업이 연말에 끝나요](https://yomojomo.kr/article/battery-recycled-material-cert-20261220/): 환경 · 2026-12-20
 
 ## 곁들임
 
