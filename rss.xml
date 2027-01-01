@@ -6,7 +6,31 @@
   <atom:link href="https://yomojomo.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>오늘 뉴스, 요모조모 따져봅니다</description>
   <language>ko</language>
-  <lastBuildDate>Thu, 31 Dec 2026 23:26:24 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 09:30:49 GMT</lastBuildDate>
+  <item>
+    <title>프리랜서 원천징수 3.3%에서 2.2%로, 1월 지급분부터 덜 떼요</title>
+    <link>https://yomojomo.kr/article/freelancer-withholding-2-2pct-20270101/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/freelancer-withholding-2-2pct-20270101/</guid>
+    <description>프리랜서로 용역비를 받는 사람은 1월 입금액부터 숫자가 달라져요. 돈을 줄 때 미리 떼는 세금이 지방소득세를 포함해 3.3%에서 2.2%로 내려가요.</description>
+    <category>정책</category>
+    <pubDate>Thu, 31 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>고영향 AI 운용자 신설 방안, 병원·은행도 AI 사용을 알려야 한다</title>
+    <link>https://yomojomo.kr/article/high-impact-ai-operator-proposal-20270101/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/high-impact-ai-operator-proposal-20270101/</guid>
+    <description>병원이나 은행, 채용 담당자가 AI로 나를 판단해도 지금은 그 사실을 알릴 의무가 없어요. 12월 18일 공개된 AI기본법 제도개선 방안은 이런 기관을 '운용자'로 두자는 안이에요.</description>
+    <category>기술</category>
+    <pubDate>Thu, 31 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>페트병 재생원료 의무율 15%로, 음료 업체 11곳이 받는 숙제</title>
+    <link>https://yomojomo.kr/article/pet-recycled-content-15pct-20270101/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/pet-recycled-content-15pct-20270101/</guid>
+    <description>생수나 음료 페트병에 재생 원료를 얼마나 넣어야 하는지 정한 기준이 올라가요. 기후에너지환경부가 행정예고한 안대로 확정되면 2027년 1월 1일부터 의무율이 10%에서 15%예요.</description>
+    <category>환경</category>
+    <pubDate>Thu, 31 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
   <item>
     <title>새출발기금 신청 2027년 말까지 연장, 영업 6개월 요건이 새로 붙어요</title>
     <link>https://yomojomo.kr/article/newstart-fund-extend-2027-20261231/</link>
@@ -222,30 +246,6 @@
     <description>2027학년도 1학기 국가장학금 1차 신청이 2027년 1월 7일 오후 6시에 끝나요. 학자금 지원구간이 10구간에서 가~마 5구간으로 바뀌어서, 내 구간이 어디인지부터 다시 따져야 해요.</description>
     <category>정책</category>
     <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>아동수당 10세 미만 확대, 2027년엔 만 9세 아이도 월 10만원부터</title>
-    <link>https://yomojomo.kr/article/child-allowance-under-10-2027-20261221/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/child-allowance-under-10-2027-20261221/</guid>
-    <description>아동수당 지급 연령이 해마다 1세씩 올라 2027년에는 10세 미만이 대상이에요. 보건복지부 보도자료의 월 지급액은 수도권 10만원에서 인구감소지역 12만원까지 지역에 따라 갈려요.</description>
-    <category>정책</category>
-    <pubDate>Sun, 20 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>학교폭력 사안처리 개선안, 맞신고 병합 심의와 대입 반영이 달라져요</title>
-    <link>https://yomojomo.kr/article/school-violence-handling-reform-20261221/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/school-violence-handling-reform-20261221/</guid>
-    <description>교육부가 12월 21일 학교폭력 사안처리 제도 개선 방안을 냈어요. 경미한 갈등은 화해로 풀고, 맞신고와 재발과 졸업 뒤 불이익 회피는 더 엄하게 다루는 쪽이에요.</description>
-    <category>사회</category>
-    <pubDate>Sun, 20 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>유해화학물질 온라인 판매 고지의무, 위반 465건 시정 뒤 3년 감시</title>
-    <link>https://yomojomo.kr/article/chemical-online-notice-duty-20261221/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/chemical-online-notice-duty-20261221/</guid>
-    <description>인터넷에서 시약이나 실험 키트를 파는 게시물에는 유해화학물질이라는 안내가 있어야 해요. 화학물질안전원과 온라인쇼핑협회, 환경정의가 12월 22일 3년짜리 협약을 맺을 예정이에요.</description>
-    <category>환경</category>
-    <pubDate>Sun, 20 Dec 2026 22:00:00 GMT</pubDate>
   </item>
 </channel>
 </rss>
