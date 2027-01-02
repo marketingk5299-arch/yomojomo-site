@@ -18,6 +18,9 @@
 
 ## 최근 해설
 
+- [휘발유 최고가격제 1월 1일 해제, 주유소 기름값은 언제 얼마나 내리나](https://yomojomo.kr/article/gasoline-price-cap-lifted-20270102/): 생활 · 2027-01-02
+- [디지털포용법 키오스크 의무, 소기업·소상공인은 2027년 1월 22일부터](https://yomojomo.kr/article/digital-inclusion-kiosk-small-biz-20270102/): 기술 · 2027-01-02
+- [산업기능요원 2027년 배정 3200명, 산업지원인력 총 6300명](https://yomojomo.kr/article/industrial-support-personnel-6300-20270102/): 사회 · 2027-01-02
 - [프리랜서 원천징수 3.3%에서 2.2%로, 1월 지급분부터 덜 떼요](https://yomojomo.kr/article/freelancer-withholding-2-2pct-20270101/): 정책 · 2027-01-01
 - [고영향 AI 운용자 신설 방안, 병원·은행도 AI 사용을 알려야 한다](https://yomojomo.kr/article/high-impact-ai-operator-proposal-20270101/): 기술 · 2027-01-01
 - [페트병 재생원료 의무율 15%로, 음료 업체 11곳이 받는 숙제](https://yomojomo.kr/article/pet-recycled-content-15pct-20270101/): 환경 · 2027-01-01
@@ -45,9 +48,6 @@
 - [아이맞이지원금 첫째 1000만원, 아동기본수당 월 20만원은 1월생부터](https://yomojomo.kr/article/child-allowance-reform-20261223/): 사회 · 2026-12-23
 - [2024년 지역 온실가스 배출량 6억9020만t, 충남이 5분의 1 차지](https://yomojomo.kr/article/regional-ghg-2024-20261223/): 환경 · 2026-12-23
 - [SK브로드밴드 분할 조건부 인가, 5년간 통신망 4조1700억원 투자 조건](https://yomojomo.kr/article/skb-split-conditional-approval-20261223/): 기술 · 2026-12-23
-- [국산 양자컴퓨터 제조챌린지, 12월 28일 마감에 총 990억원 투입](https://yomojomo.kr/article/quantum-grand-manufacturing-challenge-20261222/): 기술 · 2026-12-22
-- [산업용 지역요금제 2027년 4월 시행, 최대 kWh당 17.4원 인하](https://yomojomo.kr/article/industrial-regional-tariff-april-20261222/): 환경 · 2026-12-22
-- [국가장학금 2027학년도 1차 신청, 1월 7일 마감과 5구간 개편](https://yomojomo.kr/article/national-scholarship-2027-first-apply-20261222/): 정책 · 2026-12-22
 
 ## 곁들임
 

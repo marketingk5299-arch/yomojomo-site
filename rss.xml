@@ -6,7 +6,31 @@
   <atom:link href="https://yomojomo.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>오늘 뉴스, 요모조모 따져봅니다</description>
   <language>ko</language>
-  <lastBuildDate>Fri, 01 Jan 2027 23:28:34 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 09:31:33 GMT</lastBuildDate>
+  <item>
+    <title>휘발유 최고가격제 1월 1일 해제, 주유소 기름값은 언제 얼마나 내리나</title>
+    <link>https://yomojomo.kr/article/gasoline-price-cap-lifted-20270102/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/gasoline-price-cap-lifted-20270102/</guid>
+    <description>새해 첫날 휘발유 상한이 풀렸다는 소식에 기름값이 오를까 걱정했다면, 정부 설명은 반대 방향이에요. 산업통상부는 공급가가 ℓ당 약 20원 내려가고, 주유소 판매가에는 2~3주 뒤 반영된다고 밝혔어요.</description>
+    <category>생활</category>
+    <pubDate>Fri, 01 Jan 2027 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>디지털포용법 키오스크 의무, 소기업·소상공인은 2027년 1월 22일부터</title>
+    <link>https://yomojomo.kr/article/digital-inclusion-kiosk-small-biz-20270102/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/digital-inclusion-kiosk-small-biz-20270102/</guid>
+    <description>식당 주문대 키오스크 앞에서 쩔쩔매는 손님을 위한 규칙이 가게 주인에서 기계를 만들고 빌려주는 쪽까지 넓어졌어요. 대기업부터 차례로 적용돼 온 제조·임대 의무가 1월 22일 소기업·소상공인에게 닿으면서 모든 규모가 대상이 돼요.</description>
+    <category>기술</category>
+    <pubDate>Fri, 01 Jan 2027 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>산업기능요원 2027년 배정 3200명, 산업지원인력 총 6300명</title>
+    <link>https://yomojomo.kr/article/industrial-support-personnel-6300-20270102/</link>
+    <guid isPermaLink="true">https://yomojomo.kr/article/industrial-support-personnel-6300-20270102/</guid>
+    <description>병역을 어떻게 치를지 가늠하는 청년과 부모라면 해마다 나오는 숫자가 궁금해요. 병무청은 12월 30일 2027년 산업지원인력 6300명을 배정했다고 밝혔어요.</description>
+    <category>사회</category>
+    <pubDate>Fri, 01 Jan 2027 22:00:00 GMT</pubDate>
+  </item>
   <item>
     <title>프리랜서 원천징수 3.3%에서 2.2%로, 1월 지급분부터 덜 떼요</title>
     <link>https://yomojomo.kr/article/freelancer-withholding-2-2pct-20270101/</link>
@@ -222,30 +246,6 @@
     <description>과기정통부가 12월 22일 SK브로드밴드의 기간통신사업 분할을 조건부로 인가했어요. 데이터센터와 해저케이블 부문이 새 회사로 넘어가고, 분할일은 2027년 2월 1일이에요.</description>
     <category>기술</category>
     <pubDate>Tue, 22 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>국산 양자컴퓨터 제조챌린지, 12월 28일 마감에 총 990억원 투입</title>
-    <link>https://yomojomo.kr/article/quantum-grand-manufacturing-challenge-20261222/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/quantum-grand-manufacturing-challenge-20261222/</guid>
-    <description>과기정통부가 기업이 이끄는 국산 양자컴퓨터 완제품 제조 사업을 12월 17일 발표했어요. 참가 신청은 12월 28일 낮 12시에 끝나고, 총사업비는 3년간 990억원으로 보도됐어요.</description>
-    <category>기술</category>
-    <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>산업용 지역요금제 2027년 4월 시행, 최대 kWh당 17.4원 인하</title>
-    <link>https://yomojomo.kr/article/industrial-regional-tariff-april-20261222/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/industrial-regional-tariff-april-20261222/</guid>
-    <description>공장 전기요금에 지역별 인하가 붙는 산업용 지역요금제가 2027년 4월 1일부터 시행돼요. 8월 설계안의 목표는 올해 안이었는데, 시행일과 최대 인하폭이 이번에 정해진 숫자로 나왔어요.</description>
-    <category>환경</category>
-    <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
-  </item>
-  <item>
-    <title>국가장학금 2027학년도 1차 신청, 1월 7일 마감과 5구간 개편</title>
-    <link>https://yomojomo.kr/article/national-scholarship-2027-first-apply-20261222/</link>
-    <guid isPermaLink="true">https://yomojomo.kr/article/national-scholarship-2027-first-apply-20261222/</guid>
-    <description>2027학년도 1학기 국가장학금 1차 신청이 2027년 1월 7일 오후 6시에 끝나요. 학자금 지원구간이 10구간에서 가~마 5구간으로 바뀌어서, 내 구간이 어디인지부터 다시 따져야 해요.</description>
-    <category>정책</category>
-    <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
   </item>
 </channel>
 </rss>
